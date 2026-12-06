@@ -4,10 +4,10 @@ Times are Zagreb time. All 37 items below posts automatically once approved; not
 
 ## Profile changes (you make these in the app; the API cannot)
 
-- **Name field:** `Hyard Records | Dark Techno` (27/30; it is the field Instagram search matches)
+- **Name field:** `Hyard Records Dark Electronic` (29/30; it is the field Instagram search matches)
 - **Bio** (112/150):
 ```
-Dark & hard techno label from Zagreb
+Dark electronic music label from Zagreb
 30 releases · Blurfnes · Rave Saint · nick.
 New: One More Time ↓ Demos open
 ```
@@ -30,7 +30,7 @@ New: One More Time ↓ Demos open
 |  | 14:00 | Carousel (7 slides) · 30 releases. One sound. |
 |  | 17:00 | Reel · Disturbance (Blurfnes) · "Headphones on. Volume up. 5 seconds." |
 |  | 17:30 | Story · story2a |
-|  | 20:00 | Reel · Give Me Techno (Remix) (Rave Saint × Blurfnes) · "Two artists. One label. Give me techno." |
+|  | 20:00 | Reel · Give Me Techno (Remix) (Rave Saint × Blurfnes) · "Two artists. One label. One record." |
 |  | 21:30 | Story · story2b |
 | Wed 9 Dec | 12:00 | Reel · No Time to Waste (Blurfnes) · "Six years of oboe lessons. Then this drop." |
 |  | 17:00 | Reel · Eternal (Blurfnes) · "You have 5 seconds to turn it up" |
@@ -41,7 +41,7 @@ New: One More Time ↓ Demos open
 |  | 14:00 | Carousel (9 slides) · Your vocal chain. One window. (AutoVox) |
 |  | 17:00 | Reel · Love Me Hard (Blurfnes) · "Nobody was ready for this drop" |
 |  | 17:30 | Story · story4a |
-|  | 20:00 | Reel · Maximus (Blurfnes) · "Gladiator energy. In techno." |
+|  | 20:00 | Reel · Maximus (Blurfnes) · "Gladiator energy. Dark electronic." |
 |  | 21:30 | Story · story4b |
 | Fri 11 Dec | 12:00 | Reel · No Time to Waste / Close Encounters (Blurfnes × Rave Saint) · "Blurfnes or Rave Saint? Comment 1 or 2" |
 |  | 17:00 | Reel · Metacol (Blurfnes) · "Nobody was expecting this drop" |
@@ -65,86 +65,86 @@ New: One More Time ↓ Demos open
 ```
 Our newest release. Tell us in the comments if it's on your playlist yet.
 
-One More Time by Blurfnes came out on 27 November. It's dark techno with the hard synth bass Hyard is built on. Catalog number HYD-030.
+One More Time by Blurfnes came out on 27 November. It's dark electronic music with the hard synth bass Hyard is built on. Catalog number HYD-030.
 
 Out now on all platforms. Link in bio.
 
-#darktechno #technomusic #newmusic #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel1
 ```
 Turn the sound up and tell us in the comments when it hit you.
 
-Mainstage Suspension by Blurfnes. Hard synth bass, a long build-up and a drop made for the main room. Dark techno from Zagreb, out now on Hyard Records (HYD-029).
+Mainstage Suspension by Blurfnes. Hard synth bass, a long build-up and a drop made for the main room. Dark electronic music from Zagreb, out now on Hyard Records (HYD-029).
 
 Full track on all platforms, link in bio.
 
-#darktechno #hardtechno #technomusic #hyardrecords #blurfnes
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel9
 ```
-Same track, two versions. Comment orchestra or techno.
+Same track, two versions. Comment orchestra or electronic.
 
-Fate by Blurfnes came out as an EP with an orchestral version and a techno version. Blurfnes trained on oboe and piano before he made electronic music, and you can hear both sides here.
+Fate by Blurfnes came out as an EP with an orchestral version and an electronic version. Blurfnes trained on oboe and piano before he made electronic music, and you can hear both sides here.
 
-#orchestraltechno #darktechno #classicalmusic #blurfnes #hyardrecords
+#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords
 ```
 
 ### reel2
 ```
 Comment 1 or 2. Only one drop can win.
 
-Drop 1 is Close Encounters. Drop 2 is Spirit. Both Rave Saint, both hard techno built for a dark room, and you're the one who decides which hits harder.
+Drop 1 is Close Encounters. Drop 2 is Spirit. Both Rave Saint, both built for a dark room, and you're the one who decides which hits harder.
 
 Both are out now on Hyard Records.
 
-#hardtechno #ravesaint #technomusic #rave #hyardrecords
+#darkelectronic #electronicmusic #ravesaint #rave #hyardrecords
 ```
 
 ### carousel-catalog
 ```
 30 releases in two years, from one label in Zagreb. This is where to start.
 
-Hyard Records is an independent dark electronic label. Blurfnes, Rave Saint and nick. make dark techno, hard techno and hardstyle with hard synth basses and raw analog textures.
+Hyard Records is an independent dark electronic label. Blurfnes, Rave Saint and nick. make dark electronic music with hard synth basses and raw analog textures.
 
 Save this so you have the start-here list for later.
 
-#darktechno #hardtechno #technolabel #zagreb #hyardrecords
+#darkelectronic #electronicmusic #independentlabel #zagreb #hyardrecords
 ```
 
 ### reel10
 ```
 Headphones, not phone speakers. Then tell us where you'd play this.
 
-Disturbance by Blurfnes, HYD-015. Dark techno with a drop that doesn't ask permission.
+Disturbance by Blurfnes, HYD-015. Dark electronic music with a drop that doesn't ask permission.
 
 Out now on all platforms. Link in bio.
 
-#darktechno #technomusic #undergroundtechno #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel13
 ```
 Tag the person you'd send this to first.
 
-Give Me Techno (Remix). Rave Saint and Blurfnes on one record, HYD-009. Two of the label's artists, one hard techno track.
+Give Me Techno (Remix). Rave Saint and Blurfnes on one record, HYD-009. Two of the label's artists, one heavy drop.
 
 Out now on all platforms. Link in bio.
 
-#hardtechno #technomusic #ravesaint #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #ravesaint #blurfnes #hyardrecords
 ```
 
 ### reel3
 ```
-Save this for the next time someone says six years of oboe is useless for techno.
+Save this for the next time someone says six years of oboe is useless for electronic music.
 
-Blurfnes spent six years on oboe and piano and two years in an orchestra before he ever opened a synth. No Time to Waste is what that sounds like on a dark techno drop.
+Blurfnes spent six years on oboe and piano and two years in an orchestra before he ever opened a synth. No Time to Waste is what that sounds like on a dark electronic drop.
 
 Out now on Hyard Records (HYD-022).
 
-#darktechno #technoproducer #musicproducer #blurfnes #hyardrecords
+#darkelectronic #musicproducer #electronicproducer #blurfnes #hyardrecords
 ```
 
 ### reel11
@@ -155,27 +155,27 @@ Eternal by Blurfnes, HYD-004. Hard synth bass and a long, dark build that finall
 
 Out now on all platforms. Link in bio.
 
-#darktechno #hardtechno #technomusic #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel12
 ```
 Comment 1 for Friction, 2 for Riot.
 
-Two Blurfnes singles from early 2026, back to back. Friction (HYD-019) and Riot (HYD-018). Both dark techno, both made for the floor, and only one can win this.
+Two Blurfnes singles from early 2026, back to back. Friction (HYD-019) and Riot (HYD-018). Both dark electronic, both made for the floor, and only one can win this.
 
-#darktechno #hardtechno #technomusic #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel4
 ```
 Send this to the friend who thinks Rave Saint only makes rave anthems.
 
-Inhale. Rave Saint, HYD-024. It's hard techno that gives you room to breathe, then takes all of it back when the kick comes in.
+Inhale. Rave Saint, HYD-024. It's dark electronic music that gives you room to breathe, then takes all of it back when the kick comes in.
 
 Full track's out now on all platforms. Link in bio.
 
-#hardtechno #ravesaint #technomusic #undergroundtechno #hyardrecords
+#darkelectronic #electronicmusic #ravesaint #rave #hyardrecords
 ```
 
 ### carousel-autovox
@@ -197,29 +197,29 @@ Love Me Hard by Blurfnes, HYD-012. Dark electronic with a drop that lands harder
 
 Out now on all platforms. Link in bio.
 
-#darktechno #technomusic #electronicmusic #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel16
 ```
-Which film should get the techno treatment next? Comment it.
+Which film should get the dark electronic treatment next? Comment it.
 
 Maximus by Blurfnes, HYD-005. Big, cinematic and built for a main room, the way you'd score an arena if the arena had a kick drum.
 
 Out now on all platforms.
 
-#techno #cinematictechno #darktechno #blurfnes #hyardrecords
+#darkelectronic #cinematic #electronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel5
 ```
 Comment 1 for Blurfnes, 2 for Rave Saint.
 
-Drop 1: No Time to Waste by Blurfnes. Drop 2: Close Encounters by Rave Saint. Two artists, one label, one Zagreb sound: dark techno and hard techno with analog bass.
+Drop 1: No Time to Waste by Blurfnes. Drop 2: Close Encounters by Rave Saint. Two artists, one label, one Zagreb sound: dark electronic music with analog bass.
 
 Both out now on Hyard Records. Link in bio.
 
-#darktechno #hardtechno #blurfnes #ravesaint #hyardrecords
+#darkelectronic #electronicmusic #blurfnes #ravesaint #hyardrecords
 ```
 
 ### reel17
@@ -230,16 +230,16 @@ Metacol by Blurfnes, HYD-011. Raw analog textures, a heavy low end and no wasted
 
 Out now on all platforms. Link in bio.
 
-#darktechno #analogtechno #technomusic #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel14
 ```
 Comment 1 for the original, 2 for the remix.
 
-Drop 1's Inhale by Rave Saint. Drop 2's the remix Blurfnes made of it. Same track. Two producers. And honestly two pretty different ideas of what hard techno should feel like at 2am.
+Drop 1's Inhale by Rave Saint. Drop 2's the remix Blurfnes made of it. Same track. Two producers. And honestly two pretty different ideas of what a drop should feel like at 2am.
 
-#hardtechno #technoremix #ravesaint #blurfnes #hyardrecords
+#darkelectronic #remix #ravesaint #blurfnes #hyardrecords
 ```
 
 ### reel6
@@ -261,7 +261,7 @@ Ramiro by Blurfnes, HYD-017. Out as an EP with the full version and a radio edit
 
 Out now on all platforms. Link in bio.
 
-#darktechno #technomusic #electronicmusic #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel19
@@ -272,18 +272,18 @@ Taste of Your Love by Blurfnes, HYD-021, the first Hyard release of 2026.
 
 Out now on all platforms.
 
-#musicproducer #technoproducer #darktechno #blurfnes #hyardrecords
+#darkelectronic #musicproducer #electronicproducer #blurfnes #hyardrecords
 ```
 
 ### reel7
 ```
 Follow if you want to hear release 31 before anyone else.
 
-Spirit by Rave Saint. Rave Saint proposed to his girlfriend in the last minute of Boris Brejcha's set at EXIT 2022, and that season turned into his first record. Spirit is where he is now: hard techno from Zagreb.
+Spirit by Rave Saint. Rave Saint proposed to his girlfriend in the last minute of Boris Brejcha's set at EXIT 2022, and that season turned into his first record. Spirit is where he is now: dark electronic music from Zagreb.
 
 Out now on Hyard Records (HYD-027). Link in bio.
 
-#hardtechno #ravesaint #exitfestival #technomusic #hyardrecords
+#darkelectronic #ravesaint #exitfestival #electronicmusic #hyardrecords
 ```
 
 ### reel20
@@ -294,24 +294,24 @@ What You Can Do is track 4 on Envision, the five-track EP by Blurfnes (HYD-008).
 
 Out now on all platforms.
 
-#electronicmusic #darktechno #newep #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #newep #blurfnes #hyardrecords
 ```
 
 ### reel21
 ```
 Comment one word for this drop. Just one.
 
-Riot. Blurfnes, HYD-018. It's dark techno, and once the kick comes in you'll get why we didn't call it anything softer.
+Riot. Blurfnes, HYD-018. It's dark electronic music, and once the kick comes in you'll get why we didn't call it anything softer.
 
 Out now on all platforms.
 
-#darktechno #hardtechno #technomusic #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ## Your part, about 10 minutes a day
 
 - Reply to comments and DMs; I draft replies on request with /ig-reply.
-- Comment on 10–15 posts from dark/hard techno artists and labels (I draft them with /ig-comment). Real comments, not "🔥".
+- Comment on 10–15 posts from dark electronic artists and labels (I draft them with /ig-comment). Real comments, not "🔥".
 - Share each Reel to your own story and to @blurfnes.
 - Optional: add a link sticker to the One More Time story.
 
