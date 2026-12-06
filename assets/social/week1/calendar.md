@@ -17,46 +17,48 @@ New: One More Time ↓ Demos open
 
 ## Schedule
 
-3 Reels a day (12:00, 17:00, 20:00), 2 stories a day (17:30, 21:30), carousels Tue and Thu at 14:00.
+3 Reels a day (12:00, 17:00, 20:00), 2 stories a day (17:30, 21:30), carousels Tue and Thu at 14:00. Every Reel also goes to TikTok at the same time once TikTok is connected.
+
+Reel formats (rebuilt 6 Dec): before/after (first bounce → final), layer by layer from stems, guess games with the answer at the end, orchestra → electronic twists, 1-or-2 polls, and short stories behind the label, artists and AutoVox.
 
 | Day | Time | Post |
 | --- | --- | --- |
-| Mon 7 Dec | 12:00 | Reel · One More Time (Blurfnes) · "Our newest drop. You have 5 seconds." |
-|  | 17:00 | Reel · Mainstage Suspension (Blurfnes) · "You have 5 seconds before this drop hits" |
+| Mon 7 Dec | 12:00 | Reel · Drop · One More Time (posted early as a test, 6 Dec) |
+|  | 17:00 | Reel · Before/after · Speed of Sound, V1 → V38 · "This track took 38 versions." |
 |  | 17:30 | Story · story1a |
-|  | 20:00 | Reel · Fate (Blurfnes) · "Same track. Orchestra first. Then the drop." |
+|  | 20:00 | Reel · Story · Rave Saint's EXIT proposal (Spirit) · "EXIT festival, 2022." |
 |  | 21:30 | Story · story1b |
-| Tue 8 Dec | 12:00 | Reel · Close Encounters / Spirit (Rave Saint) · "You pick: drop 1 or drop 2" |
+| Tue 8 Dec | 12:00 | Reel · Layer by layer · Give Me Techno stems · "One drop. Built one layer at a time." |
 |  | 14:00 | Carousel (7 slides) · 30 releases. One sound. |
-|  | 17:00 | Reel · Disturbance (Blurfnes) · "Headphones on. Volume up. 5 seconds." |
+|  | 17:00 | Reel · Guess A/B · What You Can Do, first draft vs release · reveal at the end |
 |  | 17:30 | Story · story2a |
-|  | 20:00 | Reel · Give Me Techno (Remix) (Rave Saint × Blurfnes) · "Two artists. One label. One record." |
+|  | 20:00 | Reel · Before/after · Inhale (Blurfnes Remix), V1 → V19 |
 |  | 21:30 | Story · story2b |
-| Wed 9 Dec | 12:00 | Reel · No Time to Waste (Blurfnes) · "Six years of oboe lessons. Then this drop." |
-|  | 17:00 | Reel · Eternal (Blurfnes) · "You have 5 seconds to turn it up" |
+| Wed 9 Dec | 12:00 | Reel · Twist · Fate, orchestra → electronic |
+|  | 17:00 | Reel · Game · Guess the BPM (Mainstage Suspension), answer at the end |
 |  | 17:30 | Story · story3a |
-|  | 20:00 | Reel · Friction / Riot (Blurfnes) · "Friction or Riot? Comment 1 or 2" |
+|  | 20:00 | Reel · Story · how the label started + demo call (Maximus) |
 |  | 21:30 | Story · story3b |
-| Thu 10 Dec | 12:00 | Reel · Inhale (Rave Saint) · "Nobody was expecting this from Rave Saint" |
+| Thu 10 Dec | 12:00 | Reel · Before/after · Riot, V1 → V7 |
 |  | 14:00 | Carousel (9 slides) · Your vocal chain. One window. (AutoVox) |
-|  | 17:00 | Reel · Love Me Hard (Blurfnes) · "Nobody was ready for this drop" |
+|  | 17:00 | Reel · Poll · Friction (Blurfnes) vs Close Encounters (Rave Saint) |
 |  | 17:30 | Story · story4a |
-|  | 20:00 | Reel · Maximus (Blurfnes) · "Gladiator energy. Dark electronic." |
+|  | 20:00 | Reel · Story · nick. builds hardstyle from soundfonts (Miss Me) |
 |  | 21:30 | Story · story4b |
-| Fri 11 Dec | 12:00 | Reel · No Time to Waste / Close Encounters (Blurfnes × Rave Saint) · "Blurfnes or Rave Saint? Comment 1 or 2" |
-|  | 17:00 | Reel · Metacol (Blurfnes) · "Nobody was expecting this drop" |
+| Fri 11 Dec | 12:00 | Reel · Guess A/B · No Time To Waste, 2025 original vs 2026 remaster |
+|  | 17:00 | Reel · Before/after · Taste of Your Love, V1 → V8 |
 |  | 17:30 | Story · story5a |
-|  | 20:00 | Reel · Inhale / Inhale (Blurfnes Remix) (Rave Saint × Blurfnes) · "Original or remix? Comment 1 or 2" |
+|  | 20:00 | Reel · Twist · Ramiro, orchestra → electronic |
 |  | 21:30 | Story · story5b |
-| Sat 12 Dec | 12:00 | Reel · Miss Me (nick.) · "This hardstyle drop is made from soundfonts" |
-|  | 17:00 | Reel · Ramiro (Blurfnes) · "Play this one loud." |
+| Sat 12 Dec | 12:00 | Reel · Before/after · Metacol, V1 → V8 |
+|  | 17:00 | Reel · Poll · Inhale original vs Blurfnes remix |
 |  | 17:30 | Story · story6a |
-|  | 20:00 | Reel · Taste of Your Love (Blurfnes) · "Guess the BPM. Comment it." |
+|  | 20:00 | Reel · Story · AutoVox: "You record a great vocal. Then you spend an hour stacking plugins." |
 |  | 21:30 | Story · story6b |
-| Sun 13 Dec | 12:00 | Reel · Spirit (Rave Saint) · "Nobody was expecting this from Zagreb" |
-|  | 17:00 | Reel · What You Can Do (Blurfnes) · "One EP. Five tracks. This is track 4." |
+| Sun 13 Dec | 12:00 | Reel · Before/after · Disturbance, V1 → V5 |
+|  | 17:00 | Reel · Before/after · Love Me Hard, V1 → V7 |
 |  | 17:30 | Story · story7a |
-|  | 20:00 | Reel · Riot (Blurfnes) · "Wait 5 seconds. You'll know why it's called Riot." |
+|  | 20:00 | Reel · Guess A/B · Eternal, first draft vs release |
 |  | 21:30 | Story · story7b |
 
 ## Captions
@@ -74,33 +76,35 @@ Out now on all platforms. Link in bio.
 
 ### reel1
 ```
-Turn the sound up and tell us in the comments when it hit you.
+38 bounces in one folder. Which version would you have stopped at?
 
-Mainstage Suspension by Blurfnes. Hard synth bass, a long build-up and a drop made for the main room. Dark electronic music from Zagreb, out now on Hyard Records (HYD-029).
+Speed of Sound by Blurfnes went through 38 versions before it was done. V1 is the first bounce, the last one is what came out on Hyard Records (HYD-013).
 
-Full track on all platforms, link in bio.
+Producers: if your track is stuck at version 4, we mix and master for other artists too. Details on hyardrecords.com.
 
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
+#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords
 ```
 
 ### reel9
 ```
-Same track, two versions. Comment orchestra or electronic.
+Some songs start on a dancefloor. This one started with a proposal.
 
-Fate by Blurfnes came out as an EP with an orchestral version and an electronic version. Blurfnes trained on oboe and piano before he made electronic music, and you can hear both sides here.
+Rave Saint proposed to his girlfriend in the last minute of Boris Brejcha's set at EXIT 2022. That season became his first single, with her vocals on it. Spirit is where his sound is now.
 
-#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords
+Follow for more stories behind the releases.
+
+#darkelectronic #ravesaint #exitfestival #electronicmusic #hyardrecords
 ```
 
 ### reel2
 ```
-Comment 1 or 2. Only one drop can win.
+Kick, bass, hats, lead, vocal. Which layer made it for you?
 
-Drop 1 is Close Encounters. Drop 2 is Spirit. Both Rave Saint, both built for a dark room, and you're the one who decides which hits harder.
+Give Me Techno by Blurfnes and Rave Saint, taken apart stem by stem, then put back together.
 
-Both are out now on Hyard Records.
+Comment the layer.
 
-#darkelectronic #electronicmusic #ravesaint #rave #hyardrecords
+#darkelectronic #musicproducer #stems #ravesaint #hyardrecords
 ```
 
 ### carousel-catalog
@@ -116,66 +120,64 @@ Save this so you have the start-here list for later.
 
 ### reel10
 ```
-Headphones, not phone speakers. Then tell us where you'd play this.
+A or B? Comment before the reveal.
 
-Disturbance by Blurfnes, HYD-015. Dark electronic music with a drop that doesn't ask permission.
+What You Can Do by Blurfnes, from the Envision EP (HYD-008). One clip is the first draft, one is what came out.
 
-Out now on all platforms. Link in bio.
-
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
+#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords
 ```
 
 ### reel13
 ```
-Tag the person you'd send this to first.
+19 versions of one remix. Where would you have stopped?
 
-Give Me Techno (Remix). Rave Saint and Blurfnes on one record, HYD-009. Two of the label's artists, one heavy drop.
+The Blurfnes remix of Inhale by Rave Saint (HYD-010), from the first bounce to version 19.
 
-Out now on all platforms. Link in bio.
+Comment the version number you'd have released.
 
-#darkelectronic #electronicmusic #ravesaint #blurfnes #hyardrecords
+#darkelectronic #remix #musicproducer #ravesaint #hyardrecords
 ```
 
 ### reel3
 ```
-Save this for the next time someone says six years of oboe is useless for electronic music.
+Fate started as an orchestra piece. Then it got a drop.
 
-Blurfnes spent six years on oboe and piano and two years in an orchestra before he ever opened a synth. No Time to Waste is what that sounds like on a dark electronic drop.
+Blurfnes spent six years on oboe and piano and two years in an orchestra before he made electronic music. Fate (HYD-023) came out with both versions.
 
-Out now on Hyard Records (HYD-022).
+Comment orchestra or electronic.
 
-#darkelectronic #musicproducer #electronicproducer #blurfnes #hyardrecords
+#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords
 ```
 
 ### reel11
 ```
-Turn it up and drop the city you'd want to hear this in.
+Count along with the dots and drop your guess in the comments. No cheating, the answer's at the end.
 
-Eternal by Blurfnes, HYD-004. Hard synth bass and a long, dark build that finally lets go.
+This is Mainstage Suspension by Blurfnes (HYD-029). It's a long build-up, so take your time with it.
 
-Out now on all platforms. Link in bio.
-
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
+#darkelectronic #musicproducer #guessthebpm #blurfnes #hyardrecords
 ```
 
 ### reel12
 ```
-Comment 1 for Friction, 2 for Riot.
+How a label from Zagreb started, in five lines.
 
-Two Blurfnes singles from early 2026, back to back. Friction (HYD-019) and Riot (HYD-018). Both dark electronic, both made for the floor, and only one can win this.
+Blurfnes trained on oboe and piano, played in an orchestra, then moved to synths. In 2024 he started Hyard Records. 30 releases later, we're listening for the next artist.
 
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
+Producers making dark electronic music: send your demo through hyardrecords.com.
+
+#darkelectronic #senddemos #musicproducer #independentlabel #hyardrecords
 ```
 
 ### reel4
 ```
-Send this to the friend who thinks Rave Saint only makes rave anthems.
+7 versions of Riot. Watch it change from the first bounce.
 
-Inhale. Rave Saint, HYD-024. It's dark electronic music that gives you room to breathe, then takes all of it back when the kick comes in.
+Version 1 to version 7, the one that came out on Hyard Records (HYD-018).
 
-Full track's out now on all platforms. Link in bio.
+Comment the version.
 
-#darkelectronic #electronicmusic #ravesaint #rave #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### carousel-autovox
@@ -191,121 +193,117 @@ Save this for your next vocal session. AutoVox is €19.99 on hyardrecords.com.
 
 ### reel15
 ```
-Tell us honestly: did you see that drop coming?
+Comment 1 or 2, you only get one vote.
 
-Love Me Hard by Blurfnes, HYD-012. Dark electronic with a drop that lands harder than the build makes you expect.
-
-Out now on all platforms. Link in bio.
-
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
-```
-
-### reel16
-```
-Which film should get the dark electronic treatment next? Comment it.
-
-Maximus by Blurfnes, HYD-005. Big, cinematic and built for a main room, the way you'd score an arena if the arena had a kick drum.
-
-Out now on all platforms.
-
-#darkelectronic #cinematic #electronicmusic #blurfnes #hyardrecords
-```
-
-### reel5
-```
-Comment 1 for Blurfnes, 2 for Rave Saint.
-
-Drop 1: No Time to Waste by Blurfnes. Drop 2: Close Encounters by Rave Saint. Two artists, one label, one Zagreb sound: dark electronic music with analog bass.
-
-Both out now on Hyard Records. Link in bio.
+Drop 1 is Friction by Blurfnes. Drop 2 is Close Encounters by Rave Saint. They're both on our label, they both live in Zagreb, and they'd both like to win this.
 
 #darkelectronic #electronicmusic #blurfnes #ravesaint #hyardrecords
 ```
 
+### reel16
+```
+Soundfonts are supposed to be dead. Not on this track.
+
+nick. builds his sound from soundfonts in FL Studio, on purpose: hardstyle, metal and video-game music in one place. Miss Me is out now on Hyard Records (HYD-002).
+
+Producers: would you have guessed? Comment yes or no.
+
+#hardstyle #flstudio #soundfonts #musicproducer #hyardrecords
+```
+
+### reel5
+```
+Original or remaster: can you hear which is which?
+
+No Time To Waste by Blurfnes came out in 2025, then again as a 2026 remaster (HYD-014). Same track, different master.
+
+Comment A or B before the reveal. We master for other artists too, details on hyardrecords.com.
+
+#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords
+```
+
 ### reel17
 ```
-Rate this drop out of 10 in the comments.
+8 bounces. Watch the drop get there.
 
-Metacol by Blurfnes, HYD-011. Raw analog textures, a heavy low end and no wasted bars.
+Taste of Your Love by Blurfnes (HYD-021), from the first bounce to the final version.
 
-Out now on all platforms. Link in bio.
+Comment the bounce you'd have stopped at.
 
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
+#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords
 ```
 
 ### reel14
 ```
-Comment 1 for the original, 2 for the remix.
+Ramiro (HYD-017), written twice: once for strings, once for the floor.
 
-Drop 1's Inhale by Rave Saint. Drop 2's the remix Blurfnes made of it. Same track. Two producers. And honestly two pretty different ideas of what a drop should feel like at 2am.
+Blurfnes writes a lot of his tracks twice: once for strings, once with synths. Here it is both ways.
 
-#darkelectronic #remix #ravesaint #blurfnes #hyardrecords
+Comment strings or synths.
+
+#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords
 ```
 
 ### reel6
 ```
-Producers: would you have guessed soundfonts? Comment yes or no.
+Metacol went from version 1 to version 8. Which would you have released?
 
-nick. builds his hardstyle from soundfonts on purpose. Most producers wrote them off years ago; he made Miss Me with them in FL Studio. Hardstyle, metal and video-game music in one sound.
+Metacol by Blurfnes (HYD-011), bounce by bounce.
 
-Miss Me is out now on Hyard Records (HYD-002).
+Comment the version.
 
-#hardstyle #flstudio #musicproducer #soundfonts #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel18
 ```
-Play it loud, then tell us what it sounds like to you.
+Comment 1 for the original, 2 for the remix. Pick a side.
 
-Ramiro by Blurfnes, HYD-017. Out as an EP with the full version and a radio edit.
+First you hear Inhale by Rave Saint. Then the remix Blurfnes made of it. Same song underneath, but they took it to pretty different places.
 
-Out now on all platforms. Link in bio.
-
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
+#darkelectronic #remix #ravesaint #blurfnes #hyardrecords
 ```
 
 ### reel19
 ```
-Comment your guess for the BPM. Producers, no checking the DAW.
+One vocal, seven plugins, an hour gone. Every producer knows this part.
 
-Taste of Your Love by Blurfnes, HYD-021, the first Hyard release of 2026.
+AutoVox is our vocal chain plugin: breath control, pitch correction, gate, EQ, de-esser, four compressors, saturation, doubler, delay and reverb in one window. Analyze listens for six seconds and sets the chain. Windows and Mac, VST3, AU and standalone.
 
-Out now on all platforms.
+€19.99 on hyardrecords.com. Link in bio.
 
-#darkelectronic #musicproducer #electronicproducer #blurfnes #hyardrecords
+#vocalmixing #musicproducer #mixingtips #vocalchain #hyardrecords
 ```
 
 ### reel7
 ```
-Follow if you want to hear release 31 before anyone else.
+Version 1 or version 5: which drop hits harder?
 
-Spirit by Rave Saint. Rave Saint proposed to his girlfriend in the last minute of Boris Brejcha's set at EXIT 2022, and that season turned into his first record. Spirit is where he is now: dark electronic music from Zagreb.
+Disturbance by Blurfnes (HYD-015), first bounce against the final one.
 
-Out now on Hyard Records (HYD-027). Link in bio.
+Comment 1 or 5.
 
-#darkelectronic #ravesaint #exitfestival #electronicmusic #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel20
 ```
-Which Envision track should we post next? Comment the name.
+7 versions of Love Me Hard. Where would you have stopped?
 
-What You Can Do is track 4 on Envision, the five-track EP by Blurfnes (HYD-008). Do It All, Pretty, Midnight Motion, What You Can Do and You and I.
+Love Me Hard by Blurfnes (HYD-012), from the first bounce to the release.
 
-Out now on all platforms.
+Comment the version.
 
-#darkelectronic #electronicmusic #newep #blurfnes #hyardrecords
+#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
 ```
 
 ### reel21
 ```
-Comment one word for this drop. Just one.
+A or B? Comment before the reveal.
 
-Riot. Blurfnes, HYD-018. It's dark electronic music, and once the kick comes in you'll get why we didn't call it anything softer.
+Eternal by Blurfnes (HYD-004). One clip is the first draft, the other is the release.
 
-Out now on all platforms.
-
-#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords
+#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords
 ```
 
 ## Your part, about 10 minutes a day
