@@ -52,3 +52,29 @@ Comment ORIGINAL or REMIX.
 - **Wed 16, tram bell:** the 10 s clip in `Hyard Records/Footage inbox`.
 - **Fri 18, repost:** built after Mon–Thu numbers are in (best views per hour).
 - **Sat 19, crowd or night-Zagreb clip:** an 8 s clip.
+
+## Wednesday 16 Dec: HyperFrames motion Reels (rebuilt as kinetic v2 on 15 Dec; APPROVED 15 Dec, scheduled 13:00 and 19:00)
+
+| Slot | File | Length | Hook |
+|---|---|---|---|
+| Wed 13:00 | reel-omt-which-sound.mp4 (v2, kinetic) | 11.5 s | "WHICH SOUND CARRIES THE DROP?" |
+| Wed 19:00 | reel-fate-oboe-to-synth.mp4 (v2, kinetic) | 9.3 s | "6 years of oboe and piano. Then this." |
+
+**One More Time (v2).** Hook "WHICH SOUND CARRIES THE DROP?" on frame 0, one word inverting per kick, over a tilting 3D FL panel with camera shake, a BAR/beat HUD and a live spectrum. Rewind whip ("REWIND 4 BARS"), then stem cards with the real waveforms fly in one bar each: kick, + bass synth (Smoke Mono), + hats and perc. Drop at 7.68 s: flash, cards explode, panel slams flat, "DROP." punches on the beats. Answer: zoom into the Smoke Mono row, ringed "THIS ONE", "BASS SYNTH." Loops back to the hook. Audio from the real FL stems. -10.0 LUFS, peak -1.4 dBFS.
+- "It's the bass synth" is my read of the stems: Smoke Mono is the loudest low-end layer after the kick (equal sub energy). Change the line if you hear it differently.
+
+Caption:
+Which sound carries the drop?
+Kick, bass synth, hats and perc, then the full drop of One More Time by @blurfnes. Shot in the real FL Studio project.
+Which layer would you have muted first?
+#darkelectronic #flstudio #producer #electronicmusic #hyardrecords
+
+**Fate (v2).** Orchestral Version 2 (155.8 to 161.2 s), then a hard cut into the original mix's drop (46.44 s). Giant outline "6" turning behind the hook; five staff strings vibrate with the audio, a note drops with a ring burst on each of the 7 pulses (PULSE n/7 counter), the strings pull taut, then at 5.44 s "THEN THIS." smashes in and the strings snap into an audio-reactive 16-column LED grid; the cover spins in at 7.38 s. -10.2 LUFS, peak -1.2 dBFS. Motion graphics only (no FL footage).
+
+Caption:
+6 years of oboe and piano. Then this.
+Fate by @blurfnes: the orchestral version, then the original mix. Both on the Fate EP, out on Hyard Records.
+#darkelectronic #electronicmusic #producer #orchestral #hyardrecords
+
+Love Me Hard (planned for Wed 19:00) moved: it needs an FL take and stems, which need the screen unlocked. Do it in Tuesday's session.
+HyperFrames projects: scratchpad hf/omt and hf/fate (copy kept in ~/Movies/Hyard-takes/hyperframes/).

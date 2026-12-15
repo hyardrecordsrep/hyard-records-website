@@ -595,6 +595,38 @@
    ],
    "tiktok": false,
    "status": "approved"
+  },
+  {
+   "id": "w2-omt-which-sound",
+   "when": "2026-12-16T12:00:00Z",
+   "zagreb": "Wed 16 Dec 13:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-omt-which-sound.mp4"
+   ],
+   "caption": "Which sound carries the drop?\n\nKick, bass synth, hats and perc, then the full drop of One More Time by @blurfnes. Shot in the real FL Studio project.\n\nWhich layer would you have muted first?\n\n#darkelectronic #flstudio #producer #electronicmusic #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "HyperFrames kinetic v2"
+  },
+  {
+   "id": "w2-fate-oboe-to-synth",
+   "when": "2026-12-16T18:00:00Z",
+   "zagreb": "Wed 16 Dec 19:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-fate-oboe-to-synth.mp4"
+   ],
+   "caption": "6 years of oboe and piano. Then this.\n\nFate by @blurfnes: the orchestral version, then the original mix. Both on the Fate EP, out on Hyard Records.\n\n#darkelectronic #electronicmusic #producer #orchestral #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "HyperFrames kinetic v2"
   }
  ],
  "approved": "2026-12-06",
