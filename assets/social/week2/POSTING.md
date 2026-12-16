@@ -78,3 +78,28 @@ Fate by @blurfnes: the orchestral version, then the original mix. Both on the Fa
 
 Love Me Hard (planned for Wed 19:00) moved: it needs an FL take and stems, which need the screen unlocked. Do it in Tuesday's session.
 HyperFrames projects: scratchpad hf/omt and hf/fate (copy kept in ~/Movies/Hyard-takes/hyperframes/).
+
+## Thursday 17 Dec: HyperFrames motion Reels with voice (v2, built 16 Dec; APPROVED 16 Dec, scheduled 13:00 and 19:00)
+
+**Voice:** ElevenLabs, eleven_v4, "Christopher Calm Confident Narrator" (jumP4YgL6qcL2qz3jaSF). Final takes generated 16 Dec on the Starter plan (commercial license).
+
+| Slot | File | Length | Spoken question |
+|---|---|---|---|
+| Thu 13:00 | reel-lmh-choir.mp4 | 12.8 s | "How do you fit a choir under a bass this loud?" |
+| Thu 19:00 | reel-metacol-build.mp4 | 14.4 s | "Why does your build sound bigger than your drop?" |
+
+**Love Me Hard.** Voice: "How do you fit a choir under a bass this loud? Kick. Bass. Hats. What's left? Nothing below 500 hertz. Now listen again. You can't unhear it." Measured on the stems: the choir has almost nothing below 500 Hz, the bass almost nothing above it.
+
+Caption:
+How do you fit a choir under a bass this loud?
+There's almost nothing in it below 500 Hz, so it never fights the bass. Love Me Hard by @blurfnes, out on Hyard Records.
+Where do you cut the lows on your vocal layers?
+#darkelectronic #flstudio #producer #musicproduction #hyardrecords
+
+**Metacol.** Voice: "Why does your build sound bigger than your drop? Two kicks in four bars. The bassline waits. Almost. Now it all hits. Less build. Bigger drop. Metacol." Checked in the master: two kicks in build bars 29 to 32, then one on every beat. The Sub and High Bass tracks start at the drop (there is still some low end in the build, so never say "no sub").
+
+Caption:
+Why does your build sound bigger than your drop?
+This build has two kicks in four bars, and the bassline waits for the drop. Metacol by @blurfnes, out on Hyard Records.
+How many kicks are in your last build?
+#darkelectronic #flstudio #producer #musicproduction #hyardrecords

@@ -627,6 +627,38 @@
    "tiktok": false,
    "status": "approved",
    "format": "HyperFrames kinetic v2"
+  },
+  {
+   "id": "w2-lmh-choir",
+   "when": "2026-12-17T12:00:00Z",
+   "zagreb": "Thu 17 Dec 13:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-lmh-choir.mp4"
+   ],
+   "caption": "How do you fit a choir under a bass this loud?\n\nThere's almost nothing in it below 500 Hz, so it never fights the bass. Love Me Hard by @blurfnes, out on Hyard Records.\n\nWhere do you cut the lows on your vocal layers?\n\n#darkelectronic #flstudio #producer #musicproduction #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "HyperFrames + voice"
+  },
+  {
+   "id": "w2-metacol-build",
+   "when": "2026-12-17T18:00:00Z",
+   "zagreb": "Thu 17 Dec 19:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-metacol-build.mp4"
+   ],
+   "caption": "Why does your build sound bigger than your drop?\n\nThis build has two kicks in four bars, and the bassline waits for the drop. Metacol by @blurfnes, out on Hyard Records.\n\nHow many kicks are in your last build?\n\n#darkelectronic #flstudio #producer #musicproduction #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "HyperFrames + voice"
   }
  ],
  "approved": "2026-12-06",
