@@ -143,7 +143,8 @@
     preview.addEventListener('pause', () => setPlaying(playing, false));
     preview.addEventListener('play', () => setPlaying(playing, true));
     const prodCard = (p) => {
-      const priced = SV.hasPrice(p.price);
+      const soon = SV.isSoon(p);
+      const priced = !soon && SV.hasPrice(p.price);
       const link = `product?p=${encodeURIComponent(p.id)}`;
       return `
       <article class="prod" data-prod="${esc(p.id)}">
@@ -157,8 +158,9 @@
           ${p.description ? `<p class="prod-desc">${esc(p.description)}</p>` : ''}
           <a class="mono prod-more" href="${link}">Details and pictures</a>
           <div class="prod-foot">
-            <span class="display prod-price">${esc(priced ? H.euro(p.price) : 'Price coming soon')}</span>
+            <span class="display prod-price">${esc(soon ? 'Coming soon' : priced ? H.euro(p.price) : 'Price coming soon')}</span>
             ${owned.has(p.id) ? '<a class="more" href="dashboard#orders">Bought · Download</a>'
+              : soon ? '<button type="button" class="news-btn display is-soon" disabled>Coming soon</button>'
               : inCart.has(p.id) ? '<a class="more" href="cart">In your cart</a>'
               : buyButton('prod-add', !priced)}
           </div>
@@ -207,7 +209,7 @@
         return;
       }
       const add = e.target.closest('.prod-add');
-      if (!add || !uid) return;
+      if (!add || !uid || SV.isSoon(p)) return;
       add.disabled = true;
       try {
         const items = await SV.addToCart(fb, uid, { productId: p.id });

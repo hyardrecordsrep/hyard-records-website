@@ -562,11 +562,11 @@
       <article class="prod prod-admin${p.active === false ? ' is-off' : ''}" data-prod="${esc(p.id)}" tabindex="0" role="button" aria-label="Edit ${esc(p.title)}">
         <div class="ev-pic prod-pic">${p.image && p.image.url ? `<img src="${esc(p.image.url)}" alt="" loading="lazy">` : '<svg aria-hidden="true"><use href="#globe"/></svg><span class="mono muted">No picture yet</span>'}</div>
         <div class="prod-body">
-          <div class="svc-admin-head">${p.category ? `<span class="mono muted prod-cat">${esc(p.category)}</span>` : '<span></span>'}${p.active === false ? pill('Hidden', 'off') : ''}</div>
+          <div class="svc-admin-head">${p.category ? `<span class="mono muted prod-cat">${esc(p.category)}</span>` : '<span></span>'}${p.active === false ? pill('Hidden', 'off') : ''}${p.comingSoon ? pill('Coming soon', 'off') : ''}</div>
           <h3 class="display prod-title">${esc(p.title)}</h3>
           ${p.description ? `<p class="prod-desc">${esc(p.description)}</p>` : ''}
           <p class="mono muted">${esc([p.plugin ? [p.fileWin && p.fileWin.path ? 'Windows' : null, p.fileMac && p.fileMac.path ? 'Mac' : null].filter(Boolean).join(' + ') || 'No files yet' : p.file && p.file.name ? `${p.file.name} · ${H.bytes(p.file.size || 0)}` : 'No file yet', p.preview && p.preview.url ? 'Preview' : 'No preview', picCount(p)].join(' · '))}</p>
-          <div class="prod-foot"><span class="display prod-price">${esc(priced(p.price))}</span><span class="mono svc-admin-edit">Edit <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
+          <div class="prod-foot"><span class="display prod-price">${esc(p.comingSoon ? 'Coming soon' : priced(p.price))}</span><span class="mono svc-admin-edit">Edit <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div>
         </div>
       </article>`;
     const prodAdd = '<button type="button" class="prod svc-new" data-new-prod><span class="display">+</span><span class="mono">Add a product</span></button>';
@@ -628,6 +628,7 @@
             ${fileRow('fileMac', 'Mac version', 'Installer or ZIP for Mac. Up to 2 GB.', '.zip,.pkg,.dmg,.rar,.7z,application/zip,application/octet-stream,*/*', fileLabel(p.fileMac))}
           </div>
           <label class="check"><input type="checkbox" name="active"${p.active !== false ? ' checked' : ''}><span class="check-box" aria-hidden="true"></span><span class="mono">Show this product to artists</span></label>
+          <label class="check"><input type="checkbox" name="comingSoon"${p.comingSoon ? ' checked' : ''}><span class="check-box" aria-hidden="true"></span><span class="mono">Coming soon <em class="muted">Shown in the store with a Coming soon button instead of a price. Nobody can buy it until you untick this.</em></span></label>
         </fieldset>
         <span class="drop-progress upload-bar" hidden aria-hidden="true"><span></span></span>
         <div class="quick">
@@ -778,8 +779,9 @@
       const old = products.find((x) => x.id === f.dataset.id) || {};
       const plugin = isPluginCat(el.category.value);
       const has = (k) => !!pend[k] || (!pend[`remove_${k}`] && !!(old[k] && old[k].path));
-      if (el.active.checked && !plugin && !has('file')) { out.textContent = 'Upload the product file before showing it to artists, or untick "Show this product to artists" to save it as a draft.'; return; }
-      if (el.active.checked && plugin && !has('fileWin') && !has('fileMac')) { out.textContent = 'Upload the Windows or the Mac version (or both) before showing the plugin to artists, or untick "Show this product to artists" to save it as a draft.'; return; }
+      const soon = el.comingSoon.checked;
+      if (el.active.checked && !soon && !plugin && !has('file')) { out.textContent = 'Upload the product file before showing it to artists, or untick "Show this product to artists" to save it as a draft.'; return; }
+      if (el.active.checked && !soon && plugin && !has('fileWin') && !has('fileMac')) { out.textContent = 'Upload the Windows or the Mac version (or both) before showing the plugin to artists, or untick "Show this product to artists" to save it as a draft.'; return; }
       const ref = f.dataset.id ? F.doc(db, 'products', f.dataset.id) : F.doc(F.collection(db, 'products'));
       const btn = f.querySelector('[type="submit"]');
       const bar = f.querySelector('.upload-bar');
@@ -841,6 +843,7 @@
           fileMac: plugin ? kept.fileMac : null,
           plugin,
           active: el.active.checked,
+          comingSoon: soon,
           createdAt: old.createdAt || F.serverTimestamp(),
           updatedAt: F.serverTimestamp(),
         });

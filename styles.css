@@ -2006,6 +2006,8 @@ body { transition: opacity 0.25s ease; }
 .pp-seek:focus-visible { outline: 1px solid var(--hyard-white); outline-offset: 4px; }
 .pp-buy .news-btn { text-decoration: none; }
 .pp-buy .news-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+/* Coming soon: a calm, readable label, not a broken-looking button */
+.prod-foot .news-btn.is-soon:disabled, .pp-buy .news-btn.is-soon:disabled { opacity: 0.8; cursor: default; }
 .pp-facts { margin: 0; border-top: 1px solid var(--line); }
 .pp-facts div { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .pp-facts dt { font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; }

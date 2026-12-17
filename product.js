@@ -41,7 +41,7 @@
       brand: { '@type': 'Brand', name: 'Hyard Records' },
       ...(pics.length ? { image: pics.map((x) => abs(x.url)) } : {}),
       ...(p.category ? { category: p.category } : {}),
-      ...(SV.hasPrice(p.price) ? {
+      ...(!SV.isSoon(p) && SV.hasPrice(p.price) ? {
         offers: {
           '@type': 'Offer',
           url: link,
@@ -90,8 +90,10 @@
     $('pp-cat').textContent = p.category || 'Product';
     $('pp-cat').hidden = false;
     $('pp-title').textContent = p.title;
-    const priced = SV.hasPrice(p.price);
+    const soon = SV.isSoon(p);
+    const priced = !soon && SV.hasPrice(p.price);
     $('pp-price').textContent = priced ? H.euro(p.price) : 'Price coming soon';
+    $('pp-price').hidden = soon; // the Coming soon button says it
 
     // ---------- Pictures ----------
     const pics = [p.image, ...(p.gallery || [])].filter((x) => x && x.url);
@@ -203,7 +205,7 @@
       p.plugin
         ? (plats.length ? ['Download', `${plats.join(' and ')} ${plats.length > 1 ? 'versions' : 'version'}`] : null)
         : (p.file && p.file.size ? ['Size', H.bytes(p.file.size)] : null),
-      ['Delivery', 'Download link by email straight after payment'],
+      SV.isSoon(p) ? ['Available', 'Coming soon'] : ['Delivery', 'Download link by email straight after payment'],
       ['Licence', p.plugin ? 'Personal licence for your own productions' : 'Use the sounds in your own music, royalty-free'],
     ].filter(Boolean);
     $('pp-facts').innerHTML = facts.map(([k, v]) => `<div><dt class="mono muted">${esc(k)}</dt><dd class="mono">${esc(v)}</dd></div>`).join('')
@@ -213,6 +215,10 @@
     let inCart = false;
     let owned = false;
     const renderBuy = () => {
+      if (soon && !owned) {
+        $('pp-buy').innerHTML = '<button type="button" class="news-btn display is-soon" disabled>Coming soon</button>\n          <p class="mono muted pp-buy-note">Not out yet. Follow <a href="https://instagram.com/hyardrecords" target="_blank" rel="noopener">@hyardrecords</a> to hear when it drops.</p>';
+        return;
+      }
       if (!uid) {
         const next = encodeURIComponent(`product?p=${p.id}`);
         $('pp-buy').innerHTML = `<a class="news-btn display" href="account?mode=signup&next=${next}">Log in to buy <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
@@ -234,7 +240,7 @@
     renderBuy();
     $('pp-buy').addEventListener('click', async (e) => {
       const add = e.target.closest('#pp-add');
-      if (!add || !uid) return;
+      if (!add || !uid || soon) return;
       add.disabled = true;
       try {
         const items = await SV.addToCart(fb, uid, { productId: p.id });

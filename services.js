@@ -30,11 +30,13 @@
   };
 
   const hasPrice = (v) => v !== null && v !== undefined && v !== '' && !Number.isNaN(Number(v)) && Number(v) > 0;
+  // Products marked "Coming soon" in admin are shown but can't be bought yet
+  const isSoon = (p) => !!(p && p.comingSoon);
 
   // Price of one cart line, or null if the label hasn't set it yet
   const linePrice = (svc, item) => {
     if (!svc) return null;
-    if (item.productId) return hasPrice(svc.price) ? Number(svc.price) : null;
+    if (item.productId) return !isSoon(svc) && hasPrice(svc.price) ? Number(svc.price) : null;
     if (item.option === 'track') {
       if (!hasPrice(svc.pricePerTrack)) return null;
       return Math.round(Number(svc.pricePerTrack) * 100) * Math.max(1, Number(item.tracks) || 1) / 100;
@@ -44,7 +46,7 @@
   };
 
   const lineLabel = (svc, item) => {
-    if (item.productId) return svc ? `${svc.title} · Digital download` : 'Product no longer available';
+    if (item.productId) return svc ? `${svc.title} · ${isSoon(svc) ? 'Coming soon' : 'Digital download'}` : 'Product no longer available';
     if (!svc) return 'Service no longer offered';
     if (item.option === 'track') {
       const n = Math.max(1, Number(item.tracks) || 1);
@@ -80,5 +82,5 @@
     return saveCart(fb, uid, items);
   };
 
-  window.HyardServices = { load, loadProducts, hasPrice, linePrice, lineLabel, getCart, saveCart, addToCart };
+  window.HyardServices = { load, loadProducts, hasPrice, isSoon, linePrice, lineLabel, getCart, saveCart, addToCart };
 })();

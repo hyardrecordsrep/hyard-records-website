@@ -25,19 +25,21 @@
       $('cart-full').hidden = items.length === 0;
       let total = 0;
       let unpriced = 0;
+      const soonTitles = [];
       $('cart-lines').innerHTML = items.map((it) => {
         const svc = thingOf(it);
         const price = SV.linePrice(svc, it);
         if (price == null) unpriced += 1; else total += price;
+        if (it.productId && SV.isSoon(svc)) soonTitles.push(svc.title);
         if (it.productId) {
           return `
           <li class="cart-line cart-line-product" data-id="${esc(it.id)}">
             <div class="cart-line-main">
               <h2 class="display cart-line-title">${esc(svc ? svc.title : 'Product no longer available')}</h2>
-              <p class="mono muted">${esc([svc && svc.category, 'Digital download, emailed after payment'].filter(Boolean).join(' · '))}</p>
+              <p class="mono muted">${esc([svc && svc.category, SV.isSoon(svc) ? 'Coming soon' : 'Digital download, emailed after payment'].filter(Boolean).join(' · '))}</p>
             </div>
             <div class="cart-line-side">
-              <span class="display cart-line-price">${esc(price == null ? 'Not available' : H.euro(price))}</span>
+              <span class="display cart-line-price">${esc(price == null ? (SV.isSoon(svc) ? 'Coming soon' : 'Not available') : H.euro(price))}</span>
               <button type="button" class="link-btn mono" data-remove>Remove</button>
             </div>
           </li>`;
@@ -62,7 +64,9 @@
       $('agree-digital-wrap').hidden = !hasProducts();
       $('sum-total').textContent = unpriced ? 'Price coming soon' : H.euro(total);
       $('checkout').disabled = unpriced > 0 || items.length === 0;
-      $('checkout-status').textContent = unpriced
+      $('checkout-status').textContent = soonTitles.length
+        ? `${soonTitles.join(', ')} ${soonTitles.length > 1 ? 'are' : 'is'} coming soon and can't be bought yet. Remove ${soonTitles.length > 1 ? 'them' : 'it'} to check out.`
+        : unpriced
         ? 'Some items don\'t have a price yet, so checkout isn\'t open. Remove them or check back soon.'
         : '';
     };

@@ -138,6 +138,7 @@ const priceCart = (items, services, products) => items.map((it) => {
   if (it.productId) {
     const p = products[it.productId];
     if (!p || p.active === false || !productFiles(p).length) throw new HttpsError('failed-precondition', 'One of the products in your cart is no longer available. Remove it and try again.');
+    if (p.comingSoon) throw new HttpsError('failed-precondition', `${p.title} is coming soon and can't be bought yet. Remove it from your cart.`);
     if (!hasPrice(p.price)) throw new HttpsError('failed-precondition', `${p.title} doesn't have a price yet, so it can't be bought.`);
     const unit = cents(p.price);
     return {
