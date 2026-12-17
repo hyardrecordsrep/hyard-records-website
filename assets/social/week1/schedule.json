@@ -659,6 +659,22 @@
    "tiktok": false,
    "status": "approved",
    "format": "HyperFrames + voice"
+  },
+  {
+   "id": "w2-zermatt-808-reese",
+   "when": "2026-12-18T12:00:00Z",
+   "zagreb": "Fri 18 Dec 13:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-zermatt-808-reese.mp4"
+   ],
+   "caption": "If your 808 sounds boring, layer a Reese under it, then automate the Reese volume so it drops on every 808 hit and fades back in.\n\n808: ape 808 (Dez Wright kit) · Reese: Smoke Mono · Beat: Zermatt by @blurfnes.\n\nSave this for your next trap beat.\n\n#trap #808 #reesebass #flstudio #producertips",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "FL footage montage + voice"
   }
  ],
  "approved": "2026-12-06",
