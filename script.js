@@ -490,7 +490,7 @@
     bar.setAttribute('aria-label', 'Create an account');
     bar.innerHTML = `
       <svg class="signup-banner-globe" aria-hidden="true"><use href="#globe"/></svg>
-      <p class="mono signup-banner-text">Make an account to purchase services and products and send demos</p>
+      <p class="mono signup-banner-text">Make an account to send demos and keep your orders in one place</p>
       <a class="news-btn display signup-banner-btn" href="account?mode=signup">Sign up <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <button type="button" class="signup-banner-close" aria-label="Close"><svg aria-hidden="true"><use href="#i-x"/></svg></button>`;
     document.body.appendChild(bar);

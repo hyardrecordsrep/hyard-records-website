@@ -55,8 +55,9 @@ const userObj = (u) => {
   const rec = state.authUsers[u];
   return {
     uid: rec.uid, email: rec.email, displayName: rec.displayName, emailVerified: rec.emailVerified,
-    providerData: [{ providerId: rec.provider }],
-    async reload() { Object.assign(this, { emailVerified: state.authUsers[u].emailVerified }); },
+    isAnonymous: !!rec.anonymous,
+    providerData: rec.anonymous ? [] : [{ providerId: rec.provider }],
+    async reload() { const r = state.authUsers[u]; Object.assign(this, { emailVerified: r.emailVerified, email: r.email, isAnonymous: !!r.anonymous }); },
     async getIdToken() { return 'mock'; },
     async getIdTokenResult() { return { claims: { admin: !!state.authUsers[u].admin } }; },
   };
@@ -77,6 +78,11 @@ const A = {
     const u = Object.values(state.authUsers).find((x) => x.email === email);
     if (!u || u.password !== pw) return fail('auth/invalid-credential');
     setUser(u.uid); return { user: currentUser };
+  },
+  async signInAnonymously() {
+    const uid = rid();
+    state.authUsers[uid] = { uid, email: null, password: null, displayName: '', emailVerified: false, admin: false, provider: 'anonymous', anonymous: true };
+    setUser(uid); return { user: currentUser };
   },
   async createUserWithEmailAndPassword(_a, email, pw) {
     if (Object.values(state.authUsers).some((x) => x.email === email)) return fail('auth/email-already-in-use');
@@ -213,7 +219,8 @@ const Fn = {
         return { ...it, label: `${s.name} · ${p.name} package (${p.tracks} tracks)`, amount: p.price };
       });
       const id = rid();
-      state.col.orders[id] = { uid, email: state.authUsers[uid].email, items: lines, total: lines.reduce((n, l) => n + l.amount, 0), status: 'awaiting_payment', hasServices: lines.some((l) => !l.productId), hasProducts: lines.some((l) => l.productId), brief: '', uploads: [], deliverables: [], adminNote: '', createdAt: now() };
+      const guest = !!state.authUsers[uid].anonymous;
+      state.col.orders[id] = { uid, guest, email: guest ? '' : state.authUsers[uid].email, items: lines, total: lines.reduce((n, l) => n + l.amount, 0), status: 'awaiting_payment', hasServices: lines.some((l) => !l.productId), hasProducts: lines.some((l) => l.productId), brief: '', uploads: [], deliverables: [], adminNote: '', createdAt: now() };
       save();
       const outcome = localStorage.getItem('hyard-mock-pay') || 'paid';
       if (outcome === 'cancel') return { data: { url: `payment-failed?order=${id}&reason=cancelled` } };
@@ -267,6 +274,17 @@ export async function create(site) {
             return (plats.length ? plats : [null]).map((platform) => ({ productId: i.productId, title: i.label, ...(platform ? { platform } : {}), token: rid() + rid(), count: 0 }));
           });
         }
+      });
+      // Guest orders: the email "typed at Stripe" is localStorage hyard-mock-guest-email (default guest@example.com)
+      due.forEach(([, o]) => {
+        if (!o.guest) return;
+        delete state.col.carts[o.uid];
+        const email = localStorage.getItem('hyard-mock-guest-email') || 'guest@example.com';
+        const existing = Object.values(state.authUsers).find((x) => x.email === email && x.uid !== o.uid);
+        if (existing) { o.guestUid = o.uid; o.uid = existing.uid; o.email = email; return; }
+        Object.assign(state.authUsers[o.uid], { email, anonymous: false, provider: 'password', password: rid() });
+        state.col.users[o.uid] = { name: '', stageName: '', email, links: {}, createdAt: now() };
+        o.email = email; o.accountCreated = true;
       });
       due.forEach(([, o]) => { delete o.mockPayAt; o.status = o.hasServices === false ? 'delivered' : 'paid'; o.paidAt = now(); o.paymentIntent = 'pi_mock'; delete state.col.carts[o.uid]; });
       save();

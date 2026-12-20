@@ -65,10 +65,11 @@
   ready.then((fb) => {
     if (!fb.configured) return;
     fb.A.onAuthStateChanged(fb.auth, (u) => {
-      hint.set(HINT, u ? '1' : null);
+      // Guests (anonymous, see ensureUser) count as signed out in the menu, but keep their cart count
+      hint.set(HINT, u && !u.isAnonymous ? '1' : null);
       if (!u) { hint.set(CART_HINT, null); hint.set(ADMIN_HINT, null); }
       // The label account only uses the admin page, so the menu points there instead of the dashboard
-      if (u) {
+      if (u && !u.isAnonymous) {
         u.getIdTokenResult().then((t) => {
           hint.set(ADMIN_HINT, t.claims.admin === true ? '1' : null);
           if (window.hyardMenuAccount) window.hyardMenuAccount();
@@ -117,17 +118,47 @@
     return 'Something went wrong. Try again in a moment.';
   };
 
-  // Sends signed-out visitors to the login page, then back here afterwards
+  const isGuest = (u) => !!(u && u.isAnonymous);
+
+  // Sends signed-out visitors (and guests) to the login page, then back here afterwards
   const requireUser = async () => {
     const fb = await ready;
     if (!fb.configured) return { fb, user: null };
     const user = await userReady;
-    if (!user) {
+    if (!user || isGuest(user)) {
       const back = location.pathname.replace(/^\//, '') + location.search + location.hash;
       location.replace(`account?next=${encodeURIComponent(back || 'dashboard')}`);
       return new Promise(() => {}); // stop here while the browser leaves
     }
     return { fb, user };
+  };
+
+  // Shopping without an account: the current user, or a new guest (Firebase anonymous sign-in) so the
+  // cart and checkout work straight away. After payment the server turns the guest into a real account
+  // with the email typed at Stripe. Returns null if guest sign-in is off, so callers can fall back to login.
+  const ensureUser = async () => {
+    const fb = await ready;
+    if (!fb.configured) return null;
+    const user = fb.auth.currentUser || await userReady;
+    if (user) return user;
+    try {
+      const cred = await fb.A.signInAnonymously(fb.auth);
+      return cred.user;
+    } catch (err) {
+      console.warn('Guest checkout is off, asking for a login instead', err);
+      return null;
+    }
+  };
+
+  // After the server changes the account (guest -> real account), pull the new details into this browser
+  const refreshUser = async (fb) => {
+    const u = (fb.auth && fb.auth.currentUser) || await userReady;
+    if (!u) return null;
+    await u.reload();
+    await u.getIdToken(true);
+    hint.set(HINT, u.isAnonymous ? null : '1');
+    if (window.hyardMenuAccount) window.hyardMenuAccount();
+    return u;
   };
 
   const euro = (n) => (n == null || n === '' || Number.isNaN(Number(n)))
@@ -169,7 +200,7 @@
   };
 
   window.HyardFirebase = {
-    ready, userReady, requireUser, isAdmin, message, euro, fmtDate, bytes, esc, nextPage,
+    ready, userReady, requireUser, ensureUser, refreshUser, isGuest, isAdmin, message, euro, fmtDate, bytes, esc, nextPage,
     DEMO_STATUS, ORDER_STATUS,
     setAdminHint: (on) => { hint.set(ADMIN_HINT, on ? '1' : null); if (window.hyardMenuAccount) window.hyardMenuAccount(); },
     setCartHint: (n) => { hint.set(CART_HINT, n > 0 ? String(n) : null); if (window.hyardMenuAccount) window.hyardMenuAccount(); },

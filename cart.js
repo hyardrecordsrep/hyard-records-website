@@ -8,9 +8,18 @@
   H.ready.then(async (fb0) => {
     $('cart-loading').hidden = true;
     if (!fb0.configured) { $('cart-off').hidden = false; return; }
-    const { fb, user } = await H.requireUser();
+    // No account needed: guests (anonymous sign-in) can check out, and get an account after paying
+    const guestUser = await H.ensureUser();
+    const { fb, user } = guestUser ? { fb: fb0, user: guestUser } : await H.requireUser();
     const uid = user.uid;
+    const guest = H.isGuest(user);
     $('cart').hidden = false;
+    if (guest) {
+      const note = document.createElement('p');
+      note.className = 'mono muted cart-guest-note';
+      note.innerHTML = 'No account needed. Stripe asks for your email when you pay, and we make your Hyard account with it, so you stay signed in here. Already have an account? <a href="account?next=cart">Log in</a> first to keep your orders together.';
+      $('checkout').before(note);
+    }
 
     let services = [];
     let products = [];
@@ -127,7 +136,7 @@
         return;
       }
       await user.reload();
-      if (!user.emailVerified) {
+      if (!guest && !user.emailVerified) {
         out.innerHTML = 'Confirm your email before paying. <a href="dashboard">Open your dashboard</a> to resend the link.';
         return;
       }

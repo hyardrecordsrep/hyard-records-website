@@ -1,6 +1,8 @@
 // Hyard Records server functions (Firebase Cloud Functions, region europe-west1)
 //
-//   createCheckoutSession  prices the signed-in artist's cart from Firestore and opens Stripe Checkout
+//   createCheckoutSession  prices the cart from Firestore and opens Stripe Checkout. Visitors without an
+//                          account shop as a guest (Firebase anonymous sign-in); Stripe asks for their email
+//                          and the webhook turns the guest into a real account after payment
 //   cancelCheckout         closes an unpaid order when the artist leaves the Stripe page
 //   stripeWebhook          Stripe tells us a payment succeeded, failed, expired or was refunded
 //   download               sends a buyer to the file of a product they paid for (link in their email)
@@ -100,8 +102,10 @@ async function sendReceipt(ref, extra = {}) {
       items: (claimed.items || []).map((i) => ({ label: i.label, amount: i.amount, notes: i.notes })),
       total: extra.amountPaid ?? claimed.amountPaid ?? claimed.total,
       paidAt: new Date(),
-      email: claimed.email,
+      email: extra.email || claimed.email,
       name: extra.name || '',
+      setPasswordUrl: extra.setPasswordUrl || '',
+      existingAccount: !!extra.existingAccount,
       lang: claimed.lang,
       site: SITE_URL.value(),
       footerNote: RECEIPT_NOTE.value(),
@@ -176,7 +180,9 @@ const priceCart = (items, services, products) => items.map((it) => {
 exports.createCheckoutSession = onCall({ secrets: [STRIPE_SECRET_KEY], enforceAppCheck: false }, async (req) => {
   const auth = req.auth;
   if (!auth) throw new HttpsError('unauthenticated', 'Log in first.');
-  if (!auth.token.email_verified) throw new HttpsError('failed-precondition', 'Confirm your email before paying.');
+  // Guests (anonymous sign-in) have no email yet: Stripe asks for it, and the account is made after payment
+  const guest = auth.token.firebase?.sign_in_provider === 'anonymous';
+  if (!guest && !auth.token.email_verified) throw new HttpsError('failed-precondition', 'Confirm your email before paying.');
   if (req.data?.consent !== true) throw new HttpsError('failed-precondition', 'Agree to the terms and the early start first.');
 
   const cartSnap = await db.doc(`carts/${auth.uid}`).get();
@@ -203,7 +209,7 @@ exports.createCheckoutSession = onCall({ secrets: [STRIPE_SECRET_KEY], enforceAp
   const stripe = stripeClient();
   const session = await stripe.checkout.sessions.create({
     mode: 'payment',
-    customer_email: auth.token.email,
+    ...(guest ? {} : { customer_email: auth.token.email }),
     client_reference_id: orderRef.id,
     metadata: { orderId: orderRef.id, uid: auth.uid },
     payment_intent_data: { metadata: { orderId: orderRef.id, uid: auth.uid }, description: `Hyard Records order HYO-${orderRef.id.slice(0, 6).toUpperCase()}` },
@@ -228,7 +234,8 @@ exports.createCheckoutSession = onCall({ secrets: [STRIPE_SECRET_KEY], enforceAp
 
   await orderRef.set({
     uid: auth.uid,
-    email: auth.token.email,
+    email: guest ? '' : auth.token.email,
+    guest,
     items: lines.map(({ stripeName, unitAmount, quantity, ...rest }) => rest),
     total: totalCents / 100,
     currency: 'eur',
@@ -270,6 +277,41 @@ exports.cancelCheckout = onCall({ secrets: [STRIPE_SECRET_KEY] }, async (req) =>
   await ref.update({ status: 'cancelled', checkoutUrl: FieldValue.delete(), updatedAt: FieldValue.serverTimestamp() });
   return { status: 'cancelled' };
 });
+
+// Guest checkout: after payment, the email the buyer typed at Stripe becomes their account.
+// - New email: the guest's anonymous account gets that email and a random password, so the browser they
+//   paid in stays signed in as a normal account. The receipt carries a link to set their own password.
+//   The email stays unverified until they use that link (anyone can type any email at Stripe).
+// - Email that already has an account: the order moves to that account (we can't sign them in without
+//   their password), and guestUid lets the guest browser still see the confirmation page.
+// Never throws: a problem here must not stop the receipt or make Stripe retry.
+async function claimGuest(ref, order, session) {
+  const email = String(session.customer_details?.email || session.customer_email || '').trim().toLowerCase();
+  if (!email) { logger.warn('Guest order without an email', { order: ref.id }); return {}; }
+  const now = FieldValue.serverTimestamp();
+  try {
+    let existing = null;
+    try { existing = await admin.auth().getUserByEmail(email); } catch (err) { if (err.code !== 'auth/user-not-found') throw err; }
+    if (existing && existing.uid !== order.uid) {
+      await ref.update({ uid: existing.uid, guestUid: order.uid, email, updatedAt: now });
+      logger.info('Guest order added to an existing account', { order: ref.id });
+      return { existingAccount: true };
+    }
+    await admin.auth().updateUser(order.uid, { email, emailVerified: false, password: crypto.randomBytes(24).toString('base64url') });
+    const name = String(session.customer_details?.name || '').slice(0, 80);
+    await db.doc(`users/${order.uid}`).set({ name, stageName: '', email, links: {}, createdAt: now }, { merge: true });
+    await ref.update({ email, accountCreated: true, updatedAt: now });
+    const site = SITE_URL.value().replace(/\/$/, '');
+    let setPasswordUrl = '';
+    try { setPasswordUrl = await admin.auth().generatePasswordResetLink(email, { url: `${site}/dashboard` }); } catch (err) { logger.warn('No set-password link', { order: ref.id, message: err.message }); }
+    logger.info('Guest turned into an account', { order: ref.id });
+    return { setPasswordUrl: setPasswordUrl || `${site}/account`, email };
+  } catch (err) {
+    logger.error('Guest account failed', { order: ref.id, message: err.message });
+    await ref.update({ email, updatedAt: now }).catch(() => {});
+    return {};
+  }
+}
 
 // Stripe → us. Set the endpoint in Stripe: Developers → Webhooks → Add endpoint
 //   https://europe-west1-<project-id>.cloudfunctions.net/stripeWebhook
@@ -328,7 +370,8 @@ exports.stripeWebhook = onRequest({ secrets: [STRIPE_SECRET_KEY, STRIPE_WEBHOOK_
               } : {}),
             });
             await db.doc(`carts/${order.uid}`).delete().catch(() => {});
-            await sendReceipt(ref, { amountPaid: (obj.amount_total || 0) / 100, name: obj.customer_details?.name || '' });
+            const account = order.guest ? await claimGuest(ref, order, obj) : {};
+            await sendReceipt(ref, { amountPaid: (obj.amount_total || 0) / 100, name: obj.customer_details?.name || '', ...account });
           }
         } else {
           // Bank transfer style payments: paid later, Stripe sends async_payment_succeeded

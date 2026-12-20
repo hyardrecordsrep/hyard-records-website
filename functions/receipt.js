@@ -36,6 +36,11 @@ const T = {
     pIntro: (name) => `${name ? `Hi ${name}, t` : 'T'}hank you for your purchase! Here's your receipt, and your download is ready below.`,
     downloads: 'Your downloads',
     download: 'Download',
+    accTitle: 'Your Hyard account',
+    accNew: (email) => `We made a Hyard account for you with ${email}, so your orders and downloads are saved in one place. You're already signed in on the device you paid with. Set a password to log in anywhere else.`,
+    accButton: 'Set your password',
+    accExisting: (email) => `${email} already has a Hyard account, so we added this order to it. Log in to see it under My orders.`,
+    accLogin: 'Log in',
     pButton: 'Go to My orders',
     platforms: { win: 'Windows', mac: 'Mac' },
     pluginStep: 'Plugins come in a Windows and a Mac version: pick the one for your computer.',
@@ -75,6 +80,11 @@ const T = {
     pIntro: (name) => `${name ? `Bok ${name}, h` : 'H'}vala na kupnji! Ovo je vaša potvrda, a preuzimanje vas čeka ispod.`,
     downloads: 'Vaša preuzimanja',
     download: 'Preuzmi',
+    accTitle: 'Vaš Hyard račun',
+    accNew: (email) => `Napravili smo vam Hyard račun s adresom ${email}, pa su vaše narudžbe i preuzimanja spremljeni na jednom mjestu. Na uređaju s kojeg ste platili već ste prijavljeni. Postavite lozinku za prijavu bilo gdje drugdje.`,
+    accButton: 'Postavite lozinku',
+    accExisting: (email) => `${email} već ima Hyard račun, pa smo ovu narudžbu dodali na njega. Prijavite se i pronađite je pod Moje narudžbe.`,
+    accLogin: 'Prijava',
     pButton: 'Idi na Moje narudžbe',
     platforms: { win: 'Windows', mac: 'Mac' },
     pluginStep: 'Pluginovi dolaze u verziji za Windows i za Mac: odaberite onu za svoje računalo.',
@@ -157,6 +167,8 @@ const DISPLAY = "font:900 30px/1.1 'Arial Black',Helvetica,Arial,sans-serif;lett
  * @param {string} [o.lang]      'en' | 'hr'
  * @param {string} o.site        https://hyardrecords.com
  * @param {boolean} [o.forLabel] the label's copy
+ * @param {string} [o.setPasswordUrl] guest checkout: link to set a password for the new account
+ * @param {boolean} [o.existingAccount] guest checkout: the email already had an account
  * @param {string} [o.footerNote] extra line under the total (VAT wording, once known)
  */
 function buildReceipt(o) {
@@ -199,6 +211,15 @@ function buildReceipt(o) {
             <td style="padding:14px 16px;color:#ffffff;${BODY}">${esc(g.title)}</td>
             <td align="right" style="padding:10px 12px;white-space:nowrap;">${g.links.map((d) => `<a href="${esc(d.url)}" style="display:inline-block;margin:2px 0 2px 6px;background:#ffffff;color:#000000;font:900 13px/1 'Arial Black',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:12px 18px;">${esc(d.platform ? t.platforms[d.platform] : t.download)}</a>`).join('')}</td>
           </tr></table>`).join('')}
+        </td></tr>` : '';
+
+  const accText = o.forLabel ? '' : o.setPasswordUrl ? t.accNew(o.email) : o.existingAccount ? t.accExisting(o.email) : '';
+  const accUrl = o.setPasswordUrl || `${site}/account?next=dashboard%23orders`;
+  const accBlock = accText ? `
+        <tr><td style="padding:32px 32px 0;">
+          <p style="margin:0 0 12px;color:#8a8a8a;${MONO}">${esc(t.accTitle)}</p>
+          <p style="margin:0 0 16px;color:#d6d6d6;${BODY}">${esc(accText)}</p>
+          <a href="${esc(accUrl)}" style="display:inline-block;background:#ffffff;color:#000000;font:900 13px/1 'Arial Black',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:12px 18px;">${esc(o.setPasswordUrl ? t.accButton : t.accLogin)}</a>
         </td></tr>` : '';
 
   const rows = o.items.map((it) => `
@@ -277,6 +298,7 @@ function buildReceipt(o) {
         </td></tr>
 
 ${dlBlock}
+${accBlock}
         <tr><td align="center" style="padding:32px 32px 0;">
           <a href="${esc(orderUrl)}" style="display:inline-block;background:#ffffff;color:#000000;font:900 15px/1 'Arial Black',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:18px 34px;">${esc(buttonText)}</a>
         </td></tr>
@@ -327,6 +349,7 @@ ${dlBlock}
     `${t.total}: ${total}`,
     o.footerNote || '',
     '',
+    ...(accText ? [`${t.accTitle}:`, accText, `${o.setPasswordUrl ? t.accButton : t.accLogin}: ${accUrl}`, ''] : []),
     ...(downloads.length && !o.forLabel ? [`${t.downloads}:`, ...downloads.map((d) => `${d.title}${d.platform ? ` (${t.platforms[d.platform]})` : ''}: ${d.url}`), ''] : []),
     `${buttonText}: ${orderUrl}`,
     '',

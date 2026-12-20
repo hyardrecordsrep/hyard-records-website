@@ -1,5 +1,5 @@
 // Product page (/product?p={id}): pictures, full description, preview player and the buy button.
-// Anyone can look; buying needs an account, so signed-out visitors get "Log in to buy".
+// Anyone can look and buy; visitors without an account check out as a guest (see HyardFirebase.ensureUser).
 (() => {
   const H = window.HyardFirebase;
   const SV = window.HyardServices;
@@ -75,7 +75,7 @@
     const fb = fb0;
     const user = await H.userReady;
     const { F, db } = fb;
-    const uid = user ? user.uid : null;
+    let uid = user ? user.uid : null;
 
     let p = null;
     try {
@@ -219,12 +219,6 @@
         $('pp-buy').innerHTML = '<button type="button" class="news-btn display is-soon" disabled>Coming soon</button>\n          <p class="mono muted pp-buy-note">Not out yet. Follow <a href="https://instagram.com/hyardrecords" target="_blank" rel="noopener">@hyardrecords</a> to hear when it drops.</p>';
         return;
       }
-      if (!uid) {
-        const next = encodeURIComponent(`product?p=${p.id}`);
-        $('pp-buy').innerHTML = `<a class="news-btn display" href="account?mode=signup&next=${next}">Log in to buy <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <p class="mono muted pp-buy-note">Make an account or <a href="account?next=${next}">log in</a> to add this to your cart.</p>`;
-        return;
-      }
       $('pp-buy').innerHTML = owned
         ? '<a class="news-btn display" href="dashboard#orders">Bought · Download <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>'
         : inCart
@@ -240,9 +234,15 @@
     renderBuy();
     $('pp-buy').addEventListener('click', async (e) => {
       const add = e.target.closest('#pp-add');
-      if (!add || !uid || soon) return;
+      if (!add || soon) return;
       add.disabled = true;
       try {
+        // No account needed: the first "Add to cart" makes a guest, who gets a real account after paying
+        if (!uid) {
+          const u = await H.ensureUser();
+          if (!u) { location.assign(`account?mode=signup&next=${encodeURIComponent(`product?p=${p.id}`)}`); return; }
+          uid = u.uid;
+        }
         const items = await SV.addToCart(fb, uid, { productId: p.id });
         inCart = true;
         renderBuy();

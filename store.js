@@ -1,5 +1,6 @@
 // Store (/store): three tiles (Services, Products, Merch). Services and products can be browsed by
-// anyone; adding to the cart needs an account, so signed-out visitors get "Log in to buy" instead.
+// anyone, and buying needs no account: the first "Add to cart" makes a guest, who gets a real
+// account with the email they pay with (see HyardFirebase.ensureUser and claimGuest in functions).
 (() => {
   const H = window.HyardFirebase;
   const SV = window.HyardServices;
@@ -47,12 +48,19 @@
       return;
     }
     const user = await H.userReady;
-    const uid = user ? user.uid : null;
-    $('store-account').hidden = !!uid;
+    // No account needed to buy: the first "Add to cart" makes a guest (see HyardFirebase.ensureUser)
+    let uid = user ? user.uid : null;
+    $('store-account').hidden = !!user && !H.isGuest(user);
     document.querySelectorAll('[data-cart-only]').forEach((a) => { a.hidden = !uid; });
-    const buyButton = (cls, disabled) => (uid
-      ? `<button type="button" class="news-btn display ${cls}"${disabled ? ' disabled' : ''}>Add to cart <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>`
-      : `<a class="news-btn display" href="${esc(loginHref())}" data-login>Log in to buy <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>`);
+    const needUid = async () => {
+      if (uid) return uid;
+      const u = await H.ensureUser();
+      if (!u) { location.assign(loginHref()); return null; }
+      uid = u.uid;
+      document.querySelectorAll('[data-cart-only]').forEach((a) => { a.hidden = false; });
+      return uid;
+    };
+    const buyButton = (cls, disabled) => `<button type="button" class="news-btn display ${cls}"${disabled ? ' disabled' : ''}>Add to cart <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>`;
     // The login link always brings people back to the section they were on
     document.addEventListener('click', (e) => { const a = e.target.closest('[data-login]'); if (a) a.href = loginHref(); });
 
@@ -111,12 +119,13 @@
     grid.addEventListener('input', (e) => { const c = e.target.closest('.svc'); if (c) updateCard(c); });
     grid.addEventListener('click', async (e) => {
       const btn = e.target.closest('.svc-add');
-      if (!btn || !uid) return;
+      if (!btn) return;
       const card = btn.closest('.svc');
       const opt = card.querySelector('input[type=radio]:checked').value;
       const tracks = Number(card.querySelector('.svc-tracks input').value) || 1;
       btn.disabled = true;
       try {
+        if (!(await needUid())) return;
         const items = await SV.addToCart(fb, uid, { serviceId: card.dataset.svc, option: opt, tracks });
         $('svc-status').innerHTML = `Added to your cart. <a href="cart">Go to cart (${items.length})</a>`;
       } catch (err) { $('svc-status').textContent = err.code === 'cart/full' ? err.message : H.message(err); }
@@ -209,9 +218,10 @@
         return;
       }
       const add = e.target.closest('.prod-add');
-      if (!add || !uid || SV.isSoon(p)) return;
+      if (!add || SV.isSoon(p)) return;
       add.disabled = true;
       try {
+        if (!(await needUid())) return;
         const items = await SV.addToCart(fb, uid, { productId: p.id });
         inCart.add(p.id);
         $('prod-status').innerHTML = `${esc(p.title)} is in your cart. <a href="cart">Go to cart (${items.length})</a>`;

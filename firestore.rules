@@ -85,7 +85,9 @@ service cloud.firestore {
     // Orders: only the server creates them and marks them paid.
     // Artists can add a brief and their files; the label moves the work along and adds the finished files.
     match /orders/{id} {
-      allow read: if ownsDoc() || isAdmin();
+      // guestUid: a guest paid with an email that already had an account, so the order moved there;
+      // the guest browser can still read it for the confirmation page
+      allow read: if ownsDoc() || isAdmin() || (signedIn() && resource.data.get('guestUid', '') == request.auth.uid);
       allow create, delete: if false;
       allow update: if (
           ownsDoc()

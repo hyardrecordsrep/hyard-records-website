@@ -67,13 +67,41 @@
     btn.classList.toggle('is-sending', on);
     form.querySelector('.form-status').textContent = text;
   };
-  const done = () => { location.replace(H.nextPage()); };
+  // A guest who logs in or signs up keeps what they put in their cart
+  let carry = null;
+  let doneRun = false;
+  const done = async () => {
+    if (doneRun) return;
+    doneRun = true;
+    try {
+      const fb = await H.ready;
+      const u = (fb.auth && fb.auth.currentUser)
+        || await new Promise((resolve) => { const stop = fb.A.onAuthStateChanged(fb.auth, (x) => { setTimeout(() => stop(), 0); resolve(x); }); });
+      if (carry && carry.items.length && u && u.uid !== carry.uid) {
+        const ref = fb.F.doc(fb.db, 'carts', u.uid);
+        const snap = await fb.F.getDoc(ref);
+        const mine = snap.exists() ? (snap.data().items || []) : [];
+        const have = new Set(mine.filter((i) => i.productId).map((i) => i.productId));
+        const add = carry.items.filter((i) => !i.productId || !have.has(i.productId));
+        const items = [...mine, ...add].slice(0, 20);
+        await fb.F.setDoc(ref, { items, updatedAt: fb.F.serverTimestamp() });
+        H.setCartHint(items.length);
+      }
+    } catch (err) { console.warn('Cart not carried over', err); }
+    location.replace(H.nextPage());
+  };
 
   H.ready.then(async (fb) => {
     if (!fb.configured) { off.hidden = false; return; }
     const { A, F, auth, db } = fb;
     const user = await H.userReady;
-    if (user) { done(); return; }
+    if (user && !H.isGuest(user)) { done(); return; }
+    if (user) {
+      try {
+        const snap = await F.getDoc(F.doc(db, 'carts', user.uid));
+        carry = { uid: user.uid, items: snap.exists() ? (snap.data().items || []) : [] };
+      } catch { carry = null; }
+    }
     box.hidden = false;
     const mode = new URLSearchParams(location.search).get('mode');
     show(mode === 'signup' ? 'signup' : 'login', false);
