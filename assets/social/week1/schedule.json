@@ -691,6 +691,38 @@
    "tiktok": false,
    "status": "approved",
    "format": "FL footage montage + voice"
+  },
+  {
+   "id": "w3-lmh-sub-phone",
+   "when": "2026-12-20T12:00:00Z",
+   "zagreb": "Sun 20 Dec 13:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-lmh-sub-phone.mp4"
+   ],
+   "caption": "Your sub disappears on phone speakers? Copy it, saturate the copy, then keep only the overtones that are in key: the octaves and the fifth of the note. Phones play those overtones and your ear fills in the low end. Plain saturation also adds a major third, which sounds out of key.\n\nPhone view is simulated (everything under 250 Hz removed).\nLove Me Hard by @blurfnes, out on Hyard Records.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #mixingtips #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "waveform A/B + voice"
+  },
+  {
+   "id": "w3-darkside-7steps",
+   "when": "2026-12-20T18:00:00Z",
+   "zagreb": "Sun 20 Dec 19:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-darkside-7steps.mp4"
+   ],
+   "caption": "Dark electronic in 7 steps: a four-on-the-floor kick, a sub on the root note, a dark synth with its lows cut, an arp in E minor, a build with a thinner kick and no sub, cut the kick two beats before the drop, then drop it.\n\nExample: Dark Side by @blurfnes, unreleased.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "FL footage, reference part lengths + voice"
   }
  ],
  "approved": "2026-12-06",
