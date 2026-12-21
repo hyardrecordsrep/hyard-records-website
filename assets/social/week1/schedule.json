@@ -723,6 +723,22 @@
    "tiktok": false,
    "status": "approved",
    "format": "FL footage, reference part lengths + voice"
+  },
+  {
+   "id": "w4-disturbance-hats",
+   "when": "2026-12-21T10:15:00Z",
+   "zagreb": "Mon 21 Dec ~11:15 (posted by hand, user said drop it now)",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-disturbance-hats.mp4"
+   ],
+   "caption": "Your hi-hats sound robotic? Every hit is the same volume.\n\nHit the beat hard, the rest softer. Same notes, only the velocity changed.\n\nExample: the closed hats in Disturbance by @blurfnes.\n\nSave this for your next beat.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": true,
+   "status": "posted-manually",
+   "format": "LMH-style motion + real FL takes + voice"
   }
  ],
  "approved": "2026-12-06",
