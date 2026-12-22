@@ -739,6 +739,35 @@
    "tiktok": true,
    "status": "posted-manually",
    "format": "LMH-style motion + real FL takes + voice"
+  },
+  {
+   "id": "w4-brejcha-lead",
+   "when": "2026-12-22T12:00:00Z",
+   "zagreb": "Tue 22 Dec 13:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-brejcha-lead.mp4"
+   ],
+   "caption": "How to make a Boris Brejcha-style lead in Serum 2, starting from an empty preset.\n\nOne saw, an octave up. Mono, legato and glide so the notes slide. A low-pass with a little resonance, then an envelope on the cutoff: short decay, no sustain. A quarter-note delay, low in the mix.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+   "tiktok": false,
+   "status": "approved",
+   "format": "LMH-style motion + real FL take (Serum 2 from Init) + voice"
+  },
+  {
+   "id": "w4-friction-build",
+   "when": "2026-12-22T18:00:00Z",
+   "zagreb": "Tue 22 Dec 19:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-friction-build.mp4"
+   ],
+   "caption": "The drop isn't the hard part. The build is.\n\nIn Friction by @blurfnes the kick is gone for 32 bars. The snares come in first, then the hats. The kick only comes back on the drop.\n\nHow long is the build in your last track?\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "LMH-style motion + FL playlist take + voice (opinion)"
   }
  ],
  "approved": "2026-12-06",
