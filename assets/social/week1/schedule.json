@@ -810,6 +810,19 @@
       "tiktok": false,
       "status": "approved",
       "format": "Analogy-world motion graphics (club), 60 fps, voice + Mixkit SFX"
+    },
+    {
+      "id": "w5-reverb-cave",
+      "when": "2026-12-24T18:00:00Z",
+      "zagreb": "Thu 24 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-reverb-cave.mp4"
+      ],
+      "caption": "Your reverb turns your track into soup? Don't turn it down.\n\nPicture a cave: you shout, and the echo swallows your next word. Three settings fix it:\n\n1. Pre-delay: give the dry hit 30 ms before the reverb answers.\n2. Low cut: cut the reverb under 300 Hz. Here that takes about 16 dB of rumble out.\n3. Decay: make the tail one beat long (0.46 s at 130 BPM), so it dies before the next stab.\n\nSave this for your next mixdown.\n\n#darkelectronic #mixingtips #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Analogy-world motion graphics (cave), 60 fps, voice + Mixkit SFX"
     }
   ],
   "approved": "2026-12-06",
