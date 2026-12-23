@@ -28,7 +28,7 @@
   // ---------- Tabs (the address hash picks the section) ----------
   const TABS = ['overview', 'submit', 'demos', 'orders', 'profile', 'security'];
   // Services and products moved to the Store page: send old links there
-  if (/^#(services|products)$/.test(location.hash)) { location.replace(`store${location.hash}`); return; }
+  if (/^#(services|products)$/.test(location.hash)) { location.replace(location.hash === '#services' ? 'services' : 'plugins'); return; }
   const showTab = (focus) => {
     const name = TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'overview';
     document.querySelectorAll('[data-panel]').forEach((p) => { p.hidden = p.id !== name; });

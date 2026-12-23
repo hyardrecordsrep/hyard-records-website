@@ -1,4 +1,4 @@
-// Store (/store): three tiles (Plugins, Services, Merch). Plugins link to their own landing pages (AutoVox: /autovox). Services and products can be browsed by
+// Services page (/services): production, mixing and mastering. (Plugins live on /plugins, AutoVox on /autovox.) Services can be browsed by
 // anyone, and buying needs no account: the first "Add to cart" makes a guest, who gets a real
 // account with the email they pay with (see HyardFirebase.ensureUser and claimGuest in functions).
 (() => {
@@ -6,42 +6,14 @@
   const SV = window.HyardServices;
   const $ = (id) => document.getElementById(id);
   const esc = H.esc;
-  const TABS = ['plugins', 'services'];
-  // Old links to store#products now open the plugins
-  if (location.hash === '#products') history.replaceState(null, '', '#plugins');
+  // After logging in, come back here
+  document.querySelectorAll('[data-store-login]').forEach((a) => {
+    const u = new URL(a.getAttribute('href'), location.href);
+    u.searchParams.set('next', 'services');
+    a.setAttribute('href', `account${u.search}`);
+  });
 
-  // ---------- Tiles: the address hash opens a section (store#services, store#products) ----------
-  const showTab = (scroll) => {
-    const name = TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : '';
-    document.querySelectorAll('[data-store-panel]').forEach((p) => { p.hidden = p.id !== name; });
-    document.querySelectorAll('[data-store-tab]').forEach((a) => {
-      const on = a.dataset.storeTab === name;
-      a.classList.toggle('is-active', on);
-      if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-    });
-    document.querySelector('.store-hub').classList.toggle('has-active', !!name);
-    // After logging in, come back to the same section
-    document.querySelectorAll('[data-store-login]').forEach((a) => {
-      const u = new URL(a.getAttribute('href'), location.href);
-      u.searchParams.set('next', `store${name ? `#${name}` : ''}`);
-      a.setAttribute('href', `account${u.search}`);
-    });
-    if (scroll && name) {
-      const top = $(name).getBoundingClientRect().top + window.scrollY - 100;
-      window.scrollTo({ top, behavior: 'smooth' });
-    }
-    if (window.hyardObserve) window.hyardObserve();
-  };
-  window.addEventListener('hashchange', () => showTab(true));
-  showTab(false);
-  if (location.hash) requestAnimationFrame(() => showTab(true));
-
-  // Merch: "Coming soon" on hover, focus or tap
-  const merch = document.querySelector('.store-soon');
-  merch.addEventListener('click', () => merch.classList.toggle('is-flipped'));
-  merch.addEventListener('mouseleave', () => merch.classList.remove('is-flipped'));
-
-  const loginHref = () => `account?mode=signup&next=${encodeURIComponent(`store${location.hash || ''}`)}`;
+  const loginHref = () => 'account?mode=signup&next=services';
 
   H.ready.then(async (fb) => {
     if (!fb.configured) {

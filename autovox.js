@@ -22,6 +22,22 @@
     mods.forEach((m) => io.observe(m));
   }
 
+  // ---------- Buy bar: slides in once the main buy box has scrolled away ----------
+  const bar = $('av-bar');
+  const box = $('av-buybox');
+  if (bar && box && 'IntersectionObserver' in window) {
+    const nav = document.querySelector('.nav');
+    const place = () => { bar.style.top = `${nav ? nav.getBoundingClientRect().bottom : 0}px`; };
+    place();
+    window.addEventListener('resize', place);
+    new IntersectionObserver(([e]) => {
+      const show = !e.isIntersecting && e.boundingClientRect.top < 0;
+      place();
+      bar.classList.toggle('is-on', show);
+      bar.setAttribute('aria-hidden', show ? 'false' : 'true');
+    }).observe(box);
+  }
+
   // ---------- Buy ----------
   const boxes = [...document.querySelectorAll('[data-av-buy]')];
   const status = (html) => document.querySelectorAll('[data-av-status]').forEach((el) => { el.innerHTML = html; });
@@ -46,13 +62,11 @@
     const arrow = '<svg aria-hidden="true"><use href="#i-arrow"/></svg>';
     const render = () => boxes.forEach((b) => {
       b.innerHTML = owned ? `<a class="news-btn display" href="dashboard#orders">Bought · Download ${arrow}</a>`
-        : soon ? '<button type="button" class="news-btn display is-soon" disabled>Coming soon</button><p class="mono muted av-buy-note">Not out yet. Follow <a href="https://instagram.com/hyardrecords" target="_blank" rel="noopener">@hyardrecords</a> to hear when it drops.</p>'
+        : soon ? `<a class="news-btn display" href="https://instagram.com/hyardrecords" target="_blank" rel="noopener">Get notified ${arrow}</a><p class="mono muted av-buy-note">Not out yet. Follow @hyardrecords on Instagram to hear the day it comes out.</p>`
         : inCart ? `<a class="news-btn display" href="cart">In your cart · Checkout ${arrow}</a>`
         : `<button type="button" class="news-btn display" data-av-add${priced ? '' : ' disabled'}>Buy AutoVox ${arrow}</button><p class="mono muted av-buy-note">No account needed. Pay with your email; the Windows and Mac downloads arrive straight after.</p>`;
     });
     render();
-    // "Coming soon" is on the button already, so the price line steps aside
-    document.querySelectorAll('.av-price').forEach((el) => { el.hidden = soon; });
     document.addEventListener('click', async (e) => {
       const add = e.target.closest('[data-av-add]');
       if (!add || soon) return;

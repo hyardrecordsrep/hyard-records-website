@@ -1165,7 +1165,7 @@
     let pageIndex = [
       ['Home', './', 'Page'], ['About the label', 'about', 'Page'], ['Artists', 'artists', 'Page'], ['Events', 'events', 'Page'],
       ['News', 'news', 'Page'], ['Search releases', 'releases', 'Page'], ['Send your demo', 'contact', 'Page'], ['Contact', 'get-in-touch', 'Page'],
-      ['Press kit', 'press', 'Page'], ['Store', 'store', 'Page'], ['Services', 'store#services', 'Page'], ['Products', 'store#products', 'Page'],
+      ['Press kit', 'press', 'Page'], ['Plugins', 'plugins', 'Page'], ['Services', 'services', 'Page'], ['AutoVox', 'autovox', 'Page'],
       ['Log in / Sign up', 'account', 'Page'], ['Terms of service', 'terms', 'Page'], ['Privacy policy', 'privacy', 'Page'],
     ].map(([name, href, kind]) => ({ name, href, kind }));
     const extraPages = Promise.all([
