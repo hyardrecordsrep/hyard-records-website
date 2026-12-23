@@ -823,6 +823,42 @@
       "tiktok": false,
       "status": "approved",
       "format": "Analogy-world motion graphics (cave), 60 fps, voice + Mixkit SFX"
+    },
+    {
+      "id": "st-1224-today",
+      "when": "2026-12-24T10:00:00Z",
+      "zagreb": "Thu 24 Dec 11:00",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1224-a.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "st-1224-mud",
+      "when": "2026-12-24T12:30:00Z",
+      "zagreb": "Thu 24 Dec 13:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1224-b.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "st-1224-cave",
+      "when": "2026-12-24T18:30:00Z",
+      "zagreb": "Thu 24 Dec 19:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1224-c.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
     }
   ],
   "approved": "2026-12-06",
