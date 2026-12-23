@@ -768,6 +768,35 @@
    "tiktok": false,
    "status": "approved",
    "format": "LMH-style motion + FL playlist take + voice (opinion)"
+  },
+  {
+   "id": "w4-innerbloom-off-grid",
+   "when": "2026-12-23T12:00:00Z",
+   "zagreb": "Wed 23 Dec 13:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-innerbloom-off-grid.mp4"
+   ],
+   "caption": "Your MIDI sounds like a robot?\n\nThis is my live version of Innerbloom by RÜFÜS DU SOL, played in by hand, not quantized. Not one lead note sits on the grid: 41 ms early, 36 ms late. The pluck drags behind the beat. That's why it breathes.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+   "tiktok": false,
+   "status": "approved",
+   "format": "LMH-style motion (timing strips from the FLP) + live performance audio/clip + voice"
+  },
+  {
+   "id": "w4-eternal-pump-curve",
+   "when": "2026-12-23T18:00:00Z",
+   "zagreb": "Wed 23 Dec 19:00",
+   "type": "REELS",
+   "media": [
+    "https://hyardrecords.com/assets/social/week2/reel-eternal-pump-curve.mp4"
+   ],
+   "caption": "Your kick buries the low end? Skip the compressor.\n\nIn Eternal by @blurfnes, ShaperBox 3 on the melody bus draws a volume curve synced to quarter notes. It dips everything under 230 Hz on every beat, so the kick has room.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+   "user_tags": [
+    "blurfnes"
+   ],
+   "tiktok": false,
+   "status": "approved",
+   "format": "LMH-style motion (volume-curve lanes) + FL exports on/off + voice"
   }
  ],
  "approved": "2026-12-06",
