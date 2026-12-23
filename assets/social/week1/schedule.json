@@ -1,807 +1,820 @@
 {
- "account": "instagram_insack-meak",
- "ig_user_id": "41341018538814765",
- "timezone_note": "when = UTC; zagreb = local time (CET, UTC+1)",
- "items": [
-  {
-   "id": "reel8",
-   "when": "2026-12-07T11:00:00Z",
-   "zagreb": "12:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel8.mp4"
-   ],
-   "caption": "Our newest release. Tell us in the comments if it's on your playlist yet.\n\nOne More Time by Blurfnes came out on 27 November. It's dark electronic music with the hard synth bass Hyard is built on. Catalog number HYD-030.\n\nOut now on all platforms. Link in bio.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
-   "status": "approved",
-   "format": "Drop · One More Time (posted early as a test, 6 Dec)"
-  },
-  {
-   "id": "reel1",
-   "when": "2026-12-07T16:00:00Z",
-   "zagreb": "17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel1.mp4"
-   ],
-   "caption": "38 bounces in one folder. Which version would you have stopped at?\n\nSpeed of Sound by Blurfnes went through 38 versions before it was done. V1 is the first bounce, the last one is what came out on Hyard Records (HYD-013).\n\nProducers: if your track is stuck at version 4, we mix and master for other artists too. Details on hyardrecords.com.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
-   "status": "approved",
-   "format": "Before/after · Speed of Sound, V1 → V38 · \"This track took 38 versions.\""
-  },
-  {
-   "id": "story1a",
-   "when": "2026-12-07T16:30:00Z",
-   "zagreb": "17:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story1a.jpg"
-   ],
-   "status": "approved"
-  },
-  {
-   "id": "reel9",
-   "when": "2026-12-07T19:00:00Z",
-   "zagreb": "20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel9.mp4"
-   ],
-   "caption": "Some songs start on a dancefloor. This one started with a proposal.\n\nRave Saint proposed to his girlfriend in the last minute of Boris Brejcha's set at EXIT 2022. That season became his first single, with her vocals on it. Spirit is where his sound is now.\n\nFollow for more stories behind the releases.\n\n#darkelectronic #ravesaint #exitfestival #electronicmusic #hyardrecords",
-   "status": "approved",
-   "format": "Story · Rave Saint's EXIT proposal (Spirit) · \"EXIT festival, 2022.\""
-  },
-  {
-   "id": "story1b",
-   "when": "2026-12-07T20:30:00Z",
-   "zagreb": "21:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story1b.jpg"
-   ],
-   "status": "approved"
-  },
-  {
-   "id": "reel2",
-   "when": "2026-12-08T11:00:00Z",
-   "zagreb": "12:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel2.mp4"
-   ],
-   "caption": "Kick, bass, hats, lead, vocal. Which layer made it for you?\n\nGive Me Techno by Blurfnes and Rave Saint, taken apart stem by stem, then put back together.\n\nComment the layer.\n\n#darkelectronic #musicproducer #stems #ravesaint #hyardrecords",
-   "status": "approved",
-   "format": "Layer by layer · Give Me Techno stems · \"One drop. Built one layer at a time.\""
-  },
-  {
-   "id": "carousel-catalog",
-   "when": "2026-12-08T13:00:00Z",
-   "zagreb": "14:00",
-   "type": "CAROUSEL",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/catalog-01.jpg",
-    "https://hyardrecords.com/assets/social/week1/catalog-02.jpg",
-    "https://hyardrecords.com/assets/social/week1/catalog-03.jpg",
-    "https://hyardrecords.com/assets/social/week1/catalog-04.jpg",
-    "https://hyardrecords.com/assets/social/week1/catalog-05.jpg",
-    "https://hyardrecords.com/assets/social/week1/catalog-06.jpg",
-    "https://hyardrecords.com/assets/social/week1/catalog-07.jpg"
-   ],
-   "caption": "30 releases in two years, from one label in Zagreb. This is where to start.\n\nHyard Records is an independent dark electronic label. Blurfnes, Rave Saint and nick. make dark electronic music with hard synth basses and raw analog textures.\n\nSave this so you have the start-here list for later.\n\n#darkelectronic #electronicmusic #independentlabel #zagreb #hyardrecords",
-   "status": "approved"
-  },
-  {
-   "id": "reel10",
-   "when": "2026-12-08T16:00:00Z",
-   "zagreb": "17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel10.mp4"
-   ],
-   "caption": "A or B? Comment before the reveal.\n\nWhat You Can Do by Blurfnes, from the Envision EP (HYD-008). One clip is the first draft, one is what came out.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
-   "status": "approved",
-   "format": "Guess A/B · What You Can Do, first draft vs release · reveal at the end"
-  },
-  {
-   "id": "story2a",
-   "when": "2026-12-08T16:30:00Z",
-   "zagreb": "17:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story2a.jpg"
-   ],
-   "status": "approved"
-  },
-  {
-   "id": "reel13",
-   "when": "2026-12-08T19:00:00Z",
-   "zagreb": "20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel13.mp4"
-   ],
-   "caption": "19 versions of one remix. Where would you have stopped?\n\nThe Blurfnes remix of Inhale by Rave Saint (HYD-010), from the first bounce to version 19.\n\nComment the version number you'd have released.\n\n#darkelectronic #remix #musicproducer #ravesaint #hyardrecords",
-   "status": "approved",
-   "format": "Before/after · Inhale (Blurfnes Remix), V1 → V19"
-  },
-  {
-   "id": "story2b",
-   "when": "2026-12-08T20:30:00Z",
-   "zagreb": "21:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story2b.jpg"
-   ],
-   "status": "approved"
-  },
-  {
-   "id": "reel3",
-   "when": "2026-12-09T11:00:00Z",
-   "zagreb": "12:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel3.mp4"
-   ],
-   "caption": "Fate started as an orchestra piece. Then it got a drop.\n\nBlurfnes spent six years on oboe and piano and two years in an orchestra before he made electronic music. Fate (HYD-023) came out with both versions.\n\nComment orchestra or electronic.\n\n#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords",
-   "status": "approved",
-   "format": "Twist · Fate, orchestra → electronic"
-  },
-  {
-   "id": "reel11",
-   "when": "2026-12-09T16:00:00Z",
-   "zagreb": "17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel11.mp4"
-   ],
-   "caption": "Count along with the dots and drop your guess in the comments. No cheating, the answer's at the end.\n\nThis is Mainstage Suspension by Blurfnes (HYD-029). It's a long build-up, so take your time with it.\n\n#darkelectronic #musicproducer #guessthebpm #blurfnes #hyardrecords",
-   "status": "approved",
-   "format": "Game · Guess the BPM (Mainstage Suspension), answer at the end"
-  },
-  {
-   "id": "story3a",
-   "when": "2026-12-09T16:30:00Z",
-   "zagreb": "17:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story3a.jpg"
-   ],
-   "status": "approved"
-  },
-  {
-   "id": "reel12",
-   "when": "2026-12-09T19:00:00Z",
-   "zagreb": "20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel12.mp4"
-   ],
-   "caption": "How a label from Zagreb started, in five lines.\n\nBlurfnes trained on oboe and piano, played in an orchestra, then moved to synths. In 2024 he started Hyard Records. 30 releases later, we're listening for the next artist.\n\nProducers making dark electronic music: send your demo through hyardrecords.com.\n\n#darkelectronic #senddemos #musicproducer #independentlabel #hyardrecords",
-   "status": "paused",
-   "format": "Story · how the label started + demo call (Maximus)"
-  },
-  {
-   "id": "story3b",
-   "when": "2026-12-09T20:30:00Z",
-   "zagreb": "21:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story3b.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel4",
-   "when": "2026-12-10T11:00:00Z",
-   "zagreb": "12:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel4.mp4"
-   ],
-   "caption": "7 versions of Riot. Watch it change from the first bounce.\n\nVersion 1 to version 7, the one that came out on Hyard Records (HYD-018).\n\nComment the version.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Before/after · Riot, V1 → V7"
-  },
-  {
-   "id": "carousel-autovox",
-   "when": "2026-12-10T13:00:00Z",
-   "zagreb": "14:00",
-   "type": "CAROUSEL",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/autovox-01.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-02.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-03.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-04.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-05.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-06.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-07.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-08.jpg",
-    "https://hyardrecords.com/assets/social/week1/autovox-09.jpg"
-   ],
-   "caption": "Seven plugins on every vocal? This is the one window that replaces them.\n\nAutoVox is our vocal chain plugin: breath control, pitch correction, gate, EQ, de-esser, four compressors, saturation, doubler, delay and reverb. Analyze listens for six seconds and sets the chain for you. Windows and Mac, VST3, AU and standalone.\n\nSave this for your next vocal session. AutoVox is €19.99 on hyardrecords.com.\n\n#vocalmixing #musicproducer #mixingtips #vocalchain #hyardrecords",
-   "status": "paused"
-  },
-  {
-   "id": "reel15",
-   "when": "2026-12-10T16:00:00Z",
-   "zagreb": "17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel15.mp4"
-   ],
-   "caption": "Comment 1 or 2, you only get one vote.\n\nDrop 1 is Friction by Blurfnes. Drop 2 is Close Encounters by Rave Saint. They're both on our label, they both live in Zagreb, and they'd both like to win this.\n\n#darkelectronic #electronicmusic #blurfnes #ravesaint #hyardrecords",
-   "status": "paused",
-   "format": "Poll · Friction (Blurfnes) vs Close Encounters (Rave Saint)"
-  },
-  {
-   "id": "story4a",
-   "when": "2026-12-10T16:30:00Z",
-   "zagreb": "17:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story4a.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel16",
-   "when": "2026-12-10T19:00:00Z",
-   "zagreb": "20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel16.mp4"
-   ],
-   "caption": "Soundfonts are supposed to be dead. Not on this track.\n\nnick. builds his sound from soundfonts in FL Studio, on purpose: hardstyle, metal and video-game music in one place. Miss Me is out now on Hyard Records (HYD-002).\n\nProducers: would you have guessed? Comment yes or no.\n\n#hardstyle #flstudio #soundfonts #musicproducer #hyardrecords",
-   "status": "paused",
-   "format": "Story · nick. builds hardstyle from soundfonts (Miss Me)"
-  },
-  {
-   "id": "story4b",
-   "when": "2026-12-10T20:30:00Z",
-   "zagreb": "21:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story4b.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel5",
-   "when": "2026-12-11T11:00:00Z",
-   "zagreb": "12:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel5.mp4"
-   ],
-   "caption": "Original or remaster: can you hear which is which?\n\nNo Time To Waste by Blurfnes came out in 2025, then again as a 2026 remaster (HYD-014). Same track, different master.\n\nComment A or B before the reveal. We master for other artists too, details on hyardrecords.com.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Guess A/B · No Time To Waste, 2025 original vs 2026 remaster"
-  },
-  {
-   "id": "reel17",
-   "when": "2026-12-11T16:00:00Z",
-   "zagreb": "17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel17.mp4"
-   ],
-   "caption": "8 bounces. Watch the drop get there.\n\nTaste of Your Love by Blurfnes (HYD-021), from the first bounce to the final version.\n\nComment the bounce you'd have stopped at.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Before/after · Taste of Your Love, V1 → V8"
-  },
-  {
-   "id": "story5a",
-   "when": "2026-12-11T16:30:00Z",
-   "zagreb": "17:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story5a.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel14",
-   "when": "2026-12-11T19:00:00Z",
-   "zagreb": "20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel14.mp4"
-   ],
-   "caption": "Ramiro (HYD-017), written twice: once for strings, once for the floor.\n\nBlurfnes writes a lot of his tracks twice: once for strings, once with synths. Here it is both ways.\n\nComment strings or synths.\n\n#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Twist · Ramiro, orchestra → electronic"
-  },
-  {
-   "id": "story5b",
-   "when": "2026-12-11T20:30:00Z",
-   "zagreb": "21:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story5b.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel6",
-   "when": "2026-12-12T11:00:00Z",
-   "zagreb": "12:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel6.mp4"
-   ],
-   "caption": "Metacol went from version 1 to version 8. Which would you have released?\n\nMetacol by Blurfnes (HYD-011), bounce by bounce.\n\nComment the version.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Before/after · Metacol, V1 → V8"
-  },
-  {
-   "id": "reel18",
-   "when": "2026-12-12T16:00:00Z",
-   "zagreb": "17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel18.mp4"
-   ],
-   "caption": "Comment 1 for the original, 2 for the remix. Pick a side.\n\nFirst you hear Inhale by Rave Saint. Then the remix Blurfnes made of it. Same song underneath, but they took it to pretty different places.\n\n#darkelectronic #remix #ravesaint #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Poll · Inhale original vs Blurfnes remix"
-  },
-  {
-   "id": "story6a",
-   "when": "2026-12-12T16:30:00Z",
-   "zagreb": "17:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story6a.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel19",
-   "when": "2026-12-12T19:00:00Z",
-   "zagreb": "20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel19.mp4"
-   ],
-   "caption": "One vocal, seven plugins, an hour gone. Every producer knows this part.\n\nAutoVox is our vocal chain plugin: breath control, pitch correction, gate, EQ, de-esser, four compressors, saturation, doubler, delay and reverb in one window. Analyze listens for six seconds and sets the chain. Windows and Mac, VST3, AU and standalone.\n\n€19.99 on hyardrecords.com. Link in bio.\n\n#vocalmixing #musicproducer #mixingtips #vocalchain #hyardrecords",
-   "status": "paused",
-   "format": "Story · AutoVox: \"You record a great vocal. Then you spend an hour stacking plugins.\""
-  },
-  {
-   "id": "story6b",
-   "when": "2026-12-12T20:30:00Z",
-   "zagreb": "21:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story6b.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel7",
-   "when": "2026-12-13T11:00:00Z",
-   "zagreb": "12:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel7.mp4"
-   ],
-   "caption": "Version 1 or version 5: which drop hits harder?\n\nDisturbance by Blurfnes (HYD-015), first bounce against the final one.\n\nComment 1 or 5.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Before/after · Disturbance, V1 → V5"
-  },
-  {
-   "id": "reel20",
-   "when": "2026-12-13T16:00:00Z",
-   "zagreb": "17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel20.mp4"
-   ],
-   "caption": "7 versions of Love Me Hard. Where would you have stopped?\n\nLove Me Hard by Blurfnes (HYD-012), from the first bounce to the release.\n\nComment the version.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Before/after · Love Me Hard, V1 → V7"
-  },
-  {
-   "id": "story7a",
-   "when": "2026-12-13T16:30:00Z",
-   "zagreb": "17:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story7a.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "reel21",
-   "when": "2026-12-13T19:00:00Z",
-   "zagreb": "20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/reel21.mp4"
-   ],
-   "caption": "A or B? Comment before the reveal.\n\nEternal by Blurfnes (HYD-004). One clip is the first draft, the other is the release.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
-   "status": "paused",
-   "format": "Guess A/B · Eternal, first draft vs release"
-  },
-  {
-   "id": "story7b",
-   "when": "2026-12-13T20:30:00Z",
-   "zagreb": "21:30",
-   "type": "STORIES",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/story7b.jpg"
-   ],
-   "status": "paused"
-  },
-  {
-   "id": "w1r-sos-gone",
-   "when": "2026-12-10T16:00:00Z",
-   "zagreb": "2026-12-10 17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/v3/reel-sos-gone.mp4"
-   ],
-   "caption": "One sound disappears for two bars.\n\nSpeed of Sound (Minimal Remix) by @blurfnes. Muted live in the FL Studio project, nothing edited after.\n\nDid you hear it go before you saw it? Tell me in the comments.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #producerlife",
-   "status": "approved",
-   "user_tags": [
-    "blurfnes",
-    "rave.saint"
-   ],
-   "tiktok": false,
-   "format": "rethink v3"
-  },
-  {
-   "id": "w1r-riot-kick",
-   "when": "2026-12-10T19:00:00Z",
-   "zagreb": "2026-12-10 20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/v3/reel-riot-kick.mp4"
-   ],
-   "caption": "Riot, no kick. Then the kick.\n\nRiot by @blurfnes. One bar held back, then the whole drop.\n\nBetter with or without? Comment \"with\" or \"without\".\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
-   "status": "approved",
-   "user_tags": [
-    "blurfnes",
-    "rave.saint"
-   ],
-   "tiktok": false,
-   "format": "rethink v3"
-  },
-  {
-   "id": "w1r-omt-wait",
-   "when": "2026-12-11T16:00:00Z",
-   "zagreb": "2026-12-11 17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/v3/reel-omt-wait.mp4"
-   ],
-   "caption": "Wait for it.\n\nOne More Time by @blurfnes, our newest release. Straight out of the FL Studio project, build into the drop.\n\nWhat would you call this drop in one word?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #newmusic",
-   "status": "approved",
-   "user_tags": [
-    "blurfnes",
-    "rave.saint"
-   ],
-   "tiktok": false,
-   "format": "rethink v3"
-  },
-  {
-   "id": "w1r-metacol-wait",
-   "when": "2026-12-11T19:00:00Z",
-   "zagreb": "2026-12-11 20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/v3/reel-metacol-wait.mp4"
-   ],
-   "caption": "One bar. Then Metacol.\n\nMetacol by @blurfnes, out on Hyard Records.\n\nSave it for the next time you need a drop that hits.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
-   "status": "approved",
-   "user_tags": [
-    "blurfnes",
-    "rave.saint"
-   ],
-   "tiktok": false,
-   "format": "rethink v3"
-  },
-  {
-   "id": "w1r-maximus-rate",
-   "when": "2026-12-12T16:00:00Z",
-   "zagreb": "2026-12-12 17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/v3/reel-maximus-rate.mp4"
-   ],
-   "caption": "Rate this drop 1 to 10.\n\nMaximus by @blurfnes. Be honest, numbers only.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #ratemydrop",
-   "status": "approved",
-   "user_tags": [
-    "blurfnes",
-    "rave.saint"
-   ],
-   "tiktok": false,
-   "format": "rethink v3"
-  },
-  {
-   "id": "w1r-lovemehard-low",
-   "when": "2026-12-12T19:00:00Z",
-   "zagreb": "2026-12-12 20:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/v3/reel-lovemehard-low.mp4"
-   ],
-   "caption": "Just the low end. Then everything.\n\nLove Me Hard by @blurfnes. Headphones on for the first two seconds.\n\nWhich part did you feel first?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #basshead",
-   "status": "approved",
-   "user_tags": [
-    "blurfnes",
-    "rave.saint"
-   ],
-   "tiktok": false,
-   "format": "rethink v3"
-  },
-  {
-   "id": "w1r-inhale-slowed",
-   "when": "2026-12-13T16:00:00Z",
-   "zagreb": "2026-12-13 17:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week1/v3/reel-inhale-slowed.mp4"
-   ],
-   "caption": "Inhale, slowed down. Then real speed.\n\nInhale (Blurfnes Remix) by @blurfnes and @rave.saint.\n\nSlowed or real speed? Pick one in the comments.\n\n#darkelectronic #electronicmusic #ravesaint",
-   "status": "approved",
-   "user_tags": [
-    "blurfnes",
-    "rave.saint"
-   ],
-   "tiktok": false,
-   "format": "rethink v3"
-  },
-  {
-   "id": "w2-maximus-4sounds",
-   "when": "2026-12-14T20:30:00Z",
-   "zagreb": "Mon 14 Dec 21:30",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-maximus-4sounds.mp4"
-   ],
-   "caption": "This drop is only 4 sounds.\nKick, bass, hats, then the synth. Maximus by @blurfnes, out now on Hyard Records.\nIf you could keep only one of the four, which one?\n#darkelectronic #flstudio #producer #electronicmusic #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved"
-  },
-  {
-   "id": "w2-sos-v1-v33",
-   "when": "2026-12-15T12:00:00Z",
-   "zagreb": "Tue 15 Dec 13:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-sos-v1-v33.mp4"
-   ],
-   "caption": "33 versions of one track. Version 1 was bounced in December 2025. Version 33 came out in April 2026.\nSpeed of Sound by @blurfnes on Hyard Records.\nWhich one would you have released?\n#darkelectronic #musicproduction #producer #electronicmusic #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved"
-  },
-  {
-   "id": "w2-inhale-original-remix",
-   "when": "2026-12-15T18:00:00Z",
-   "zagreb": "Tue 15 Dec 19:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-inhale-original-remix.mp4"
-   ],
-   "caption": "The original vs the remix. Pick one.\nInhale by @rave.saint, then the @blurfnes remix. Both out on Hyard Records.\nComment ORIGINAL or REMIX.\n#darkelectronic #remix #electronicmusic #producer #hyardrecords",
-   "user_tags": [
-    "rave.saint",
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved"
-  },
-  {
-   "id": "w2-omt-which-sound",
-   "when": "2026-12-16T12:00:00Z",
-   "zagreb": "Wed 16 Dec 13:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-omt-which-sound.mp4"
-   ],
-   "caption": "Which sound carries the drop?\n\nKick, bass synth, hats and perc, then the full drop of One More Time by @blurfnes. Shot in the real FL Studio project.\n\nWhich layer would you have muted first?\n\n#darkelectronic #flstudio #producer #electronicmusic #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "HyperFrames kinetic v2"
-  },
-  {
-   "id": "w2-fate-oboe-to-synth",
-   "when": "2026-12-16T18:00:00Z",
-   "zagreb": "Wed 16 Dec 19:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-fate-oboe-to-synth.mp4"
-   ],
-   "caption": "6 years of oboe and piano. Then this.\n\nFate by @blurfnes: the orchestral version, then the original mix. Both on the Fate EP, out on Hyard Records.\n\n#darkelectronic #electronicmusic #producer #orchestral #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "HyperFrames kinetic v2"
-  },
-  {
-   "id": "w2-lmh-choir",
-   "when": "2026-12-17T12:00:00Z",
-   "zagreb": "Thu 17 Dec 13:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-lmh-choir.mp4"
-   ],
-   "caption": "How do you fit a choir under a bass this loud?\n\nThere's almost nothing in it below 500 Hz, so it never fights the bass. Love Me Hard by @blurfnes, out on Hyard Records.\n\nWhere do you cut the lows on your vocal layers?\n\n#darkelectronic #flstudio #producer #musicproduction #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "HyperFrames + voice"
-  },
-  {
-   "id": "w2-metacol-build",
-   "when": "2026-12-17T18:00:00Z",
-   "zagreb": "Thu 17 Dec 19:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-metacol-build.mp4"
-   ],
-   "caption": "Why does your build sound bigger than your drop?\n\nThis build has two kicks in four bars, and the bassline waits for the drop. Metacol by @blurfnes, out on Hyard Records.\n\nHow many kicks are in your last build?\n\n#darkelectronic #flstudio #producer #musicproduction #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "HyperFrames + voice"
-  },
-  {
-   "id": "w2-zermatt-808-reese",
-   "when": "2026-12-18T12:00:00Z",
-   "zagreb": "Fri 18 Dec 13:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-zermatt-808-reese.mp4"
-   ],
-   "caption": "If your 808 sounds boring, layer a Reese under it, then automate the Reese volume so it drops on every 808 hit and fades back in.\n\n808: ape 808 (Dez Wright kit) · Reese: Smoke Mono · Beat: Zermatt by @blurfnes.\n\nSave this for your next trap beat.\n\n#trap #808 #reesebass #flstudio #producertips",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "FL footage montage + voice"
-  },
-  {
-   "id": "w2-darkside-how-to",
-   "when": "2026-12-18T18:00:00Z",
-   "zagreb": "Fri 18 Dec 19:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-darkside-light.mp4"
-   ],
-   "caption": "How to make dark electronic, one layer at a time: a four-on-the-floor kick around 128, a sub on the root note of your key, a dark synth sequence with its lows cut, and a minor arp on top. In the build, swap to a thinner kick and pull the sub out.\n\nExample: Dark Side by @blurfnes, unreleased.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "FL footage montage + voice"
-  },
-  {
-   "id": "w3-lmh-sub-phone",
-   "when": "2026-12-20T12:00:00Z",
-   "zagreb": "Sun 20 Dec 13:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-lmh-sub-phone.mp4"
-   ],
-   "caption": "Your sub disappears on phone speakers? Copy it, saturate the copy, then keep only the overtones that are in key: the octaves and the fifth of the note. Phones play those overtones and your ear fills in the low end. Plain saturation also adds a major third, which sounds out of key.\n\nPhone view is simulated (everything under 250 Hz removed).\nLove Me Hard by @blurfnes, out on Hyard Records.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #mixingtips #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "waveform A/B + voice"
-  },
-  {
-   "id": "w3-darkside-7steps",
-   "when": "2026-12-20T18:00:00Z",
-   "zagreb": "Sun 20 Dec 19:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-darkside-7steps.mp4"
-   ],
-   "caption": "Dark electronic in 7 steps: a four-on-the-floor kick, a sub on the root note, a dark synth with its lows cut, an arp in E minor, a build with a thinner kick and no sub, cut the kick two beats before the drop, then drop it.\n\nExample: Dark Side by @blurfnes, unreleased.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "FL footage, reference part lengths + voice"
-  },
-  {
-   "id": "w4-disturbance-hats",
-   "when": "2026-12-21T10:15:00Z",
-   "zagreb": "Mon 21 Dec ~11:15 (posted by hand, user said drop it now)",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-disturbance-hats.mp4"
-   ],
-   "caption": "Your hi-hats sound robotic? Every hit is the same volume.\n\nHit the beat hard, the rest softer. Same notes, only the velocity changed.\n\nExample: the closed hats in Disturbance by @blurfnes.\n\nSave this for your next beat.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": true,
-   "status": "posted-manually",
-   "format": "LMH-style motion + real FL takes + voice"
-  },
-  {
-   "id": "w4-brejcha-lead",
-   "when": "2026-12-22T12:00:00Z",
-   "zagreb": "Tue 22 Dec 13:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-brejcha-lead.mp4"
-   ],
-   "caption": "How to make a Boris Brejcha-style lead in Serum 2, starting from an empty preset.\n\nOne saw, an octave up. Mono, legato and glide so the notes slide. A low-pass with a little resonance, then an envelope on the cutoff: short decay, no sustain. A quarter-note delay, low in the mix.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
-   "tiktok": false,
-   "status": "approved",
-   "format": "LMH-style motion + real FL take (Serum 2 from Init) + voice"
-  },
-  {
-   "id": "w4-friction-build",
-   "when": "2026-12-22T18:00:00Z",
-   "zagreb": "Tue 22 Dec 19:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-friction-build.mp4"
-   ],
-   "caption": "The drop isn't the hard part. The build is.\n\nIn Friction by @blurfnes the kick is gone for 32 bars. The snares come in first, then the hats. The kick only comes back on the drop.\n\nHow long is the build in your last track?\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "LMH-style motion + FL playlist take + voice (opinion)"
-  },
-  {
-   "id": "w4-innerbloom-off-grid",
-   "when": "2026-12-23T12:00:00Z",
-   "zagreb": "Wed 23 Dec 13:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-innerbloom-off-grid.mp4"
-   ],
-   "caption": "Your MIDI sounds like a robot?\n\nThis is my live version of Innerbloom by RÜFÜS DU SOL, played in by hand, not quantized. Not one lead note sits on the grid: 41 ms early, 36 ms late. The pluck drags behind the beat. That's why it breathes.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
-   "tiktok": false,
-   "status": "approved",
-   "format": "LMH-style motion (timing strips from the FLP) + live performance audio/clip + voice"
-  },
-  {
-   "id": "w4-eternal-pump-curve",
-   "when": "2026-12-23T18:00:00Z",
-   "zagreb": "Wed 23 Dec 19:00",
-   "type": "REELS",
-   "media": [
-    "https://hyardrecords.com/assets/social/week2/reel-eternal-pump-curve.mp4"
-   ],
-   "caption": "Your kick buries the low end? Skip the compressor.\n\nIn Eternal by @blurfnes, ShaperBox 3 on the melody bus draws a volume curve synced to quarter notes. It dips everything under 230 Hz on every beat, so the kick has room.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
-   "user_tags": [
-    "blurfnes"
-   ],
-   "tiktok": false,
-   "status": "approved",
-   "format": "LMH-style motion (volume-curve lanes) + FL exports on/off + voice"
+  "account": "instagram_insack-meak",
+  "ig_user_id": "41341018538814765",
+  "timezone_note": "when = UTC; zagreb = local time (CET, UTC+1)",
+  "items": [
+    {
+      "id": "reel8",
+      "when": "2026-12-07T11:00:00Z",
+      "zagreb": "12:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel8.mp4"
+      ],
+      "caption": "Our newest release. Tell us in the comments if it's on your playlist yet.\n\nOne More Time by Blurfnes came out on 27 November. It's dark electronic music with the hard synth bass Hyard is built on. Catalog number HYD-030.\n\nOut now on all platforms. Link in bio.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
+      "status": "approved",
+      "format": "Drop · One More Time (posted early as a test, 6 Dec)"
+    },
+    {
+      "id": "reel1",
+      "when": "2026-12-07T16:00:00Z",
+      "zagreb": "17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel1.mp4"
+      ],
+      "caption": "38 bounces in one folder. Which version would you have stopped at?\n\nSpeed of Sound by Blurfnes went through 38 versions before it was done. V1 is the first bounce, the last one is what came out on Hyard Records (HYD-013).\n\nProducers: if your track is stuck at version 4, we mix and master for other artists too. Details on hyardrecords.com.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
+      "status": "approved",
+      "format": "Before/after · Speed of Sound, V1 → V38 · \"This track took 38 versions.\""
+    },
+    {
+      "id": "story1a",
+      "when": "2026-12-07T16:30:00Z",
+      "zagreb": "17:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story1a.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "reel9",
+      "when": "2026-12-07T19:00:00Z",
+      "zagreb": "20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel9.mp4"
+      ],
+      "caption": "Some songs start on a dancefloor. This one started with a proposal.\n\nRave Saint proposed to his girlfriend in the last minute of Boris Brejcha's set at EXIT 2022. That season became his first single, with her vocals on it. Spirit is where his sound is now.\n\nFollow for more stories behind the releases.\n\n#darkelectronic #ravesaint #exitfestival #electronicmusic #hyardrecords",
+      "status": "approved",
+      "format": "Story · Rave Saint's EXIT proposal (Spirit) · \"EXIT festival, 2022.\""
+    },
+    {
+      "id": "story1b",
+      "when": "2026-12-07T20:30:00Z",
+      "zagreb": "21:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story1b.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "reel2",
+      "when": "2026-12-08T11:00:00Z",
+      "zagreb": "12:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel2.mp4"
+      ],
+      "caption": "Kick, bass, hats, lead, vocal. Which layer made it for you?\n\nGive Me Techno by Blurfnes and Rave Saint, taken apart stem by stem, then put back together.\n\nComment the layer.\n\n#darkelectronic #musicproducer #stems #ravesaint #hyardrecords",
+      "status": "approved",
+      "format": "Layer by layer · Give Me Techno stems · \"One drop. Built one layer at a time.\""
+    },
+    {
+      "id": "carousel-catalog",
+      "when": "2026-12-08T13:00:00Z",
+      "zagreb": "14:00",
+      "type": "CAROUSEL",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/catalog-01.jpg",
+        "https://hyardrecords.com/assets/social/week1/catalog-02.jpg",
+        "https://hyardrecords.com/assets/social/week1/catalog-03.jpg",
+        "https://hyardrecords.com/assets/social/week1/catalog-04.jpg",
+        "https://hyardrecords.com/assets/social/week1/catalog-05.jpg",
+        "https://hyardrecords.com/assets/social/week1/catalog-06.jpg",
+        "https://hyardrecords.com/assets/social/week1/catalog-07.jpg"
+      ],
+      "caption": "30 releases in two years, from one label in Zagreb. This is where to start.\n\nHyard Records is an independent dark electronic label. Blurfnes, Rave Saint and nick. make dark electronic music with hard synth basses and raw analog textures.\n\nSave this so you have the start-here list for later.\n\n#darkelectronic #electronicmusic #independentlabel #zagreb #hyardrecords",
+      "status": "approved"
+    },
+    {
+      "id": "reel10",
+      "when": "2026-12-08T16:00:00Z",
+      "zagreb": "17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel10.mp4"
+      ],
+      "caption": "A or B? Comment before the reveal.\n\nWhat You Can Do by Blurfnes, from the Envision EP (HYD-008). One clip is the first draft, one is what came out.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
+      "status": "approved",
+      "format": "Guess A/B · What You Can Do, first draft vs release · reveal at the end"
+    },
+    {
+      "id": "story2a",
+      "when": "2026-12-08T16:30:00Z",
+      "zagreb": "17:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story2a.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "reel13",
+      "when": "2026-12-08T19:00:00Z",
+      "zagreb": "20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel13.mp4"
+      ],
+      "caption": "19 versions of one remix. Where would you have stopped?\n\nThe Blurfnes remix of Inhale by Rave Saint (HYD-010), from the first bounce to version 19.\n\nComment the version number you'd have released.\n\n#darkelectronic #remix #musicproducer #ravesaint #hyardrecords",
+      "status": "approved",
+      "format": "Before/after · Inhale (Blurfnes Remix), V1 → V19"
+    },
+    {
+      "id": "story2b",
+      "when": "2026-12-08T20:30:00Z",
+      "zagreb": "21:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story2b.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "reel3",
+      "when": "2026-12-09T11:00:00Z",
+      "zagreb": "12:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel3.mp4"
+      ],
+      "caption": "Fate started as an orchestra piece. Then it got a drop.\n\nBlurfnes spent six years on oboe and piano and two years in an orchestra before he made electronic music. Fate (HYD-023) came out with both versions.\n\nComment orchestra or electronic.\n\n#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords",
+      "status": "approved",
+      "format": "Twist · Fate, orchestra → electronic"
+    },
+    {
+      "id": "reel11",
+      "when": "2026-12-09T16:00:00Z",
+      "zagreb": "17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel11.mp4"
+      ],
+      "caption": "Count along with the dots and drop your guess in the comments. No cheating, the answer's at the end.\n\nThis is Mainstage Suspension by Blurfnes (HYD-029). It's a long build-up, so take your time with it.\n\n#darkelectronic #musicproducer #guessthebpm #blurfnes #hyardrecords",
+      "status": "approved",
+      "format": "Game · Guess the BPM (Mainstage Suspension), answer at the end"
+    },
+    {
+      "id": "story3a",
+      "when": "2026-12-09T16:30:00Z",
+      "zagreb": "17:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story3a.jpg"
+      ],
+      "status": "approved"
+    },
+    {
+      "id": "reel12",
+      "when": "2026-12-09T19:00:00Z",
+      "zagreb": "20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel12.mp4"
+      ],
+      "caption": "How a label from Zagreb started, in five lines.\n\nBlurfnes trained on oboe and piano, played in an orchestra, then moved to synths. In 2024 he started Hyard Records. 30 releases later, we're listening for the next artist.\n\nProducers making dark electronic music: send your demo through hyardrecords.com.\n\n#darkelectronic #senddemos #musicproducer #independentlabel #hyardrecords",
+      "status": "paused",
+      "format": "Story · how the label started + demo call (Maximus)"
+    },
+    {
+      "id": "story3b",
+      "when": "2026-12-09T20:30:00Z",
+      "zagreb": "21:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story3b.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel4",
+      "when": "2026-12-10T11:00:00Z",
+      "zagreb": "12:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel4.mp4"
+      ],
+      "caption": "7 versions of Riot. Watch it change from the first bounce.\n\nVersion 1 to version 7, the one that came out on Hyard Records (HYD-018).\n\nComment the version.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Before/after · Riot, V1 → V7"
+    },
+    {
+      "id": "carousel-autovox",
+      "when": "2026-12-10T13:00:00Z",
+      "zagreb": "14:00",
+      "type": "CAROUSEL",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/autovox-01.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-02.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-03.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-04.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-05.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-06.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-07.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-08.jpg",
+        "https://hyardrecords.com/assets/social/week1/autovox-09.jpg"
+      ],
+      "caption": "Seven plugins on every vocal? This is the one window that replaces them.\n\nAutoVox is our vocal chain plugin: breath control, pitch correction, gate, EQ, de-esser, four compressors, saturation, doubler, delay and reverb. Analyze listens for six seconds and sets the chain for you. Windows and Mac, VST3, AU and standalone.\n\nSave this for your next vocal session. AutoVox is €19.99 on hyardrecords.com.\n\n#vocalmixing #musicproducer #mixingtips #vocalchain #hyardrecords",
+      "status": "paused"
+    },
+    {
+      "id": "reel15",
+      "when": "2026-12-10T16:00:00Z",
+      "zagreb": "17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel15.mp4"
+      ],
+      "caption": "Comment 1 or 2, you only get one vote.\n\nDrop 1 is Friction by Blurfnes. Drop 2 is Close Encounters by Rave Saint. They're both on our label, they both live in Zagreb, and they'd both like to win this.\n\n#darkelectronic #electronicmusic #blurfnes #ravesaint #hyardrecords",
+      "status": "paused",
+      "format": "Poll · Friction (Blurfnes) vs Close Encounters (Rave Saint)"
+    },
+    {
+      "id": "story4a",
+      "when": "2026-12-10T16:30:00Z",
+      "zagreb": "17:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story4a.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel16",
+      "when": "2026-12-10T19:00:00Z",
+      "zagreb": "20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel16.mp4"
+      ],
+      "caption": "Soundfonts are supposed to be dead. Not on this track.\n\nnick. builds his sound from soundfonts in FL Studio, on purpose: hardstyle, metal and video-game music in one place. Miss Me is out now on Hyard Records (HYD-002).\n\nProducers: would you have guessed? Comment yes or no.\n\n#hardstyle #flstudio #soundfonts #musicproducer #hyardrecords",
+      "status": "paused",
+      "format": "Story · nick. builds hardstyle from soundfonts (Miss Me)"
+    },
+    {
+      "id": "story4b",
+      "when": "2026-12-10T20:30:00Z",
+      "zagreb": "21:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story4b.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel5",
+      "when": "2026-12-11T11:00:00Z",
+      "zagreb": "12:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel5.mp4"
+      ],
+      "caption": "Original or remaster: can you hear which is which?\n\nNo Time To Waste by Blurfnes came out in 2025, then again as a 2026 remaster (HYD-014). Same track, different master.\n\nComment A or B before the reveal. We master for other artists too, details on hyardrecords.com.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Guess A/B · No Time To Waste, 2025 original vs 2026 remaster"
+    },
+    {
+      "id": "reel17",
+      "when": "2026-12-11T16:00:00Z",
+      "zagreb": "17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel17.mp4"
+      ],
+      "caption": "8 bounces. Watch the drop get there.\n\nTaste of Your Love by Blurfnes (HYD-021), from the first bounce to the final version.\n\nComment the bounce you'd have stopped at.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Before/after · Taste of Your Love, V1 → V8"
+    },
+    {
+      "id": "story5a",
+      "when": "2026-12-11T16:30:00Z",
+      "zagreb": "17:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story5a.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel14",
+      "when": "2026-12-11T19:00:00Z",
+      "zagreb": "20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel14.mp4"
+      ],
+      "caption": "Ramiro (HYD-017), written twice: once for strings, once for the floor.\n\nBlurfnes writes a lot of his tracks twice: once for strings, once with synths. Here it is both ways.\n\nComment strings or synths.\n\n#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Twist · Ramiro, orchestra → electronic"
+    },
+    {
+      "id": "story5b",
+      "when": "2026-12-11T20:30:00Z",
+      "zagreb": "21:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story5b.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel6",
+      "when": "2026-12-12T11:00:00Z",
+      "zagreb": "12:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel6.mp4"
+      ],
+      "caption": "Metacol went from version 1 to version 8. Which would you have released?\n\nMetacol by Blurfnes (HYD-011), bounce by bounce.\n\nComment the version.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Before/after · Metacol, V1 → V8"
+    },
+    {
+      "id": "reel18",
+      "when": "2026-12-12T16:00:00Z",
+      "zagreb": "17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel18.mp4"
+      ],
+      "caption": "Comment 1 for the original, 2 for the remix. Pick a side.\n\nFirst you hear Inhale by Rave Saint. Then the remix Blurfnes made of it. Same song underneath, but they took it to pretty different places.\n\n#darkelectronic #remix #ravesaint #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Poll · Inhale original vs Blurfnes remix"
+    },
+    {
+      "id": "story6a",
+      "when": "2026-12-12T16:30:00Z",
+      "zagreb": "17:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story6a.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel19",
+      "when": "2026-12-12T19:00:00Z",
+      "zagreb": "20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel19.mp4"
+      ],
+      "caption": "One vocal, seven plugins, an hour gone. Every producer knows this part.\n\nAutoVox is our vocal chain plugin: breath control, pitch correction, gate, EQ, de-esser, four compressors, saturation, doubler, delay and reverb in one window. Analyze listens for six seconds and sets the chain. Windows and Mac, VST3, AU and standalone.\n\n€19.99 on hyardrecords.com. Link in bio.\n\n#vocalmixing #musicproducer #mixingtips #vocalchain #hyardrecords",
+      "status": "paused",
+      "format": "Story · AutoVox: \"You record a great vocal. Then you spend an hour stacking plugins.\""
+    },
+    {
+      "id": "story6b",
+      "when": "2026-12-12T20:30:00Z",
+      "zagreb": "21:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story6b.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel7",
+      "when": "2026-12-13T11:00:00Z",
+      "zagreb": "12:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel7.mp4"
+      ],
+      "caption": "Version 1 or version 5: which drop hits harder?\n\nDisturbance by Blurfnes (HYD-015), first bounce against the final one.\n\nComment 1 or 5.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Before/after · Disturbance, V1 → V5"
+    },
+    {
+      "id": "reel20",
+      "when": "2026-12-13T16:00:00Z",
+      "zagreb": "17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel20.mp4"
+      ],
+      "caption": "7 versions of Love Me Hard. Where would you have stopped?\n\nLove Me Hard by Blurfnes (HYD-012), from the first bounce to the release.\n\nComment the version.\n\n#darkelectronic #electronicmusic #darkelectronicmusic #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Before/after · Love Me Hard, V1 → V7"
+    },
+    {
+      "id": "story7a",
+      "when": "2026-12-13T16:30:00Z",
+      "zagreb": "17:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story7a.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "reel21",
+      "when": "2026-12-13T19:00:00Z",
+      "zagreb": "20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/reel21.mp4"
+      ],
+      "caption": "A or B? Comment before the reveal.\n\nEternal by Blurfnes (HYD-004). One clip is the first draft, the other is the release.\n\n#darkelectronic #musicproducer #producerlife #blurfnes #hyardrecords",
+      "status": "paused",
+      "format": "Guess A/B · Eternal, first draft vs release"
+    },
+    {
+      "id": "story7b",
+      "when": "2026-12-13T20:30:00Z",
+      "zagreb": "21:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/story7b.jpg"
+      ],
+      "status": "paused"
+    },
+    {
+      "id": "w1r-sos-gone",
+      "when": "2026-12-10T16:00:00Z",
+      "zagreb": "2026-12-10 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-sos-gone.mp4"
+      ],
+      "caption": "One sound disappears for two bars.\n\nSpeed of Sound (Minimal Remix) by @blurfnes. Muted live in the FL Studio project, nothing edited after.\n\nDid you hear it go before you saw it? Tell me in the comments.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #producerlife",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
+      "id": "w1r-riot-kick",
+      "when": "2026-12-10T19:00:00Z",
+      "zagreb": "2026-12-10 20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-riot-kick.mp4"
+      ],
+      "caption": "Riot, no kick. Then the kick.\n\nRiot by @blurfnes. One bar held back, then the whole drop.\n\nBetter with or without? Comment \"with\" or \"without\".\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
+      "id": "w1r-omt-wait",
+      "when": "2026-12-11T16:00:00Z",
+      "zagreb": "2026-12-11 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-omt-wait.mp4"
+      ],
+      "caption": "Wait for it.\n\nOne More Time by @blurfnes, our newest release. Straight out of the FL Studio project, build into the drop.\n\nWhat would you call this drop in one word?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #newmusic",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
+      "id": "w1r-metacol-wait",
+      "when": "2026-12-11T19:00:00Z",
+      "zagreb": "2026-12-11 20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-metacol-wait.mp4"
+      ],
+      "caption": "One bar. Then Metacol.\n\nMetacol by @blurfnes, out on Hyard Records.\n\nSave it for the next time you need a drop that hits.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
+      "id": "w1r-maximus-rate",
+      "when": "2026-12-12T16:00:00Z",
+      "zagreb": "2026-12-12 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-maximus-rate.mp4"
+      ],
+      "caption": "Rate this drop 1 to 10.\n\nMaximus by @blurfnes. Be honest, numbers only.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #ratemydrop",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
+      "id": "w1r-lovemehard-low",
+      "when": "2026-12-12T19:00:00Z",
+      "zagreb": "2026-12-12 20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-lovemehard-low.mp4"
+      ],
+      "caption": "Just the low end. Then everything.\n\nLove Me Hard by @blurfnes. Headphones on for the first two seconds.\n\nWhich part did you feel first?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #basshead",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
+      "id": "w1r-inhale-slowed",
+      "when": "2026-12-13T16:00:00Z",
+      "zagreb": "2026-12-13 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-inhale-slowed.mp4"
+      ],
+      "caption": "Inhale, slowed down. Then real speed.\n\nInhale (Blurfnes Remix) by @blurfnes and @rave.saint.\n\nSlowed or real speed? Pick one in the comments.\n\n#darkelectronic #electronicmusic #ravesaint",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
+      "id": "w2-maximus-4sounds",
+      "when": "2026-12-14T20:30:00Z",
+      "zagreb": "Mon 14 Dec 21:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-maximus-4sounds.mp4"
+      ],
+      "caption": "This drop is only 4 sounds.\nKick, bass, hats, then the synth. Maximus by @blurfnes, out now on Hyard Records.\nIf you could keep only one of the four, which one?\n#darkelectronic #flstudio #producer #electronicmusic #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved"
+    },
+    {
+      "id": "w2-sos-v1-v33",
+      "when": "2026-12-15T12:00:00Z",
+      "zagreb": "Tue 15 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-sos-v1-v33.mp4"
+      ],
+      "caption": "33 versions of one track. Version 1 was bounced in December 2025. Version 33 came out in April 2026.\nSpeed of Sound by @blurfnes on Hyard Records.\nWhich one would you have released?\n#darkelectronic #musicproduction #producer #electronicmusic #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved"
+    },
+    {
+      "id": "w2-inhale-original-remix",
+      "when": "2026-12-15T18:00:00Z",
+      "zagreb": "Tue 15 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-inhale-original-remix.mp4"
+      ],
+      "caption": "The original vs the remix. Pick one.\nInhale by @rave.saint, then the @blurfnes remix. Both out on Hyard Records.\nComment ORIGINAL or REMIX.\n#darkelectronic #remix #electronicmusic #producer #hyardrecords",
+      "user_tags": [
+        "rave.saint",
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved"
+    },
+    {
+      "id": "w2-omt-which-sound",
+      "when": "2026-12-16T12:00:00Z",
+      "zagreb": "Wed 16 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-omt-which-sound.mp4"
+      ],
+      "caption": "Which sound carries the drop?\n\nKick, bass synth, hats and perc, then the full drop of One More Time by @blurfnes. Shot in the real FL Studio project.\n\nWhich layer would you have muted first?\n\n#darkelectronic #flstudio #producer #electronicmusic #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "HyperFrames kinetic v2"
+    },
+    {
+      "id": "w2-fate-oboe-to-synth",
+      "when": "2026-12-16T18:00:00Z",
+      "zagreb": "Wed 16 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-fate-oboe-to-synth.mp4"
+      ],
+      "caption": "6 years of oboe and piano. Then this.\n\nFate by @blurfnes: the orchestral version, then the original mix. Both on the Fate EP, out on Hyard Records.\n\n#darkelectronic #electronicmusic #producer #orchestral #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "HyperFrames kinetic v2"
+    },
+    {
+      "id": "w2-lmh-choir",
+      "when": "2026-12-17T12:00:00Z",
+      "zagreb": "Thu 17 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-lmh-choir.mp4"
+      ],
+      "caption": "How do you fit a choir under a bass this loud?\n\nThere's almost nothing in it below 500 Hz, so it never fights the bass. Love Me Hard by @blurfnes, out on Hyard Records.\n\nWhere do you cut the lows on your vocal layers?\n\n#darkelectronic #flstudio #producer #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "HyperFrames + voice"
+    },
+    {
+      "id": "w2-metacol-build",
+      "when": "2026-12-17T18:00:00Z",
+      "zagreb": "Thu 17 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-metacol-build.mp4"
+      ],
+      "caption": "Why does your build sound bigger than your drop?\n\nThis build has two kicks in four bars, and the bassline waits for the drop. Metacol by @blurfnes, out on Hyard Records.\n\nHow many kicks are in your last build?\n\n#darkelectronic #flstudio #producer #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "HyperFrames + voice"
+    },
+    {
+      "id": "w2-zermatt-808-reese",
+      "when": "2026-12-18T12:00:00Z",
+      "zagreb": "Fri 18 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-zermatt-808-reese.mp4"
+      ],
+      "caption": "If your 808 sounds boring, layer a Reese under it, then automate the Reese volume so it drops on every 808 hit and fades back in.\n\n808: ape 808 (Dez Wright kit) · Reese: Smoke Mono · Beat: Zermatt by @blurfnes.\n\nSave this for your next trap beat.\n\n#trap #808 #reesebass #flstudio #producertips",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "FL footage montage + voice"
+    },
+    {
+      "id": "w2-darkside-how-to",
+      "when": "2026-12-18T18:00:00Z",
+      "zagreb": "Fri 18 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-darkside-light.mp4"
+      ],
+      "caption": "How to make dark electronic, one layer at a time: a four-on-the-floor kick around 128, a sub on the root note of your key, a dark synth sequence with its lows cut, and a minor arp on top. In the build, swap to a thinner kick and pull the sub out.\n\nExample: Dark Side by @blurfnes, unreleased.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "FL footage montage + voice"
+    },
+    {
+      "id": "w3-lmh-sub-phone",
+      "when": "2026-12-20T12:00:00Z",
+      "zagreb": "Sun 20 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-lmh-sub-phone.mp4"
+      ],
+      "caption": "Your sub disappears on phone speakers? Copy it, saturate the copy, then keep only the overtones that are in key: the octaves and the fifth of the note. Phones play those overtones and your ear fills in the low end. Plain saturation also adds a major third, which sounds out of key.\n\nPhone view is simulated (everything under 250 Hz removed).\nLove Me Hard by @blurfnes, out on Hyard Records.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #mixingtips #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "waveform A/B + voice"
+    },
+    {
+      "id": "w3-darkside-7steps",
+      "when": "2026-12-20T18:00:00Z",
+      "zagreb": "Sun 20 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-darkside-7steps.mp4"
+      ],
+      "caption": "Dark electronic in 7 steps: a four-on-the-floor kick, a sub on the root note, a dark synth with its lows cut, an arp in E minor, a build with a thinner kick and no sub, cut the kick two beats before the drop, then drop it.\n\nExample: Dark Side by @blurfnes, unreleased.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "FL footage, reference part lengths + voice"
+    },
+    {
+      "id": "w4-disturbance-hats",
+      "when": "2026-12-21T10:15:00Z",
+      "zagreb": "Mon 21 Dec ~11:15 (posted by hand, user said drop it now)",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-disturbance-hats.mp4"
+      ],
+      "caption": "Your hi-hats sound robotic? Every hit is the same volume.\n\nHit the beat hard, the rest softer. Same notes, only the velocity changed.\n\nExample: the closed hats in Disturbance by @blurfnes.\n\nSave this for your next beat.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": true,
+      "status": "posted-manually",
+      "format": "LMH-style motion + real FL takes + voice"
+    },
+    {
+      "id": "w4-brejcha-lead",
+      "when": "2026-12-22T12:00:00Z",
+      "zagreb": "Tue 22 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-brejcha-lead.mp4"
+      ],
+      "caption": "How to make a Boris Brejcha-style lead in Serum 2, starting from an empty preset.\n\nOne saw, an octave up. Mono, legato and glide so the notes slide. A low-pass with a little resonance, then an envelope on the cutoff: short decay, no sustain. A quarter-note delay, low in the mix.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "LMH-style motion + real FL take (Serum 2 from Init) + voice"
+    },
+    {
+      "id": "w4-friction-build",
+      "when": "2026-12-22T18:00:00Z",
+      "zagreb": "Tue 22 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-friction-build.mp4"
+      ],
+      "caption": "The drop isn't the hard part. The build is.\n\nIn Friction by @blurfnes the kick is gone for 32 bars. The snares come in first, then the hats. The kick only comes back on the drop.\n\nHow long is the build in your last track?\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "LMH-style motion + FL playlist take + voice (opinion)"
+    },
+    {
+      "id": "w4-innerbloom-off-grid",
+      "when": "2026-12-23T12:00:00Z",
+      "zagreb": "Wed 23 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-innerbloom-off-grid.mp4"
+      ],
+      "caption": "Your MIDI sounds like a robot?\n\nThis is my live version of Innerbloom by RÜFÜS DU SOL, played in by hand, not quantized. Not one lead note sits on the grid: 41 ms early, 36 ms late. The pluck drags behind the beat. That's why it breathes.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "LMH-style motion (timing strips from the FLP) + live performance audio/clip + voice"
+    },
+    {
+      "id": "w4-eternal-pump-curve",
+      "when": "2026-12-23T18:00:00Z",
+      "zagreb": "Wed 23 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-eternal-pump-curve.mp4"
+      ],
+      "caption": "Your kick buries the low end? Skip the compressor.\n\nIn Eternal by @blurfnes, ShaperBox 3 on the melody bus draws a volume curve synced to quarter notes. It dips everything under 230 Hz on every beat, so the kick has room.\n\nSave this for your next track.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "LMH-style motion (volume-curve lanes) + FL exports on/off + voice"
+    },
+    {
+      "id": "w5-mud-packed-club",
+      "when": "2026-12-24T12:00:00Z",
+      "zagreb": "Thu 24 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-mud-packed-club.mp4"
+      ],
+      "caption": "Your low end sounds like mud? It's not your samples.\n\nYour kick and bass are both shouting at 55 Hz. Three moves fix it:\n\n1. The bouncer: sidechain the bass to the kick. Here it drops about 11 dB on every hit.\n2. The bar: cut the bass under 70 Hz. The floor belongs to the kick.\n3. The mic: saturate the bass and keep only the overtones in key (A and E here), so it's heard again.\n\nSave this for your next mixdown.\n\n#darkelectronic #mixingtips #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Analogy-world motion graphics (club), 60 fps, voice + Mixkit SFX"
+    }
+  ],
+  "approved": "2026-12-06",
+  "tiktok": {
+    "reels_only": true,
+    "status": "waiting for the TikTok connection in Composio"
   }
- ],
- "approved": "2026-12-06",
- "tiktok": {
-  "reels_only": true,
-  "status": "waiting for the TikTok connection in Composio"
- }
 }
