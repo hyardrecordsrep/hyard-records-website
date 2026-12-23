@@ -1,4 +1,4 @@
-// Store (/store): three tiles (Services, Products, Merch). Services and products can be browsed by
+// Store (/store): three tiles (Plugins, Services, Merch). Plugins link to their own landing pages (AutoVox: /autovox). Services and products can be browsed by
 // anyone, and buying needs no account: the first "Add to cart" makes a guest, who gets a real
 // account with the email they pay with (see HyardFirebase.ensureUser and claimGuest in functions).
 (() => {
@@ -6,7 +6,9 @@
   const SV = window.HyardServices;
   const $ = (id) => document.getElementById(id);
   const esc = H.esc;
-  const TABS = ['services', 'products'];
+  const TABS = ['plugins', 'services'];
+  // Old links to store#products now open the plugins
+  if (location.hash === '#products') history.replaceState(null, '', '#plugins');
 
   // ---------- Tiles: the address hash opens a section (store#services, store#products) ----------
   const showTab = (scroll) => {
@@ -44,7 +46,6 @@
   H.ready.then(async (fb) => {
     if (!fb.configured) {
       $('svc-status').textContent = 'The store opens soon.';
-      $('prod-empty').hidden = false;
       return;
     }
     const user = await H.userReady;
@@ -109,7 +110,9 @@
       }
     };
     SV.load(fb).then(({ list }) => {
-      services = list;
+      // The store sells the three single services; the old all-in-one bundle stays out
+      services = list.filter((s) => ['production', 'mixing', 'mastering'].includes(s.id));
+      list = services;
       grid.innerHTML = list.map(svcCard).join('');
       grid.querySelectorAll('.svc').forEach(updateCard);
       if (!list.some((s) => SV.hasPrice(s.pricePerTrack) || (s.packages || []).some((p) => SV.hasPrice(p.price)))) {
@@ -132,104 +135,5 @@
       btn.disabled = false;
     });
 
-    // ---------- Products ----------
-    const pGrid = $('prod-grid');
-    const pFilter = $('prod-filter');
-    let products = [];
-    let category = '';
-    let inCart = new Set();
-    let owned = new Set();
-    const preview = new Audio();
-    preview.preload = 'none';
-    let playing = null;
-    const setPlaying = (btn, on) => {
-      if (!btn) return;
-      btn.classList.toggle('is-playing', on);
-      btn.setAttribute('aria-pressed', String(on));
-      btn.querySelector('.prod-play-label').textContent = on ? 'Pause' : 'Play preview';
-    };
-    preview.addEventListener('ended', () => { setPlaying(playing, false); playing = null; });
-    preview.addEventListener('pause', () => setPlaying(playing, false));
-    preview.addEventListener('play', () => setPlaying(playing, true));
-    const prodCard = (p) => {
-      const soon = SV.isSoon(p);
-      const priced = !soon && SV.hasPrice(p.price);
-      const link = `product?p=${encodeURIComponent(p.id)}`;
-      return `
-      <article class="prod" data-prod="${esc(p.id)}">
-        <div class="ev-pic prod-pic">${p.image && p.image.url ? `<img src="${esc(p.image.url)}" alt="" loading="lazy">` : '<svg aria-hidden="true"><use href="#globe"/></svg>'}
-          <a class="prod-link" href="${link}" tabindex="-1" aria-hidden="true"></a>
-          ${p.preview && p.preview.url ? '<button type="button" class="prod-play" data-play aria-pressed="false"><span class="prod-play-icon" aria-hidden="true"></span><span class="prod-play-label">Play preview</span></button>' : ''}
-        </div>
-        <div class="prod-body">
-          ${p.category ? `<span class="mono muted prod-cat">${esc(p.category)}</span>` : ''}
-          <h3 class="display prod-title"><a href="${link}">${esc(p.title)}</a></h3>
-          ${p.description ? `<p class="prod-desc">${esc(p.description)}</p>` : ''}
-          <a class="mono prod-more" href="${link}">Details and pictures</a>
-          <div class="prod-foot">
-            <span class="display prod-price">${esc(soon ? 'Coming soon' : priced ? H.euro(p.price) : 'Price coming soon')}</span>
-            ${owned.has(p.id) ? '<a class="more" href="dashboard#orders">Bought · Download</a>'
-              : soon ? '<button type="button" class="news-btn display is-soon" disabled>Coming soon</button>'
-              : inCart.has(p.id) ? '<a class="more" href="cart">In your cart</a>'
-              : buyButton('prod-add', !priced)}
-          </div>
-        </div>
-      </article>`;
-    };
-    const renderProducts = () => {
-      const cats = [...new Set(products.map((p) => p.category).filter(Boolean))].sort((a, b) => a.localeCompare(b));
-      if (category && !cats.includes(category)) category = '';
-      pFilter.hidden = cats.length < 2;
-      pFilter.innerHTML = ['', ...cats].map((c) => `<button class="filter${c === category ? ' is-active' : ''}" type="button" data-cat="${esc(c)}" aria-pressed="${c === category}">${esc(c || 'All')}</button>`).join('');
-      const list = products.filter((p) => !category || p.category === category);
-      if (playing && !document.body.contains(playing)) { preview.pause(); playing = null; }
-      pGrid.innerHTML = list.map(prodCard).join('');
-      $('prod-empty').hidden = products.length > 0;
-    };
-    const paid = ['paid', 'in_progress', 'delivered'];
-    Promise.all([
-      SV.loadProducts(fb),
-      uid ? SV.getCart(fb, uid).catch(() => []) : [],
-      uid ? fb.F.getDocs(fb.F.query(fb.F.collection(fb.db, 'orders'), fb.F.where('uid', '==', uid))).then((s) => s.docs.map((d) => d.data())).catch(() => []) : [],
-    ]).then(([list, cart, orders]) => {
-      products = list;
-      inCart = new Set(cart.filter((i) => i.productId).map((i) => i.productId));
-      owned = new Set(orders.filter((o) => o.uid === uid && paid.includes(o.status)).flatMap((o) => (o.downloads || []).map((d) => d.productId)));
-      renderProducts();
-    });
-    pFilter.addEventListener('click', (e) => {
-      const b = e.target.closest('[data-cat]');
-      if (!b) return;
-      category = b.dataset.cat;
-      preview.pause();
-      renderProducts();
-    });
-    pGrid.addEventListener('click', async (e) => {
-      const card = e.target.closest('.prod');
-      if (!card) return;
-      const p = products.find((x) => x.id === card.dataset.prod);
-      const play = e.target.closest('[data-play]');
-      if (play) {
-        if (playing === play && !preview.paused) { preview.pause(); return; }
-        if (playing && playing !== play) setPlaying(playing, false);
-        playing = play;
-        if (preview.dataset.id !== p.id) { preview.src = p.preview.url; preview.dataset.id = p.id; }
-        preview.play().catch(() => {});
-        return;
-      }
-      const add = e.target.closest('.prod-add');
-      if (!add || SV.isSoon(p)) return;
-      add.disabled = true;
-      try {
-        if (!(await needUid())) return;
-        const items = await SV.addToCart(fb, uid, { productId: p.id });
-        inCart.add(p.id);
-        $('prod-status').innerHTML = `${esc(p.title)} is in your cart. <a href="cart">Go to cart (${items.length})</a>`;
-        renderProducts();
-      } catch (err) {
-        add.disabled = false;
-        $('prod-status').textContent = err.code === 'cart/full' ? err.message : H.message(err);
-      }
-    });
   });
 })();

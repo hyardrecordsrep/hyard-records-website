@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoVox: vocal chain plugin — Hyard Records</title>
+  <link rel="canonical" href="https://hyardrecords.com/autovox">
+  <meta name="description" content="AutoVox is a vocal chain plugin from Hyard Records: ten modules from breath removal to reverb, and an Analyze button that sets them for your voice. VST3, AU and Standalone for Windows and Mac.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:site_name" content="Hyard Records">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="AutoVox: vocal chain plugin — Hyard Records">
+  <meta property="og:description" content="AutoVox is a vocal chain plugin from Hyard Records: ten modules from breath removal to reverb, and an Analyze button that sets them for your voice. VST3, AU and Standalone for Windows and Mac.">
+  <meta property="og:url" content="https://hyardrecords.com/autovox">
+  <meta property="og:image" content="https://hyardrecords.com/assets/autovox/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The AutoVox plugin window">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AutoVox: vocal chain plugin — Hyard Records">
+  <meta name="twitter:description" content="AutoVox is a vocal chain plugin from Hyard Records: ten modules from breath removal to reverb, and an Analyze button that sets them for your voice. VST3, AU and Standalone for Windows and Mac.">
+  <meta name="twitter:image" content="https://hyardrecords.com/assets/autovox/og.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=c0926ca6">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AutoVox","applicationCategory":"MultimediaApplication","applicationSubCategory":"Audio plugin","operatingSystem":"Windows, macOS 11 or later","softwareVersion":"1.3","url":"https://hyardrecords.com/autovox","image":"https://hyardrecords.com/assets/autovox/comp.jpg","publisher":{"@type":"Organization","name":"Hyard Records"},"description":"Vocal chain plugin with ten modules and an Analyze button that sets them for your voice. VST3, AU and Standalone."}</script>
+</head>
+<body class="subpage">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="globe" viewBox="0 0 200 200">
+      <g fill="none" stroke="currentColor" stroke-width="3">
+        <circle cx="100" cy="100" r="94" stroke-width="5"/>
+        <g transform="rotate(-28 100 100)"><ellipse cx="100" cy="100" rx="94" ry="28"/><ellipse cx="100" cy="100" rx="94" ry="60"/><ellipse cx="100" cy="100" rx="30" ry="94"/><ellipse cx="100" cy="100" rx="66" ry="94"/></g>
+        <g transform="rotate(38 100 100)"><ellipse cx="100" cy="100" rx="94" ry="42"/><ellipse cx="100" cy="100" rx="48" ry="94"/></g>
+      </g>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4M7 9l5-5 5 5M4 15v5h16v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+    <symbol id="i-spotify" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M7 9.2c3.4-1 7.2-.7 10 .9M7.6 12.4c2.8-.8 5.8-.5 8.2.8M8.2 15.5c2.2-.6 4.4-.4 6.3.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.3 4.5 5 4.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></symbol>
+    <symbol id="i-soundcloud" viewBox="0 0 24 24"><path d="M10 17V9.5M7 17v-5.5M4 17v-3M13 17V8.2a5 5 0 0 1 6.6 4.1A2.6 2.6 0 0 1 19.4 17H13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.5" cy="16" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8H14a2 2 0 0 0-2 2v11M9.5 13h5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h3l2.4 11h10.2L21 7H7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="10" cy="19.5" r="1.5" fill="currentColor"/><circle cx="17" cy="19.5" r="1.5" fill="currentColor"/></symbol>
+  </svg>
+
+  <script src="i18n.js?v=88ff731c"></script>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <header class="nav">
+    <a class="lockup" href="./" aria-label="Hyard Records home">
+      <svg class="lockup-globe" aria-hidden="true"><use href="#globe"/></svg>
+      <span class="lockup-text"><span class="lockup-name">HYARD</span><span class="lockup-sub">RECORDS</span></span>
+    </a>
+    <div class="nav-actions">
+      <form class="nav-search" action="releases" method="get" role="search" autocomplete="off">
+        <label class="visually-hidden" for="nav-q">Search releases</label>
+        <svg class="nav-search-icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="nav-q" name="q" type="search" placeholder="Search releases" spellcheck="false" aria-autocomplete="list" aria-controls="nav-suggest" aria-expanded="false">
+        <ul class="nav-suggest" id="nav-suggest" role="listbox" aria-label="Matching releases" hidden></ul>
+      </form>
+      <a class="nav-account nav-cart" href="cart" aria-label="Cart" data-cart-icon hidden>
+        <svg aria-hidden="true"><use href="#i-cart"/></svg>
+        <span class="nav-account-count mono" hidden></span>
+      </a>
+      <button class="lang-toggle mono" type="button" translate="no"><span class="lang-current">EN</span><span class="lang-sep" aria-hidden="true">/</span><span class="lang-other">HR</span></button>
+      <button class="nav-search-toggle" type="button" aria-label="Search releases" aria-expanded="false">
+        <svg aria-hidden="true"><use href="#i-search"/></svg>
+      </button>
+      <a class="nav-account" href="account" aria-label="Log in or sign up" data-account-icon>
+        <svg aria-hidden="true"><use href="#i-user"/></svg>
+        <span class="nav-account-count mono" hidden></span>
+      </a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu-scrim" data-close></div>
+    <nav class="menu-panel" aria-label="Menu">
+      <span class="mono muted menu-label">Menu</span>
+      <a class="menu-link display" href="about" style="--i:0"><span class="mono muted">01</span>About the label</a>
+      <a class="menu-link display" href="artists" style="--i:1"><span class="mono muted">02</span>Artists</a>
+      <a class="menu-link display" href="events" style="--i:2"><span class="mono muted">03</span>Events</a>
+      <a class="menu-link display" href="news" style="--i:3"><span class="mono muted">04</span>News</a>
+      <a class="menu-link display" href="store" style="--i:4" aria-current="page"><span class="mono muted">05</span>Store</a>
+      <a class="menu-link display" href="contact" style="--i:5"><span class="mono muted">06</span>Send your demo</a>
+      <a class="menu-link display" href="account" style="--i:6" data-account-link><span class="mono muted">07</span>Log in / Sign up</a>
+      <a class="menu-link display" href="cart" style="--i:7" data-cart-link hidden><span class="mono muted">08</span>Cart<span class="mono menu-tag" data-cart-count></span></a>
+      <div class="menu-foot">
+        <svg class="menu-globe" aria-hidden="true"><use href="#globe"/></svg>
+        <span class="mono muted">Hyard Records — Est 2024</span>
+      </div>
+    </nav>
+  </div>
+
+  <main class="av-page" id="main" tabindex="-1">
+    <section class="av-hero section" aria-labelledby="av-title">
+      <a class="link-btn mono av-back" href="store#plugins">← Plugins</a>
+      <div class="av-hero-top">
+        <span class="mono muted" data-slide="right">Hyard Original · Vocal chain plugin</span>
+        <h1 class="display av-title" id="av-title" translate="no"><span class="reveal"><span>AutoVox</span></span></h1>
+      </div>
+      <div class="av-hero-copy">
+        <p class="av-lead" data-slide="up">Your whole vocal chain in one plugin. Ten modules, from breath removal to reverb. Press Analyze and it sets them for your voice.</p>
+        <ul class="av-tags" data-slide="up" style="--d:100ms"><li class="mono">VST3 · AU · Standalone</li><li class="mono">Windows and Mac</li><li class="mono">Version 1.3</li></ul>
+        <div class="av-buy-row" data-slide="up" style="--d:180ms">
+          <span class="display av-price" data-av-price>&nbsp;</span>
+          <div class="av-buy" data-av-buy></div>
+        </div>
+        <p class="form-status mono muted" data-av-status aria-live="polite"></p>
+      </div>
+      <figure class="av-hero-shot" data-slide="up" style="--d:120ms">
+        <img src="assets/autovox/comp.jpg" alt="The AutoVox window: the signal chain on the left, the Compressor on the right, Analyze at the top" width="1180" height="760" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="av-analyze section" aria-labelledby="av-an-t">
+      <div class="av-analyze-in">
+        <span class="mono muted">Analyze</span>
+        <h2 class="display av-h2" id="av-an-t" data-slide="up">One click.<br>It listens first.</h2>
+        <p class="av-analyze-text" data-slide="up">Play your vocal and press Analyze. AutoVox listens, then sets the chain for that voice. Don't like the result? Undo.</p>
+        <ol class="av-steps">
+          <li data-slide="up"><span class="mono muted">01</span><span>Cuts the mud and the harshness, adds presence and air</span></li>
+          <li data-slide="up" style="--d:60ms"><span class="mono muted">02</span><span>Sets the low cut from the pitch of the voice</span></li>
+          <li data-slide="up" style="--d:120ms"><span class="mono muted">03</span><span>Tunes the de-esser's frequency and threshold</span></li>
+          <li data-slide="up" style="--d:180ms"><span class="mono muted">04</span><span>Brings the input to −20 dBFS RMS and sets the compressor and gate</span></li>
+          <li data-slide="up" style="--d:240ms"><span class="mono muted">05</span><span>Finds the key for Pitch</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="av-chain section" aria-labelledby="av-chain-t">
+      <div class="section-head"><h2 class="display" id="av-chain-t">The chain</h2><span class="mono muted">10 modules · drag to reorder</span></div>
+      <div class="av-chain-grid">
+        <nav class="av-rail" aria-label="Signal chain">
+          <span class="mono muted av-rail-head">Signal chain</span>
+          <ol class="av-rail-list"><li><a class="av-rail-link" href="#m-breath" data-av-jump="m-breath"><span class="mono muted">01</span><span class="mono">Breath Control</span></a></li><li><a class="av-rail-link" href="#m-pitch" data-av-jump="m-pitch"><span class="mono muted">02</span><span class="mono">Pitch</span></a></li><li><a class="av-rail-link" href="#m-gate" data-av-jump="m-gate"><span class="mono muted">03</span><span class="mono">Gate</span></a></li><li><a class="av-rail-link" href="#m-eq" data-av-jump="m-eq"><span class="mono muted">04</span><span class="mono">EQ</span></a></li><li><a class="av-rail-link" href="#m-deess" data-av-jump="m-deess"><span class="mono muted">05</span><span class="mono">De-esser</span></a></li><li><a class="av-rail-link" href="#m-comp" data-av-jump="m-comp"><span class="mono muted">06</span><span class="mono">Compressor</span></a></li><li><a class="av-rail-link" href="#m-sat" data-av-jump="m-sat"><span class="mono muted">07</span><span class="mono">Saturation</span></a></li><li><a class="av-rail-link" href="#m-doubler" data-av-jump="m-doubler"><span class="mono muted">08</span><span class="mono">Doubler</span></a></li><li><a class="av-rail-link" href="#m-delay" data-av-jump="m-delay"><span class="mono muted">09</span><span class="mono">Delay</span></a></li><li><a class="av-rail-link" href="#m-reverb" data-av-jump="m-reverb"><span class="mono muted">10</span><span class="mono">Reverb</span></a></li></ol>
+        </nav>
+        <div class="av-mods">
+          <section class="av-mod" id="m-breath" aria-labelledby="m-breath-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">01 / 10</span>
+              <h3 class="display av-mod-name" id="m-breath-t">Breath Control</h3>
+              <p class="av-mod-line">Scan once. Every breath is found.</p>
+              <p class="av-mod-text">Play the vocal through once and AutoVox marks every breath on a timeline. Turn them down or cut them out. Click a breath to keep it, drag its edges, or double-click to add one it missed.</p>
+              <ul class="av-tags"><li class="mono">Cut or turn down</li><li class="mono">Breaths Only solo</li><li class="mono">Level, sensitivity and fade</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/breath_scanned.jpg" alt="Breath Control: a vocal timeline with each detected breath marked" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-pitch" aria-labelledby="m-pitch-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">02 / 10</span>
+              <h3 class="display av-mod-name" id="m-pitch-t">Pitch</h3>
+              <p class="av-mod-line">Tuning that keeps your vibrato.</p>
+              <p class="av-mod-text">The natural modes pull notes into key and leave your vibrato alone. Push retune towards zero for the hard, robotic effect instead.</p>
+              <ul class="av-tags"><li class="mono">Key and scale, or your own</li><li class="mono">Humanize</li><li class="mono">Formant</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/pitch.jpg" alt="The Pitch module" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-gate" aria-labelledby="m-gate-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">03 / 10</span>
+              <h3 class="display av-mod-name" id="m-gate-t">Gate</h3>
+              <p class="av-mod-line">Quiet between the lines.</p>
+              <p class="av-mod-text">Closes when you stop singing, so room noise and headphone bleed stay out. Hysteresis and hold stop it chattering on the ends of words.</p>
+              <ul class="av-tags"><li class="mono">Hysteresis</li><li class="mono">Hold</li><li class="mono">Range</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/gate.jpg" alt="The Gate module" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-eq" aria-labelledby="m-eq-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">04 / 10</span>
+              <h3 class="display av-mod-name" id="m-eq-t">EQ</h3>
+              <p class="av-mod-line">Five bands and a live spectrum.</p>
+              <p class="av-mod-text">A high-pass, three peaking bands and a high shelf, drawn over the spectrum of your vocal as it plays.</p>
+              <ul class="av-tags"><li class="mono">High-pass</li><li class="mono">3 peaking bands</li><li class="mono">High shelf</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/eq.jpg" alt="The EQ module with its spectrum analyser" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-deess" aria-labelledby="m-deess-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">05 / 10</span>
+              <h3 class="display av-mod-name" id="m-deess-t">De-esser</h3>
+              <p class="av-mod-line">S and T, under control.</p>
+              <p class="av-mod-text">Takes the sharp edge off S and T sounds. Work on the harsh band only, or on the whole signal.</p>
+              <ul class="av-tags"><li class="mono">Split band</li><li class="mono">Wide</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/deess.jpg" alt="The De-esser module" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-comp" aria-labelledby="m-comp-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">06 / 10</span>
+              <h3 class="display av-mod-name" id="m-comp-t">Compressor</h3>
+              <p class="av-mod-line">Four characters, one knob for parallel.</p>
+              <p class="av-mod-text">Evens out loud and quiet words so the vocal sits in front of the mix. Pick the character, then blend in the dry signal.</p>
+              <ul class="av-tags"><li class="mono">Clean, Opto, FET, VCA</li><li class="mono">Parallel mix</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/comp.jpg" alt="The Compressor module with its transfer curve and gain reduction meter" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-sat" aria-labelledby="m-sat-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">07 / 10</span>
+              <h3 class="display av-mod-name" id="m-sat-t">Saturation</h3>
+              <p class="av-mod-line">Warmth or grit.</p>
+              <p class="av-mod-text">Adds harmonics with 2x oversampling and a tilt to shape the tone. The Digital mode adds bit reduction for a lo-fi edge.</p>
+              <ul class="av-tags"><li class="mono">2x oversampling</li><li class="mono">Tilt tone</li><li class="mono">Bit reduction</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/sat.jpg" alt="The Saturation module" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-doubler" aria-labelledby="m-doubler-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">08 / 10</span>
+              <h3 class="display av-mod-name" id="m-doubler-t">Doubler</h3>
+              <p class="av-mod-line">A wider voice.</p>
+              <p class="av-mod-text">Extra voices with their own detune, spread across the stereo field.</p>
+              <ul class="av-tags"><li class="mono">Voices</li><li class="mono">Detune</li><li class="mono">Width</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/doubler.jpg" alt="The Doubler module" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-delay" aria-labelledby="m-delay-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">09 / 10</span>
+              <h3 class="display av-mod-name" id="m-delay-t">Delay</h3>
+              <p class="av-mod-line">Echoes that wait their turn.</p>
+              <p class="av-mod-text">Tempo-synced, ping-pong and filtered feedback. Sidechain ducking keeps the echoes down while you sing and lets them through when the vocal stops.</p>
+              <ul class="av-tags"><li class="mono">Tempo sync</li><li class="mono">Ping-pong</li><li class="mono">Sidechain ducking</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/delay.jpg" alt="The Delay module" width="1180" height="760" loading="lazy"></figure>
+          </section>
+          <section class="av-mod" id="m-reverb" aria-labelledby="m-reverb-t">
+            <div class="av-mod-copy" data-slide="up">
+              <span class="mono muted av-mod-n">10 / 10</span>
+              <h3 class="display av-mod-name" id="m-reverb-t">Reverb</h3>
+              <p class="av-mod-line">Space without mud.</p>
+              <p class="av-mod-text">A reverb with predelay, so the words land before the room does, and a low cut that keeps the tail out of your low end.</p>
+              <ul class="av-tags"><li class="mono">Predelay</li><li class="mono">Low cut</li></ul>
+            </div>
+            <figure class="av-shot" data-slide="up" style="--d:120ms"><img src="assets/autovox/reverb.jpg" alt="The Reverb module" width="1180" height="760" loading="lazy"></figure>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="av-more section" aria-labelledby="av-more-t">
+      <div class="section-head"><h2 class="display" id="av-more-t">Built for sessions</h2></div>
+      <ul class="av-more-grid">
+        <li data-slide="up"><span class="display av-big">56</span><span class="mono">module presets, plus full-chain presets like Pop Lead and Sidechain Throw</span></li>
+        <li data-slide="up" style="--d:80ms"><span class="display av-big">A/B</span><span class="mono">two slots to compare settings before you commit</span></li>
+        <li data-slide="up" style="--d:160ms"><span class="display av-big">10</span><span class="mono">modules you can switch off one by one or drag into a new order</span></li>
+        <li data-slide="up" style="--d:240ms"><span class="display av-big">IN/OUT</span><span class="mono">input and output gain, meters and a bypass for honest before and after</span></li>
+      </ul>
+    </section>
+
+    <section class="av-specs section" aria-labelledby="av-specs-t">
+      <div class="section-head"><h2 class="display" id="av-specs-t">Specs</h2></div>
+      <dl class="av-spec-list">
+        <div><dt class="mono muted">Formats</dt><dd class="mono">VST3 and Standalone on Windows. VST3, AU and Standalone on Mac</dd></div>
+        <div><dt class="mono muted">Systems</dt><dd class="mono">Windows 64-bit. macOS 11 or later, Apple Silicon and Intel</dd></div>
+        <div><dt class="mono muted">Version</dt><dd class="mono">1.3. Every update is free</dd></div>
+        <div><dt class="mono muted">Delivery</dt><dd class="mono">Windows and Mac download links by email straight after payment, and in My orders</dd></div>
+        <div><dt class="mono muted">Licence</dt><dd class="mono">Personal licence for computers you use. Use it on any release, including commercial ones</dd></div>
+        <div><dt class="mono muted">Terms</dt><dd class="mono"><a href="terms#digital">Digital products terms</a></dd></div>
+      </dl>
+    </section>
+
+    <section class="av-faq section" aria-labelledby="av-faq-t">
+      <div class="section-head"><h2 class="display" id="av-faq-t">Questions</h2></div>
+      <div class="av-faq-list">
+        <details><summary class="mono">Do I need an account to buy it?</summary><p>No. Pay with your email and we make your account for you after the payment, so your download stays in My orders.</p></details>
+        <details><summary class="mono">Which DAWs does it work in?</summary><p>Any DAW that loads VST3 plugins, and on Mac also AU, such as FL Studio, Ableton Live, Logic Pro, Cubase and Reaper. We use it in FL Studio. The Standalone version runs without a DAW.</p></details>
+        <details><summary class="mono">How do I install it on a Mac?</summary><p>The Mac download comes with an installer and a READ ME FIRST file. The Mac version isn't notarised by Apple yet, so the READ ME shows you how to open it the first time.</p></details>
+        <details><summary class="mono">Do I pay for updates?</summary><p>No. Every update to AutoVox is free, and you download it from My orders.</p></details>
+        <details><summary class="mono">How many times can I download it?</summary><p>Each link works up to 10 times, one for Windows and one for Mac. If you run out, write to us and we'll send a new one.</p></details>
+      </div>
+    </section>
+
+    <section class="av-end section" aria-labelledby="av-end-t">
+      <h2 class="display av-end-title" id="av-end-t" translate="no" data-slide="up">AutoVox</h2>
+      <p class="mono muted" data-slide="up">One plugin for the whole vocal. Windows and Mac.</p>
+      <div class="av-buy-row av-buy-end" data-slide="up">
+        <span class="display av-price" data-av-price>&nbsp;</span>
+        <div class="av-buy" data-av-buy></div>
+      </div>
+      <p class="form-status mono muted" data-av-status aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="footer-lockup" href="./" aria-label="Hyard Records home" data-slide="up">
+        <svg class="footer-globe-lg" aria-hidden="true"><use href="#globe"/></svg>
+        <span class="display footer-wordmark">Hyard<br>Records</span>
+      </a>
+      <div class="footer-pitch" data-slide="up" style="--d:100ms">
+        <p class="mono muted">Independent dark electronic label. Est 2024.</p>
+      </div>
+    </div>
+
+    <div class="footer-grid">
+      <nav class="footer-col" aria-label="Explore" data-slide="up" style="--d:0ms">
+        <h2 class="mono muted">Explore</h2>
+        <a href="./">Home</a>
+        <a href="./#releases">Latest releases</a>
+        <a href="./#radio">Radio</a>
+        <a href="releases">Search releases</a>
+        <a href="artists">Artists</a>
+        <a href="events">Events</a>
+        <a href="news">News</a>
+        <a href="store">Store</a>
+      </nav>
+      <nav class="footer-col" aria-label="Artists" data-slide="up" style="--d:80ms">
+        <h2 class="mono muted">Artists</h2>
+        <a href="artist-blurfnes">Blurfnes</a>
+        <a href="artist-rave-saint">Rave Saint</a>
+        <a href="artist-nick">Nick.</a>
+      </nav>
+      <nav class="footer-col" aria-label="Label" data-slide="up" style="--d:160ms">
+        <h2 class="mono muted">Label</h2>
+        <a href="about">About the label</a>
+        <a href="contact">Send your demo</a>
+        <a href="get-in-touch">Contact</a>
+        <a href="privacy">Privacy policy</a>
+        <a href="legal">Legal notice</a>
+        <a href="terms">Terms of service</a>
+        <a href="press">Press kit</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </nav>
+      <nav class="footer-col" aria-label="Artist services" data-slide="up" style="--d:240ms">
+        <h2 class="mono muted">For artists</h2>
+        <a href="account">Log in / Sign up</a>
+        <a href="store#services">Services</a>
+        <a href="store#plugins">Plugins</a>
+        <a href="dashboard#submit">Submit a demo</a>
+        <a href="cart">Cart</a>
+      </nav>
+      <nav class="footer-col" aria-label="Follow Hyard Records" data-slide="up" style="--d:320ms">
+        <h2 class="mono muted">Follow</h2>
+        <a class="social" href="https://open.spotify.com/playlist/0gdYCFCfcTTYMiKOccVvGl" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-spotify"/></svg><span>Spotify — Hyard Radio</span></a>
+        <a class="social" href="https://www.instagram.com/hyardrecords/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span></a>
+        <a class="social" href="https://soundcloud.com/hyardrecords" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-soundcloud"/></svg><span>SoundCloud</span></a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <span class="mono muted">© <span id="year">2026</span> Hyard Records. All rights reserved.</span>
+      <button class="to-top mono" type="button" aria-label="Back to top">Back to top <svg aria-hidden="true"><use href="#i-up"/></svg></button>
+    </div>
+  </footer>
+
+  <script src="script.js?v=08b500f5"></script>
+  <script src="firebase.js?v=29ca439d"></script>
+  <script src="services.js?v=27bd74d0"></script>
+  <script src="autovox-price.js?v=e8e7a7c8"></script>
+  <script src="autovox.js?v=f6e833d4"></script>
+</body>
+</html>

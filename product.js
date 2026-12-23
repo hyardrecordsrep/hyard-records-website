@@ -6,6 +6,8 @@
   const $ = (id) => document.getElementById(id);
   const esc = H.esc;
   const id = new URLSearchParams(location.search).get('p') || '';
+  // AutoVox has its own landing page
+  if (id === 'xJxOiiHVRdzyhl0UTbRK') { location.replace('autovox'); return; }
 
   // Search engines: each product page names its own address, title, picture and price
   const head = (tag, attrs) => {

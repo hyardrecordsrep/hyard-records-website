@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Store — Hyard Records</title>
-  <meta name="description" content="Production, mixing and mastering services, drum kits, sample packs and merch from Hyard Records.">
+  <meta name="description" content="Plugins and production, mixing and mastering services from Hyard Records.">
   <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://hyardrecords.com/store">
   <meta property="og:site_name" content="Hyard Records">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Store — Hyard Records">
-  <meta property="og:description" content="Production, mixing and mastering services, drum kits, sample packs and merch from Hyard Records.">
+  <meta property="og:description" content="Plugins and production, mixing and mastering services from Hyard Records.">
   <meta property="og:url" content="https://hyardrecords.com/store">
   <meta property="og:image" content="https://hyardrecords.com/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -18,13 +18,13 @@
   <meta property="og:image:alt" content="Hyard Records logo: a wireframe globe with the name arched above it">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Store — Hyard Records">
-  <meta name="twitter:description" content="Production, mixing and mastering services, drum kits, sample packs and merch from Hyard Records.">
+  <meta name="twitter:description" content="Plugins and production, mixing and mastering services from Hyard Records.">
   <meta name="twitter:image" content="https://hyardrecords.com/assets/og-image.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=d01e0274">
+  <link rel="stylesheet" href="styles.css?v=c0926ca6">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="subpage">
@@ -114,16 +114,16 @@
     </div>
 
     <nav class="store-hub" aria-label="Store sections">
-      <a class="store-tile" href="#services" data-store-tab="services" data-slide="up">
+      <a class="store-tile" href="#plugins" data-store-tab="plugins" data-slide="up">
         <span class="mono muted store-tile-n">01</span>
-        <span class="display store-tile-name">Services</span>
-        <span class="mono muted store-tile-text">Production, mixing and mastering</span>
+        <span class="display store-tile-name">Plugins</span>
+        <span class="mono muted store-tile-text">Hyard Original audio plugins</span>
         <svg class="store-tile-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
       </a>
-      <a class="store-tile" href="#products" data-store-tab="products" data-slide="up" style="--d:90ms">
+      <a class="store-tile" href="#services" data-store-tab="services" data-slide="up" style="--d:90ms">
         <span class="mono muted store-tile-n">02</span>
-        <span class="display store-tile-name">Products</span>
-        <span class="mono muted store-tile-text">Drum kits, sample packs and more</span>
+        <span class="display store-tile-name">Services</span>
+        <span class="mono muted store-tile-text">Production, mixing and mastering</span>
         <svg class="store-tile-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
       </a>
       <button class="store-tile store-soon" type="button" aria-disabled="true" aria-describedby="merch-soon-text" data-slide="up" style="--d:180ms">
@@ -153,17 +153,25 @@
       <p class="form-status mono muted" id="svc-status" aria-live="polite"></p>
     </section>
 
-    <!-- Products -->
-    <section class="store-panel" id="products" data-store-panel hidden aria-labelledby="h-products">
+    <!-- Plugins -->
+    <section class="store-panel" id="plugins" data-store-panel hidden aria-labelledby="h-plugins">
       <div class="section-head">
-        <h2 class="display" id="h-products">Products</h2>
+        <h2 class="display" id="h-plugins">Plugins</h2>
         <a class="mono muted nw-all" href="cart" data-cart-only hidden>Your cart <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </div>
-      <p class="mono muted dash-lead">Drum kits, sample packs and more from Hyard Records. Play a preview, add it to your cart, and the download link is emailed to you as soon as you've paid.</p>
-      <div class="filters" id="prod-filter" role="group" aria-label="Filter products by category" hidden></div>
-      <p class="form-status mono muted" id="prod-status" aria-live="polite"></p>
-      <div class="prod-grid" id="prod-grid"></div>
-      <p class="mono muted dash-empty" id="prod-empty" hidden>No products yet. New drum kits and sample packs are on their way.</p>
+      <p class="mono muted dash-lead">Plugins we build and use on our own releases. Windows and Mac, and every update is free.</p>
+      <a class="plug-card" href="autovox">
+        <div class="plug-pic"><img src="assets/autovox/comp.jpg" alt="The AutoVox plugin window with all ten vocal modules switched on" width="1180" height="760" loading="lazy"></div>
+        <div class="plug-body">
+          <span class="mono muted">Vocal chain · VST3 · AU · Standalone</span>
+          <h3 class="display plug-name" translate="no">AutoVox</h3>
+          <p class="plug-text">Ten vocal modules in one plugin, from breath removal to reverb. Press Analyze and it sets the chain for your voice.</p>
+          <div class="plug-foot">
+            <span class="display plug-price" data-av-price>&nbsp;</span>
+            <span class="news-btn display">See AutoVox <svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+          </div>
+        </div>
+      </a>
     </section>
   </main>
 
@@ -211,7 +219,7 @@
         <h2 class="mono muted">For artists</h2>
         <a href="account">Log in / Sign up</a>
         <a href="store#services">Services</a>
-        <a href="store#products">Products</a>
+        <a href="store#plugins">Plugins</a>
         <a href="dashboard#submit">Submit a demo</a>
         <a href="cart">Cart</a>
       </nav>
@@ -229,9 +237,10 @@
     </div>
   </footer>
 
-  <script src="script.js?v=3da30506"></script>
-  <script src="firebase.js?v=3aa7a92e"></script>
+  <script src="script.js?v=08b500f5"></script>
+  <script src="firebase.js?v=29ca439d"></script>
   <script src="services.js?v=27bd74d0"></script>
-  <script src="store.js?v=dbc972f3"></script>
+  <script src="autovox-price.js?v=e8e7a7c8"></script>
+  <script src="store.js?v=e9349edb"></script>
 </body>
 </html>
