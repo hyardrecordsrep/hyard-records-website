@@ -23,8 +23,8 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=dbcbe7a4">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,400;100,500;100,600;125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=e3ea1677">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AutoVox","applicationCategory":"MultimediaApplication","applicationSubCategory":"Audio plugin","operatingSystem":"Windows, macOS 11 or later","softwareVersion":"1.3","url":"https://hyardrecords.com/autovox","image":"https://hyardrecords.com/assets/autovox/comp.jpg","publisher":{"@type":"Organization","name":"Hyard Records"},"description":"Vocal chain plugin with ten modules and an Analyze button that sets them for your voice. VST3, AU and Standalone."}</script>
 </head>
@@ -111,184 +111,237 @@
 
   <main class="av-page" id="main" tabindex="-1">
     <section class="av-hero" aria-labelledby="av-title">
-      <a class="link-btn mono av-back" href="plugins">← Plugins</a>
-      <figure class="av-hero-shot" data-slide="up">
-        <img src="assets/autovox/comp.jpg" alt="The AutoVox window: the signal chain on the left, the Compressor on the right, Analyze at the top" width="1180" height="760" fetchpriority="high">
-      </figure>
+      <div class="av-hero-media" data-slide="up">
+        <div class="av-glow" aria-hidden="true"></div>
+        <figure class="av-hero-shot"><img id="av-main-img" src="assets/autovox/comp.jpg" alt="The AutoVox window: the signal chain on the left, the Compressor on the right, Analyze at the top" width="1180" height="760" fetchpriority="high"></figure>
+        <ul class="av-thumbs" aria-label="Screenshots"><li><button type="button" class="av-thumb is-on" data-src="assets/autovox/comp.jpg" data-alt="The AutoVox window: the signal chain on the left, the Compressor on the right, Analyze at the top" aria-pressed="true"><img src="assets/autovox/comp.jpg" alt="" width="1180" height="760" loading="lazy"><span>Compressor</span></button></li><li><button type="button" class="av-thumb" data-src="assets/autovox/breath_scanned.jpg" data-alt="Breath Control: a vocal timeline with each detected breath marked" aria-pressed="false"><img src="assets/autovox/breath_scanned.jpg" alt="" width="1180" height="760" loading="lazy"><span>Breath Control</span></button></li><li><button type="button" class="av-thumb" data-src="assets/autovox/eq.jpg" data-alt="The EQ module with its spectrum analyser" aria-pressed="false"><img src="assets/autovox/eq.jpg" alt="" width="1180" height="760" loading="lazy"><span>EQ</span></button></li><li><button type="button" class="av-thumb" data-src="assets/autovox/pitch.jpg" data-alt="The Pitch module" aria-pressed="false"><img src="assets/autovox/pitch.jpg" alt="" width="1180" height="760" loading="lazy"><span>Pitch</span></button></li><li><button type="button" class="av-thumb" data-src="assets/autovox/delay.jpg" data-alt="The Delay module" aria-pressed="false"><img src="assets/autovox/delay.jpg" alt="" width="1180" height="760" loading="lazy"><span>Delay</span></button></li></ul>
+      </div>
+
       <div class="av-hero-copy">
-        <span class="mono muted av-eyebrow" data-slide="up">Hyard Original · Vocal chain plugin</span>
-        <h1 class="display av-title" id="av-title" translate="no" data-slide="up">AutoVox</h1>
-        <p class="av-lead" data-slide="up" style="--d:80ms">Your whole vocal chain in one plugin. Ten modules, from breath removal to reverb. Press Analyze and it sets them for your voice.</p>
-        <div class="av-buybox" id="av-buybox" data-slide="up" style="--d:160ms">
-          <div class="av-buybox-top">
-            <div><span class="mono muted">AutoVox 1.3</span><span class="display av-price" data-av-price>&nbsp;</span></div>
-            <div class="av-buy" data-av-buy></div>
+        <a class="av-back" href="plugins">← Plugins</a>
+        <span class="av-eyebrow" data-slide="up">Hyard Original · Vocal plugin</span>
+        <h1 class="av-h1" id="av-title" data-slide="up">Ten vocal modules, set by one button.</h1>
+        <p class="av-lead" data-slide="up" style="--d:60ms"><span translate="no">AutoVox</span> hears your take, then dials in breath removal, tuning, EQ, compression and the rest for that voice. You fine-tune from there.</p>
+
+        <div class="av-offer" id="buy" data-slide="up" style="--d:120ms">
+          <div class="av-plan">
+            <span class="av-radio" aria-hidden="true"></span>
+            <img class="av-plan-pic" src="assets/autovox/comp.jpg" alt="" width="1180" height="760">
+            <div class="av-plan-body">
+              <div class="av-plan-title"><strong translate="no">AutoVox</strong><span class="av-badge">Full version</span></div>
+              <ul class="av-checks">
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Pay once, keep it</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Free updates for every version</li>
+                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Windows and Mac · VST3, AU, Standalone</li>
+              </ul>
+            </div>
+            <span class="av-plan-price" data-av-price>&nbsp;</span>
           </div>
-          <p class="form-status mono muted" data-av-status aria-live="polite"></p>
+          <div class="av-cta-wrap" data-av-buy="cta"></div>
+          <p class="form-status av-status" data-av-status aria-live="polite"></p>
+          <ul class="av-trust-row">
+            <li>Download link by email</li><li>Windows and Mac</li><li>Updates included</li><li>Card checkout by Stripe</li>
+          </ul>
         </div>
-        <ul class="av-trust">
-          <li><svg class="av-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v11H3zM8 20h8M12 16v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span><strong>Windows and Mac</strong><span class="muted">VST3, AU and Standalone</span></span></li>
-          <li><svg class="av-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg><span><strong>Download right after paying</strong><span class="muted">Link by email and in My orders</span></span></li>
-          <li><svg class="av-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></svg><span><strong>Free updates</strong><span class="muted">Every new version is included</span></span></li>
-          <li><svg class="av-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span><strong>Secure checkout</strong><span class="muted">Card payment through Stripe</span></span></li>
-        </ul>
       </div>
     </section>
 
-    <section class="av-sec av-analyze" aria-labelledby="av-an-t">
-      <div class="av-analyze-copy">
-        <span class="mono muted av-eyebrow">Analyze</span>
-        <h2 class="display av-h2" id="av-an-t" data-slide="up">One click.<br>It listens first.</h2>
-        <p class="av-text" data-slide="up">Play your vocal and press Analyze. AutoVox listens, then sets the chain for that voice. Don't like the result? Undo.</p>
-      </div>
-      <ol class="av-steps">
-        <li data-slide="up"><span class="av-step-n mono">01</span><span>Cuts the mud and the harshness, adds presence and air</span></li>
-        <li data-slide="up" style="--d:60ms"><span class="av-step-n mono">02</span><span>Sets the low cut from the pitch of the voice</span></li>
-        <li data-slide="up" style="--d:120ms"><span class="av-step-n mono">03</span><span>Tunes the de-esser's frequency and threshold</span></li>
-        <li data-slide="up" style="--d:180ms"><span class="av-step-n mono">04</span><span>Brings the input to −20 dBFS RMS and sets the compressor and gate</span></li>
-        <li data-slide="up" style="--d:240ms"><span class="av-step-n mono">05</span><span>Finds the key for Pitch</span></li>
-      </ol>
+    <section class="av-made" aria-labelledby="av-made-t">
+      <span class="av-eyebrow" id="av-made-t">Works in</span>
+      <ul class="av-daws"><li>FL Studio</li><li>Ableton Live</li><li>Logic Pro</li><li>Cubase</li><li>Reaper</li></ul>
+      <p class="av-small">VST3, AU and Standalone. There is no AAX version, so it does not load in Pro Tools.</p>
     </section>
+
+    <div class="av-rule" aria-hidden="true"></div>
 
     <section class="av-sec av-chain" aria-labelledby="av-chain-t">
-      <div class="av-sec-head">
-        <span class="mono muted av-eyebrow">10 modules · drag to reorder</span>
-        <h2 class="display av-h2" id="av-chain-t">The chain</h2>
+      <div class="av-head">
+        <p class="av-kicker">Signal path</p>
+        <h2 class="av-h2" id="av-chain-t">Ten modules, in the order a vocal needs them.</h2>
+        <p class="av-sub">Click a module to see it. Turn any of them off, or drag them into your own order.</p>
       </div>
-      <div class="av-chain-grid">
-        <nav class="av-rail" aria-label="Signal chain">
-          <span class="mono muted av-rail-head">Signal chain</span>
-          <ol class="av-rail-list"><li><a class="av-rail-link" href="#m-breath" data-av-jump="m-breath"><span class="mono muted">01</span><span class="mono">Breath Control</span></a></li><li><a class="av-rail-link" href="#m-pitch" data-av-jump="m-pitch"><span class="mono muted">02</span><span class="mono">Pitch</span></a></li><li><a class="av-rail-link" href="#m-gate" data-av-jump="m-gate"><span class="mono muted">03</span><span class="mono">Gate</span></a></li><li><a class="av-rail-link" href="#m-eq" data-av-jump="m-eq"><span class="mono muted">04</span><span class="mono">EQ</span></a></li><li><a class="av-rail-link" href="#m-deess" data-av-jump="m-deess"><span class="mono muted">05</span><span class="mono">De-esser</span></a></li><li><a class="av-rail-link" href="#m-comp" data-av-jump="m-comp"><span class="mono muted">06</span><span class="mono">Compressor</span></a></li><li><a class="av-rail-link" href="#m-sat" data-av-jump="m-sat"><span class="mono muted">07</span><span class="mono">Saturation</span></a></li><li><a class="av-rail-link" href="#m-doubler" data-av-jump="m-doubler"><span class="mono muted">08</span><span class="mono">Doubler</span></a></li><li><a class="av-rail-link" href="#m-delay" data-av-jump="m-delay"><span class="mono muted">09</span><span class="mono">Delay</span></a></li><li><a class="av-rail-link" href="#m-reverb" data-av-jump="m-reverb"><span class="mono muted">10</span><span class="mono">Reverb</span></a></li></ol>
-        </nav>
-        <div class="av-mods">
-          <section class="av-mod" id="m-breath" aria-labelledby="m-breath-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/breath_scanned.jpg" alt="Breath Control: a vocal timeline with each detected breath marked" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">01 / 10</span>
-              <h3 class="display av-mod-name" id="m-breath-t">Breath Control</h3>
-              <p class="av-mod-line">Scan once. Every breath is found.</p>
-              <p class="av-mod-text">Play the vocal through once and AutoVox marks every breath on a timeline. Turn them down or cut them out. Click a breath to keep it, drag its edges, or double-click to add one it missed.</p>
-              <ul class="av-tags"><li class="mono">Cut or turn down</li><li class="mono">Breaths Only solo</li><li class="mono">Level, sensitivity and fade</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-pitch" aria-labelledby="m-pitch-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/pitch.jpg" alt="The Pitch module" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">02 / 10</span>
-              <h3 class="display av-mod-name" id="m-pitch-t">Pitch</h3>
-              <p class="av-mod-line">Tuning that keeps your vibrato.</p>
-              <p class="av-mod-text">The natural modes pull notes into key and leave your vibrato alone. Push retune towards zero for the hard, robotic effect instead.</p>
-              <ul class="av-tags"><li class="mono">Key and scale, or your own</li><li class="mono">Humanize</li><li class="mono">Formant</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-gate" aria-labelledby="m-gate-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/gate.jpg" alt="The Gate module" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">03 / 10</span>
-              <h3 class="display av-mod-name" id="m-gate-t">Gate</h3>
-              <p class="av-mod-line">Quiet between the lines.</p>
-              <p class="av-mod-text">Closes when you stop singing, so room noise and headphone bleed stay out. Hysteresis and hold stop it chattering on the ends of words.</p>
-              <ul class="av-tags"><li class="mono">Hysteresis</li><li class="mono">Hold</li><li class="mono">Range</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-eq" aria-labelledby="m-eq-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/eq.jpg" alt="The EQ module with its spectrum analyser" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">04 / 10</span>
-              <h3 class="display av-mod-name" id="m-eq-t">EQ</h3>
-              <p class="av-mod-line">Five bands and a live spectrum.</p>
-              <p class="av-mod-text">A high-pass, three peaking bands and a high shelf, drawn over the spectrum of your vocal as it plays.</p>
-              <ul class="av-tags"><li class="mono">High-pass</li><li class="mono">3 peaking bands</li><li class="mono">High shelf</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-deess" aria-labelledby="m-deess-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/deess.jpg" alt="The De-esser module" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">05 / 10</span>
-              <h3 class="display av-mod-name" id="m-deess-t">De-esser</h3>
-              <p class="av-mod-line">S and T, under control.</p>
-              <p class="av-mod-text">Takes the sharp edge off S and T sounds. Work on the harsh band only, or on the whole signal.</p>
-              <ul class="av-tags"><li class="mono">Split band</li><li class="mono">Wide</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-comp" aria-labelledby="m-comp-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/comp.jpg" alt="The Compressor module with its transfer curve and gain reduction meter" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">06 / 10</span>
-              <h3 class="display av-mod-name" id="m-comp-t">Compressor</h3>
-              <p class="av-mod-line">Four characters, one knob for parallel.</p>
-              <p class="av-mod-text">Evens out loud and quiet words so the vocal sits in front of the mix. Pick the character, then blend in the dry signal.</p>
-              <ul class="av-tags"><li class="mono">Clean, Opto, FET, VCA</li><li class="mono">Parallel mix</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-sat" aria-labelledby="m-sat-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/sat.jpg" alt="The Saturation module" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">07 / 10</span>
-              <h3 class="display av-mod-name" id="m-sat-t">Saturation</h3>
-              <p class="av-mod-line">Warmth or grit.</p>
-              <p class="av-mod-text">Adds harmonics with 2x oversampling and a tilt to shape the tone. The Digital mode adds bit reduction for a lo-fi edge.</p>
-              <ul class="av-tags"><li class="mono">2x oversampling</li><li class="mono">Tilt tone</li><li class="mono">Bit reduction</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-doubler" aria-labelledby="m-doubler-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/doubler.jpg" alt="The Doubler module" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">08 / 10</span>
-              <h3 class="display av-mod-name" id="m-doubler-t">Doubler</h3>
-              <p class="av-mod-line">A wider voice.</p>
-              <p class="av-mod-text">Extra voices with their own detune, spread across the stereo field.</p>
-              <ul class="av-tags"><li class="mono">Voices</li><li class="mono">Detune</li><li class="mono">Width</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-delay" aria-labelledby="m-delay-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/delay.jpg" alt="The Delay module" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">09 / 10</span>
-              <h3 class="display av-mod-name" id="m-delay-t">Delay</h3>
-              <p class="av-mod-line">Echoes that wait their turn.</p>
-              <p class="av-mod-text">Tempo-synced, ping-pong and filtered feedback. Sidechain ducking keeps the echoes down while you sing and lets them through when the vocal stops.</p>
-              <ul class="av-tags"><li class="mono">Tempo sync</li><li class="mono">Ping-pong</li><li class="mono">Sidechain ducking</li></ul>
-            </div>
-          </section>
-          <section class="av-mod" id="m-reverb" aria-labelledby="m-reverb-t">
-            <figure class="av-shot" data-slide="up"><img src="assets/autovox/reverb.jpg" alt="The Reverb module" width="1180" height="760" loading="lazy"></figure>
-            <div class="av-mod-copy" data-slide="up" style="--d:80ms">
-              <span class="mono muted av-mod-n">10 / 10</span>
-              <h3 class="display av-mod-name" id="m-reverb-t">Reverb</h3>
-              <p class="av-mod-line">Space without mud.</p>
-              <p class="av-mod-text">A reverb with predelay, so the words land before the room does, and a low cut that keeps the tail out of your low end.</p>
-              <ul class="av-tags"><li class="mono">Predelay</li><li class="mono">Low cut</li></ul>
-            </div>
-          </section>
+      <div class="av-chain-box">
+        <div class="av-stepper">
+          <span class="mono av-stepper-end">Input</span>
+          <ol class="av-steps"><li><button type="button" class="av-step is-on" data-stop="0" aria-pressed="true"><span class="av-step-dot"></span><span class="mono av-step-num">01</span><span class="av-step-name">Breath Control</span></button></li><li><button type="button" class="av-step" data-stop="1" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">02</span><span class="av-step-name">Pitch</span></button></li><li><button type="button" class="av-step" data-stop="2" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">03</span><span class="av-step-name">Gate</span></button></li><li><button type="button" class="av-step" data-stop="3" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">04</span><span class="av-step-name">EQ</span></button></li><li><button type="button" class="av-step" data-stop="4" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">05</span><span class="av-step-name">De-esser</span></button></li><li><button type="button" class="av-step" data-stop="5" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">06</span><span class="av-step-name">Compressor</span></button></li><li><button type="button" class="av-step" data-stop="6" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">07</span><span class="av-step-name">Saturation</span></button></li><li><button type="button" class="av-step" data-stop="7" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">08</span><span class="av-step-name">Doubler</span></button></li><li><button type="button" class="av-step" data-stop="8" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">09</span><span class="av-step-name">Delay</span></button></li><li><button type="button" class="av-step" data-stop="9" aria-pressed="false"><span class="av-step-dot"></span><span class="mono av-step-num">10</span><span class="av-step-name">Reverb</span></button></li></ol>
+          <span class="mono av-stepper-end">Output</span>
+        </div>
+        
+        <div class="av-stop" data-stop-panel="0" id="m-breath">
+          <figure class="av-stop-shot"><img src="assets/autovox/breath_scanned.jpg" alt="Breath Control: a vocal timeline with each detected breath marked" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 01 / 10</span>
+            <h3 class="display av-stop-name">Breath Control</h3>
+            <p class="av-stop-line">Scan once. Every breath is found.</p>
+            <p class="av-stop-text">Play the vocal through once and AutoVox marks every breath on a timeline. Turn them down or cut them out. Click a breath to keep it, drag its edges, or double-click to add one it missed.</p>
+            <ul class="av-tags"><li>Cut or turn down</li><li>Breaths Only solo</li><li>Level, sensitivity and fade</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="1" id="m-pitch" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/pitch.jpg" alt="The Pitch module" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 02 / 10</span>
+            <h3 class="display av-stop-name">Pitch</h3>
+            <p class="av-stop-line">Tuning that keeps your vibrato.</p>
+            <p class="av-stop-text">The natural modes pull notes into key and leave your vibrato alone. Push retune towards zero for the hard, robotic effect instead.</p>
+            <ul class="av-tags"><li>Key and scale, or your own</li><li>Humanize</li><li>Formant</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="2" id="m-gate" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/gate.jpg" alt="The Gate module" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 03 / 10</span>
+            <h3 class="display av-stop-name">Gate</h3>
+            <p class="av-stop-line">Quiet between the lines.</p>
+            <p class="av-stop-text">Closes when you stop singing, so room noise and headphone bleed stay out. Hysteresis and hold stop it chattering on the ends of words.</p>
+            <ul class="av-tags"><li>Hysteresis</li><li>Hold</li><li>Range</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="3" id="m-eq" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/eq.jpg" alt="The EQ module with its spectrum analyser" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 04 / 10</span>
+            <h3 class="display av-stop-name">EQ</h3>
+            <p class="av-stop-line">Five bands and a live spectrum.</p>
+            <p class="av-stop-text">A high-pass, three peaking bands and a high shelf, drawn over the spectrum of your vocal as it plays.</p>
+            <ul class="av-tags"><li>High-pass</li><li>3 peaking bands</li><li>High shelf</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="4" id="m-deess" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/deess.jpg" alt="The De-esser module" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 05 / 10</span>
+            <h3 class="display av-stop-name">De-esser</h3>
+            <p class="av-stop-line">S and T, under control.</p>
+            <p class="av-stop-text">Takes the sharp edge off S and T sounds. Work on the harsh band only, or on the whole signal.</p>
+            <ul class="av-tags"><li>Split band</li><li>Wide</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="5" id="m-comp" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/comp.jpg" alt="The Compressor module with its transfer curve and gain reduction meter" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 06 / 10</span>
+            <h3 class="display av-stop-name">Compressor</h3>
+            <p class="av-stop-line">Four characters, one knob for parallel.</p>
+            <p class="av-stop-text">Evens out loud and quiet words so the vocal sits in front of the mix. Pick the character, then blend in the dry signal.</p>
+            <ul class="av-tags"><li>Clean, Opto, FET, VCA</li><li>Parallel mix</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="6" id="m-sat" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/sat.jpg" alt="The Saturation module" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 07 / 10</span>
+            <h3 class="display av-stop-name">Saturation</h3>
+            <p class="av-stop-line">Warmth or grit.</p>
+            <p class="av-stop-text">Adds harmonics with 2x oversampling and a tilt to shape the tone. The Digital mode adds bit reduction for a lo-fi edge.</p>
+            <ul class="av-tags"><li>2x oversampling</li><li>Tilt tone</li><li>Bit reduction</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="7" id="m-doubler" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/doubler.jpg" alt="The Doubler module" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 08 / 10</span>
+            <h3 class="display av-stop-name">Doubler</h3>
+            <p class="av-stop-line">A wider voice.</p>
+            <p class="av-stop-text">Extra voices with their own detune, spread across the stereo field.</p>
+            <ul class="av-tags"><li>Voices</li><li>Detune</li><li>Width</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="8" id="m-delay" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/delay.jpg" alt="The Delay module" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 09 / 10</span>
+            <h3 class="display av-stop-name">Delay</h3>
+            <p class="av-stop-line">Echoes that wait their turn.</p>
+            <p class="av-stop-text">Tempo-synced, ping-pong and filtered feedback. Sidechain ducking keeps the echoes down while you sing and lets them through when the vocal stops.</p>
+            <ul class="av-tags"><li>Tempo sync</li><li>Ping-pong</li><li>Sidechain ducking</li></ul>
+          </div>
+        </div>
+        <div class="av-stop" data-stop-panel="9" id="m-reverb" hidden>
+          <figure class="av-stop-shot"><img src="assets/autovox/reverb.jpg" alt="The Reverb module" width="1180" height="760" loading="lazy"></figure>
+          <div class="av-stop-copy">
+            <span class="mono muted av-stop-n">Module 10 / 10</span>
+            <h3 class="display av-stop-name">Reverb</h3>
+            <p class="av-stop-line">Space without mud.</p>
+            <p class="av-stop-text">A reverb with predelay, so the words land before the room does, and a low cut that keeps the tail out of your low end.</p>
+            <ul class="av-tags"><li>Predelay</li><li>Low cut</li></ul>
+          </div>
+        </div>
+        <div class="av-stop-nav">
+          <button type="button" class="av-nav-btn" data-stop-step="-1" aria-label="Previous module">←</button>
+          <button type="button" class="av-nav-btn av-nav-next" data-stop-step="1">Next module →</button>
         </div>
       </div>
+      <a class="av-again" href="#buy">Pricing and download ↑</a>
     </section>
 
-    <section class="av-sec" aria-labelledby="av-more-t">
-      <div class="av-sec-head"><h2 class="display av-h2" id="av-more-t">Built for sessions</h2></div>
-      <ul class="av-more-grid">
-        <li data-slide="up"><span class="display av-big">56</span><span class="av-text">module presets, plus full-chain presets like Pop Lead and Sidechain Throw</span></li>
-        <li data-slide="up" style="--d:80ms"><span class="display av-big">A/B</span><span class="av-text">two slots to compare settings before you commit</span></li>
-        <li data-slide="up" style="--d:160ms"><span class="display av-big">10</span><span class="av-text">modules you can switch off one by one or drag into a new order</span></li>
-        <li data-slide="up" style="--d:240ms"><span class="display av-big">IN/OUT</span><span class="av-text">input and output gain, meters and a bypass for honest before and after</span></li>
-      </ul>
+    <div class="av-rule" aria-hidden="true"></div>
+
+    <section class="av-sec av-easy" aria-labelledby="av-easy-t">
+      <div class="av-head">
+        <p class="av-kicker">First session</p>
+        <h2 class="av-h2" id="av-easy-t">Where to start on a new vocal.</h2>
+        <p class="av-sub">Three moves that get a raw take most of the way.</p>
+      </div>
+      <ol class="av-easy-list">
+        <li data-slide="up">
+          <h3 class="av-easy-t"><span class="mono">01</span>Hit Analyze and let it set the chain.</h3>
+          <div class="av-easy-row">
+            <figure class="av-easy-shot"><img src="assets/autovox/comp.jpg" alt="The Analyze button at the top of the AutoVox window" width="1180" height="760" loading="lazy"></figure>
+            <ul class="av-easy-points">
+              <li>Cuts the mud and the harshness, adds presence and air</li>
+              <li>Sets the low cut from the pitch of the voice</li>
+              <li>Tunes the de-esser's frequency and threshold</li>
+              <li>Brings the input to −20 dBFS RMS and sets the compressor and gate</li>
+              <li>Finds the key for Pitch</li>
+              <li>Don't like the result? Undo.</li>
+            </ul>
+          </div>
+        </li>
+        <li data-slide="up">
+          <h3 class="av-easy-t"><span class="mono">02</span>Find the breaths, then cut them.</h3>
+          <div class="av-easy-row">
+            <figure class="av-easy-shot"><img src="assets/autovox/breath_scanned.jpg" alt="Breath Control after a scan, with every breath marked" width="1180" height="760" loading="lazy"></figure>
+            <ul class="av-easy-points">
+              <li>Play the vocal through once</li>
+              <li>Every breath is marked on a timeline</li>
+              <li>Turn them down, or press Cut</li>
+              <li>Keep any breath you like with one click</li>
+            </ul>
+          </div>
+        </li>
+        <li data-slide="up">
+          <h3 class="av-easy-t"><span class="mono">03</span>Try a preset, flip between A and B.</h3>
+          <div class="av-easy-row">
+            <figure class="av-easy-shot"><img src="assets/autovox/delay.jpg" alt="The Delay module with a preset loaded" width="1180" height="760" loading="lazy"></figure>
+            <ul class="av-easy-points">
+              <li>56 module presets</li>
+              <li>Full-chain presets like Pop Lead and Sidechain Throw</li>
+              <li>Two A/B slots to compare before you commit</li>
+              <li>Input and output gain, meters and a bypass</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+      <a class="av-again" href="#buy">Pricing and download ↑</a>
     </section>
+
+    <div class="av-rule" aria-hidden="true"></div>
 
     <section class="av-sec av-two" aria-label="Specs and questions">
       <div>
-        <h2 class="display av-h2" id="av-specs-t">Specs</h2>
+        <h2 class="av-h2 av-h2-sm" id="av-specs-t">Specs</h2>
         <dl class="av-spec-list">
-          <div><dt class="mono muted">Formats</dt><dd>VST3 and Standalone on Windows. VST3, AU and Standalone on Mac</dd></div>
-          <div><dt class="mono muted">Systems</dt><dd>Windows 64-bit. macOS 11 or later, Apple Silicon and Intel</dd></div>
-          <div><dt class="mono muted">Version</dt><dd>1.3. Every update is free</dd></div>
-          <div><dt class="mono muted">Delivery</dt><dd>Windows and Mac download links by email straight after payment, and in My orders</dd></div>
-          <div><dt class="mono muted">Licence</dt><dd>Personal licence for computers you use. Use it on any release, including commercial ones</dd></div>
-          <div><dt class="mono muted">Terms</dt><dd><a href="terms#digital">Digital products terms</a></dd></div>
+          <div><dt>Formats</dt><dd>VST3 and Standalone on Windows. VST3, AU and Standalone on Mac</dd></div>
+          <div><dt>Systems</dt><dd>Windows 64-bit. macOS 11 or later, Apple Silicon and Intel</dd></div>
+          <div><dt>Version</dt><dd>1.3. Every update is free</dd></div>
+          <div><dt>Delivery</dt><dd>Windows and Mac download links by email straight after payment, and in My orders</dd></div>
+          <div><dt>Licence</dt><dd>Personal licence for computers you use. Use it on any release, including commercial ones</dd></div>
+          <div><dt>Terms</dt><dd><a href="terms#digital">Digital products terms</a></dd></div>
         </dl>
       </div>
       <div>
-        <h2 class="display av-h2" id="av-faq-t">Questions</h2>
+        <h2 class="av-h2 av-h2-sm" id="av-faq-t">Questions</h2>
         <div class="av-faq-list">
           <details><summary>Do I need an account to buy it?</summary><p>No. Pay with your email and we make your account for you after the payment, so your download stays in My orders.</p></details>
           <details><summary>Which DAWs does it work in?</summary><p>Any DAW that loads VST3 plugins, and on Mac also AU, such as FL Studio, Ableton Live, Logic Pro, Cubase and Reaper. We use it in FL Studio. The Standalone version runs without a DAW.</p></details>
@@ -302,25 +355,21 @@
 
     <section class="av-sec av-end" aria-labelledby="av-end-t">
       <div class="av-end-card" data-slide="up">
+        <div class="av-glow av-glow-end" aria-hidden="true"></div>
         <img class="av-end-shot" src="assets/autovox/breath_scanned.jpg" alt="" width="1180" height="760" loading="lazy">
-        <div class="av-end-copy">
-          <h2 class="display av-h2" id="av-end-t">Get AutoVox</h2>
-          <p class="av-text">One plugin for the whole vocal. Windows and Mac.</p>
-          <div class="av-buybox-top">
-            <span class="display av-price" data-av-price>&nbsp;</span>
-            <div class="av-buy" data-av-buy></div>
-          </div>
-          <p class="form-status mono muted" data-av-status aria-live="polite"></p>
-        </div>
+        <p class="av-small av-center">Breath control, pitch, gate, EQ, de-esser, compressor, saturation, doubler, delay and reverb in one plugin window.</p>
+        <h2 class="av-h2" id="av-end-t">Bring <span translate="no">AutoVox</span> into your next session</h2>
+        <p class="av-sub">Pay once. Every update after that is free.</p>
+        <span class="av-end-price" data-av-price>&nbsp;</span>
+        <div class="av-cta-wrap" data-av-buy="cta"></div>
+        <p class="form-status av-status" data-av-status aria-live="polite"></p>
       </div>
     </section>
 
-    <div class="av-bar" id="av-bar" aria-hidden="true">
-      <div class="av-bar-in">
-        <span class="display av-bar-name" translate="no">AutoVox</span>
-        <span class="display av-price av-bar-price" data-av-price>&nbsp;</span>
-        <div class="av-buy" data-av-buy></div>
-      </div>
+    <div class="av-pill" id="av-pill" aria-hidden="true">
+      <div class="av-pill-name"><strong translate="no">AutoVox</strong><span>Vocal plugin</span></div>
+      <span class="av-pill-price" data-av-price>&nbsp;</span>
+      <div data-av-buy="pill"></div>
     </div>
   </main>
 
@@ -391,6 +440,6 @@
   <script src="firebase.js?v=29ca439d"></script>
   <script src="services.js?v=27bd74d0"></script>
   <script src="autovox-price.js?v=e8e7a7c8"></script>
-  <script src="autovox.js?v=17ceab16"></script>
+  <script src="autovox.js?v=8a5c3ce1"></script>
 </body>
 </html>
