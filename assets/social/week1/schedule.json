@@ -859,6 +859,43 @@
       "tiktok": false,
       "status": "approved",
       "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "w6-kick-phase-door",
+      "when": "2026-12-25T18:00:00Z",
+      "zagreb": "Fri 25 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-kick-phase-door.mp4"
+      ],
+      "caption": "You layered two kicks and it got weaker? Don't add a third.\n\nTwo kicks with opposite polarity push your speaker like two people pushing one door from both sides. Three checks fix it:\n\n1. Flip the phase on one kick. Here that's about 7 dB more punch under 150 Hz.\n2. Tune the tails to the same note (52 Hz here, not 52 vs 58), so they stop wobbling.\n3. Cut the second kick under 150 Hz. It keeps the click, the first kick owns the floor.\n\nSave this for your next mixdown.\n\n#darkelectronic #mixingtips #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Analogy-world motion graphics (door), 60 fps"
+    },
+    {
+      "id": "st-1225-tonight",
+      "when": "2026-12-25T10:00:00Z",
+      "zagreb": "Fri 25 Dec 11:00",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1225-a.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "st-1225-phase",
+      "when": "2026-12-25T18:30:00Z",
+      "zagreb": "Fri 25 Dec 19:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1225-b.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
     }
   ],
   "approved": "2026-12-06",
