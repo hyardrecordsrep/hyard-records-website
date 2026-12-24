@@ -57,14 +57,14 @@
         document.getElementById('p-spotify').href = artist.spotifyUrl;
 
         const about = Array.isArray(artist.about) ? artist.about : [artist.about].filter(Boolean);
-        document.getElementById('p-about').innerHTML = about.length
+        if (!document.getElementById('p-about').children.length) document.getElementById('p-about').innerHTML = about.length
           ? about.map((p) => `<p>${esc(p)}</p>`).join('')
           : '<p class="muted">Bio coming soon.</p>';
 
         // ---------- Socials ----------
         const socials = (artist.socials || []).filter((s) => s.url);
         const socialsEl = document.getElementById('p-socials');
-        socialsEl.innerHTML = socials.map((s) => `
+        if (!socialsEl.children.length) socialsEl.innerHTML = socials.map((s) => `
           <li><a class="social-chip mono" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(artist.name)} on ${esc(s.label)}">
             <svg aria-hidden="true"><use href="#i-${esc(s.icon)}"/></svg><span>${esc(s.label)}</span>
           </a></li>`).join('');
@@ -75,7 +75,7 @@
         const top = artist.topTracks || [];
         if (top.length) {
           document.getElementById('p-top-wrap').hidden = false;
-          document.getElementById('p-top').innerHTML = top.map((t, i) => {
+          if (!document.getElementById('p-top').children.length) document.getElementById('p-top').innerHTML = top.map((t, i) => {
             const others = (t.artists || []).filter((n) => norm(n) !== norm(artist.spotifyName || artist.name) && norm(n) !== norm(artist.name));
             return `
               <li data-slide="right" style="--d:${i * 50}ms">
@@ -128,7 +128,7 @@
         const list = releasesFor(artist, r.releases || [])
           .sort((x, y) => String(y.releaseDate || '').localeCompare(String(x.releaseDate || '')) || String(x.catalog).localeCompare(String(y.catalog)));
         document.getElementById('p-release-count').textContent = `${list.length} on Hyard Records`;
-        document.getElementById('p-releases').innerHTML = list.map((rel, i) => {
+        if (!document.getElementById('p-releases').children.length) document.getElementById('p-releases').innerHTML = list.map((rel, i) => {
           const Tag = 'a';
           const href = ` href="release-${String(rel.catalog).toLowerCase()}"`;
           return `

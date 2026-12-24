@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
 PAGES = {  # page -> menu item marked as current
-    'index.html': None, 'about.html': 'about.html', 'artists.html': 'artists.html', 'artist.html': 'artists.html', 'events.html': 'events.html', 'press.html': None,
+    'index.html': None, 'about.html': 'about.html', 'artists.html': 'artists.html', 'artist.html': 'artists.html', 'events.html': 'events.html', 'press.html': None, 'facts.html': None,
     'releases.html': 'releases.html', 'release.html': 'releases.html', 'contact.html': 'contact.html', 'get-in-touch.html': None,
     'privacy.html': 'privacy.html', 'legal.html': 'legal.html', '404.html': None, 'confirmed.html': None,
     'account.html': 'account.html', 'dashboard.html': 'account.html', 'cart.html': 'cart.html', 'order-confirmed.html': 'cart.html',

@@ -23,8 +23,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=e3ea1677">
+  <link rel="stylesheet" href="styles.css?v=c040b9cf">
   <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "MusicAlbum", "@id": "https://hyardrecords.com/release-hyd-002#release", "name": "Miss Me", "url": "https://hyardrecords.com/release-hyd-002", "image": "https://hyardrecords.com/assets/covers/miss-me.jpg", "byArtist": [{"@type": "MusicGroup", "@id": "https://hyardrecords.com/artist-nick#artist", "name": "Nick.", "url": "https://hyardrecords.com/artist-nick"}], "numTracks": 1, "track": [{"@type": "MusicRecording", "name": "Miss Me", "duration": "PT2M14S", "url": "https://open.spotify.com/track/6WeudgJyrAc6Bey4mqz8nu", "byArtist": [{"@type": "MusicGroup", "name": "nick."}]}], "albumRelease": {"@type": "MusicRelease", "name": "Miss Me", "catalogNumber": "HYD-002", "recordLabel": {"@id": "https://hyardrecords.com/#organization", "@type": "Organization", "name": "Hyard Records"}}, "albumReleaseType": "https://schema.org/SingleRelease", "datePublished": "2026-03-08", "sameAs": "https://open.spotify.com/album/5nzQiy9MU8GyxxalgUyKkz", "identifier": {"@type": "PropertyValue", "propertyID": "UPC", "value": "859733843206"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hyardrecords.com/"}, {"@type": "ListItem", "position": 2, "name": "Releases", "item": "https://hyardrecords.com/releases"}, {"@type": "ListItem", "position": 3, "name": "Miss Me", "item": "https://hyardrecords.com/release-hyd-002"}]}]}</script>
 </head>
 <body class="subpage">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -110,27 +111,27 @@
   <main class="section page" id="release" tabindex="-1">
     <a class="back mono" href="releases" data-slide="right"><span aria-hidden="true">←</span> All releases</a>
 
-    <article class="rel" id="rel" hidden>
+    <article class="rel" id="rel">
       <div class="rel-hero">
         <div class="rel-cover" data-slide="left">
-          <img id="r-cover" src="" alt="" width="640" height="640">
+          <img id="r-cover" src="assets/covers/miss-me.jpg" alt="Miss Me cover" width="640" height="640">
         </div>
         <div class="rel-copy">
-          <span class="mono muted rel-kicker" id="r-kicker" data-slide="right"></span>
-          <h1 class="display page-title rel-title"><span class="reveal"><span id="r-title"></span></span></h1>
-          <p class="rel-artists mono" id="r-artists" data-slide="up" style="--d:120ms"></p>
+          <span class="mono muted rel-kicker" id="r-kicker" data-slide="right">HYD-002 · Single</span>
+          <h1 class="display page-title rel-title"><span class="reveal"><span id="r-title">Miss Me</span></span></h1>
+          <p class="rel-artists mono" id="r-artists" data-slide="up" style="--d:120ms"><a href="artist-nick">nick.</a></p>
           <div class="rel-actions" data-slide="up" style="--d:200ms">
-            <a class="news-btn display rel-listen" id="r-spotify" href="#" target="_blank" rel="noopener" hidden>
+            <a class="news-btn display rel-listen" id="r-spotify" href="https://open.spotify.com/album/5nzQiy9MU8GyxxalgUyKkz" target="_blank" rel="noopener">
               <svg aria-hidden="true"><use href="#i-spotify"/></svg> Listen on Spotify
             </a>
-            <a class="more rel-all" id="r-all" href="#" target="_blank" rel="noopener" hidden>All platforms</a>
+            <a class="more rel-all" id="r-all" href="https://song.link/https://open.spotify.com/album/5nzQiy9MU8GyxxalgUyKkz" target="_blank" rel="noopener">All platforms</a>
           </div>
 
           <dl class="rel-facts" data-slide="up" style="--d:280ms">
-            <div><dt class="mono muted">Catalog</dt><dd class="mono" id="r-cat"></dd></div>
-            <div><dt class="mono muted">Type</dt><dd class="mono" id="r-type"></dd></div>
-            <div><dt class="mono muted">Released</dt><dd class="mono" id="r-date"></dd></div>
-            <div><dt class="mono muted">Label</dt><dd class="mono" id="r-label"></dd></div>
+            <div><dt class="mono muted">Catalog</dt><dd class="mono" id="r-cat">HYD-002</dd></div>
+            <div><dt class="mono muted">Type</dt><dd class="mono" id="r-type">Single</dd></div>
+            <div><dt class="mono muted">Released</dt><dd class="mono" id="r-date">8 March 2026</dd></div>
+            <div><dt class="mono muted">Label</dt><dd class="mono" id="r-label">Hyard Records</dd></div>
           </dl>
         </div>
       </div>
@@ -145,15 +146,15 @@
         </div>
       </section>
 
-      <section class="rel-tracks" id="r-tracks-wrap" aria-labelledby="r-tracks-title" hidden>
+      <section class="rel-tracks" id="r-tracks-wrap" aria-labelledby="r-tracks-title">
         <div class="section-head">
           <h2 class="display" id="r-tracks-title"><span class="reveal"><span>Tracklist</span></span></h2>
-          <span class="mono muted" id="r-track-count" data-slide="right"></span>
+          <span class="mono muted" id="r-track-count" data-slide="right">1 track · 2:14</span>
         </div>
-        <ol class="tracklist" id="r-tracks"></ol>
+        <ol class="tracklist" id="r-tracks"><li data-slide="right" style="--d:0ms"><a class="tl-row" href="https://open.spotify.com/track/6WeudgJyrAc6Bey4mqz8nu" target="_blank" rel="noopener"><span class="mono muted tl-no">01</span><span class="tl-main"><span class="tl-title">Miss Me</span></span><span class="mono muted tl-time">2:14</span><svg class="tl-go" aria-hidden="true"><use href="#i-arrow"/></svg></a></li></ol>
       </section>
 
-      <nav class="rel-nav" id="r-nav" aria-label="Previous and next release"></nav>
+      <nav class="rel-nav" id="r-nav" aria-label="Previous and next release"><a class="rel-step" href="release-hyd-001" data-slide="left"><span class="mono muted">← HYD-001</span><span class="display">Mass Hypnosis</span></a><a class="rel-step rel-step-next" href="release-hyd-003" data-slide="right"><span class="mono muted">HYD-003 →</span><span class="display">Speed of Sound (Minimal Remix)</span></a></nav>
 
       <section class="rel-more" id="r-more-wrap" aria-labelledby="r-more-title" hidden>
         <div class="section-head">
@@ -164,10 +165,7 @@
       </section>
     </article>
 
-    <div class="empty" id="r-missing" hidden>
-      <p class="mono muted">We couldn't find that release.</p>
-      <a class="more" href="releases">Search releases</a>
-    </div>
+    <div class="empty" id="r-missing" hidden></div>
   </main>
 
   <footer class="site-footer">
@@ -223,6 +221,7 @@
         <h2 class="mono muted">Follow</h2>
         <a class="social" href="https://open.spotify.com/playlist/0gdYCFCfcTTYMiKOccVvGl" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-spotify"/></svg><span>Spotify — Hyard Radio</span></a>
         <a class="social" href="https://www.instagram.com/hyardrecords/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg><span>Instagram</span></a>
+        <a class="social" href="https://www.tiktok.com/@hyardrecords" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-tiktok"/></svg><span>TikTok</span></a>
         <a class="social" href="https://soundcloud.com/hyardrecords" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-soundcloud"/></svg><span>SoundCloud</span></a>
       </nav>
     </div>
@@ -235,6 +234,6 @@
 
   <script src="script.js?v=08b500f5"></script>
   <script src="catalog.js?v=f65dbf64"></script>
-  <script src="release.js?v=4c18b2f9"></script>
+  <script src="release.js?v=92da1d24"></script>
 </body>
 </html>

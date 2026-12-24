@@ -28,7 +28,7 @@
     $('r-title').textContent = r.title;
 
     const roster = C.rosterFor(r, artists);
-    $('r-artists').innerHTML = (r.artists || []).map((n, i) => {
+    if (!$('r-artists').children.length) $('r-artists').innerHTML = (r.artists || []).map((n, i) => {
       const a = roster.find((x) => (r.artistIds?.[i] && x.spotifyId === r.artistIds[i]) || C.norm(x.name) === C.norm(n));
       return a ? `<a href="artist-${a.slug}">${C.esc(n)}</a>` : C.esc(n);
     }).join(' <span class="muted">×</span> ');
@@ -69,7 +69,7 @@
       $('r-tracks-wrap').hidden = false;
       const total = tracks.reduce((s, t) => s + (t.durationMs || 0), 0);
       $('r-track-count').textContent = `${tracks.length} ${tracks.length === 1 ? 'track' : 'tracks'}${total ? ` · ${C.fmtDuration(total)}` : ''}`;
-      $('r-tracks').innerHTML = tracks.map((t, i) => {
+      if (!$('r-tracks').children.length) $('r-tracks').innerHTML = tracks.map((t, i) => {
         const extra = (t.artists || []).join(', ');
         const Tag = t.url ? 'a' : 'div';
         const link = t.url ? ` href="${C.esc(t.url)}" target="_blank" rel="noopener"` : '';
@@ -90,7 +90,7 @@
     const idx = byCat.indexOf(r);
     const prev = byCat[idx - 1];
     const next = byCat[idx + 1];
-    $('r-nav').innerHTML = `
+    if (!$('r-nav').children.length) $('r-nav').innerHTML = `
       ${prev ? `<a class="rel-step" href="${C.href(prev)}" data-slide="left"><span class="mono muted">← ${C.esc(prev.catalog)}</span><span class="display">${C.esc(prev.title)}</span></a>` : '<span></span>'}
       ${next ? `<a class="rel-step rel-step-next" href="${C.href(next)}" data-slide="right"><span class="mono muted">${C.esc(next.catalog)} →</span><span class="display">${C.esc(next.title)}</span></a>` : '<span></span>'}`;
 
