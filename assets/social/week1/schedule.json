@@ -232,6 +232,23 @@
       "format": "Poll · Friction (Blurfnes) vs Close Encounters (Rave Saint)"
     },
     {
+      "id": "w1r-sos-gone",
+      "when": "2026-12-10T16:00:00Z",
+      "zagreb": "2026-12-10 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-sos-gone.mp4"
+      ],
+      "caption": "One sound disappears for two bars.\n\nSpeed of Sound (Minimal Remix) by @blurfnes. Muted live in the FL Studio project, nothing edited after.\n\nDid you hear it go before you saw it? Tell me in the comments.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #producerlife",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
       "id": "story4a",
       "when": "2026-12-10T16:30:00Z",
       "zagreb": "17:30",
@@ -252,6 +269,23 @@
       "caption": "Soundfonts are supposed to be dead. Not on this track.\n\nnick. builds his sound from soundfonts in FL Studio, on purpose: hardstyle, metal and video-game music in one place. Miss Me is out now on Hyard Records (HYD-002).\n\nProducers: would you have guessed? Comment yes or no.\n\n#hardstyle #flstudio #soundfonts #musicproducer #hyardrecords",
       "status": "paused",
       "format": "Story · nick. builds hardstyle from soundfonts (Miss Me)"
+    },
+    {
+      "id": "w1r-riot-kick",
+      "when": "2026-12-10T19:00:00Z",
+      "zagreb": "2026-12-10 20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-riot-kick.mp4"
+      ],
+      "caption": "Riot, no kick. Then the kick.\n\nRiot by @blurfnes. One bar held back, then the whole drop.\n\nBetter with or without? Comment \"with\" or \"without\".\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
     },
     {
       "id": "story4b",
@@ -288,6 +322,23 @@
       "format": "Before/after · Taste of Your Love, V1 → V8"
     },
     {
+      "id": "w1r-omt-wait",
+      "when": "2026-12-11T16:00:00Z",
+      "zagreb": "2026-12-11 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-omt-wait.mp4"
+      ],
+      "caption": "Wait for it.\n\nOne More Time by @blurfnes, our newest release. Straight out of the FL Studio project, build into the drop.\n\nWhat would you call this drop in one word?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #newmusic",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
       "id": "story5a",
       "when": "2026-12-11T16:30:00Z",
       "zagreb": "17:30",
@@ -308,6 +359,23 @@
       "caption": "Ramiro (HYD-017), written twice: once for strings, once for the floor.\n\nBlurfnes writes a lot of his tracks twice: once for strings, once with synths. Here it is both ways.\n\nComment strings or synths.\n\n#darkelectronic #orchestral #classicalmusic #blurfnes #hyardrecords",
       "status": "paused",
       "format": "Twist · Ramiro, orchestra → electronic"
+    },
+    {
+      "id": "w1r-metacol-wait",
+      "when": "2026-12-11T19:00:00Z",
+      "zagreb": "2026-12-11 20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-metacol-wait.mp4"
+      ],
+      "caption": "One bar. Then Metacol.\n\nMetacol by @blurfnes, out on Hyard Records.\n\nSave it for the next time you need a drop that hits.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
     },
     {
       "id": "story5b",
@@ -344,6 +412,23 @@
       "format": "Poll · Inhale original vs Blurfnes remix"
     },
     {
+      "id": "w1r-maximus-rate",
+      "when": "2026-12-12T16:00:00Z",
+      "zagreb": "2026-12-12 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-maximus-rate.mp4"
+      ],
+      "caption": "Rate this drop 1 to 10.\n\nMaximus by @blurfnes. Be honest, numbers only.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #ratemydrop",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
       "id": "story6a",
       "when": "2026-12-12T16:30:00Z",
       "zagreb": "17:30",
@@ -364,6 +449,23 @@
       "caption": "One vocal, seven plugins, an hour gone. Every producer knows this part.\n\nAutoVox is our vocal chain plugin: breath control, pitch correction, gate, EQ, de-esser, four compressors, saturation, doubler, delay and reverb in one window. Analyze listens for six seconds and sets the chain. Windows and Mac, VST3, AU and standalone.\n\n€19.99 on hyardrecords.com. Link in bio.\n\n#vocalmixing #musicproducer #mixingtips #vocalchain #hyardrecords",
       "status": "paused",
       "format": "Story · AutoVox: \"You record a great vocal. Then you spend an hour stacking plugins.\""
+    },
+    {
+      "id": "w1r-lovemehard-low",
+      "when": "2026-12-12T19:00:00Z",
+      "zagreb": "2026-12-12 20:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-lovemehard-low.mp4"
+      ],
+      "caption": "Just the low end. Then everything.\n\nLove Me Hard by @blurfnes. Headphones on for the first two seconds.\n\nWhich part did you feel first?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #basshead",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
     },
     {
       "id": "story6b",
@@ -400,6 +502,23 @@
       "format": "Before/after · Love Me Hard, V1 → V7"
     },
     {
+      "id": "w1r-inhale-slowed",
+      "when": "2026-12-13T16:00:00Z",
+      "zagreb": "2026-12-13 17:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week1/v3/reel-inhale-slowed.mp4"
+      ],
+      "caption": "Inhale, slowed down. Then real speed.\n\nInhale (Blurfnes Remix) by @blurfnes and @rave.saint.\n\nSlowed or real speed? Pick one in the comments.\n\n#darkelectronic #electronicmusic #ravesaint",
+      "status": "approved",
+      "user_tags": [
+        "blurfnes",
+        "rave.saint"
+      ],
+      "tiktok": false,
+      "format": "rethink v3"
+    },
+    {
       "id": "story7a",
       "when": "2026-12-13T16:30:00Z",
       "zagreb": "17:30",
@@ -430,125 +549,6 @@
         "https://hyardrecords.com/assets/social/week1/story7b.jpg"
       ],
       "status": "paused"
-    },
-    {
-      "id": "w1r-sos-gone",
-      "when": "2026-12-10T16:00:00Z",
-      "zagreb": "2026-12-10 17:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week1/v3/reel-sos-gone.mp4"
-      ],
-      "caption": "One sound disappears for two bars.\n\nSpeed of Sound (Minimal Remix) by @blurfnes. Muted live in the FL Studio project, nothing edited after.\n\nDid you hear it go before you saw it? Tell me in the comments.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #producerlife",
-      "status": "approved",
-      "user_tags": [
-        "blurfnes",
-        "rave.saint"
-      ],
-      "tiktok": false,
-      "format": "rethink v3"
-    },
-    {
-      "id": "w1r-riot-kick",
-      "when": "2026-12-10T19:00:00Z",
-      "zagreb": "2026-12-10 20:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week1/v3/reel-riot-kick.mp4"
-      ],
-      "caption": "Riot, no kick. Then the kick.\n\nRiot by @blurfnes. One bar held back, then the whole drop.\n\nBetter with or without? Comment \"with\" or \"without\".\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
-      "status": "approved",
-      "user_tags": [
-        "blurfnes",
-        "rave.saint"
-      ],
-      "tiktok": false,
-      "format": "rethink v3"
-    },
-    {
-      "id": "w1r-omt-wait",
-      "when": "2026-12-11T16:00:00Z",
-      "zagreb": "2026-12-11 17:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week1/v3/reel-omt-wait.mp4"
-      ],
-      "caption": "Wait for it.\n\nOne More Time by @blurfnes, our newest release. Straight out of the FL Studio project, build into the drop.\n\nWhat would you call this drop in one word?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #flstudio #newmusic",
-      "status": "approved",
-      "user_tags": [
-        "blurfnes",
-        "rave.saint"
-      ],
-      "tiktok": false,
-      "format": "rethink v3"
-    },
-    {
-      "id": "w1r-metacol-wait",
-      "when": "2026-12-11T19:00:00Z",
-      "zagreb": "2026-12-11 20:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week1/v3/reel-metacol-wait.mp4"
-      ],
-      "caption": "One bar. Then Metacol.\n\nMetacol by @blurfnes, out on Hyard Records.\n\nSave it for the next time you need a drop that hits.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #blurfnes",
-      "status": "approved",
-      "user_tags": [
-        "blurfnes",
-        "rave.saint"
-      ],
-      "tiktok": false,
-      "format": "rethink v3"
-    },
-    {
-      "id": "w1r-maximus-rate",
-      "when": "2026-12-12T16:00:00Z",
-      "zagreb": "2026-12-12 17:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week1/v3/reel-maximus-rate.mp4"
-      ],
-      "caption": "Rate this drop 1 to 10.\n\nMaximus by @blurfnes. Be honest, numbers only.\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #ratemydrop",
-      "status": "approved",
-      "user_tags": [
-        "blurfnes",
-        "rave.saint"
-      ],
-      "tiktok": false,
-      "format": "rethink v3"
-    },
-    {
-      "id": "w1r-lovemehard-low",
-      "when": "2026-12-12T19:00:00Z",
-      "zagreb": "2026-12-12 20:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week1/v3/reel-lovemehard-low.mp4"
-      ],
-      "caption": "Just the low end. Then everything.\n\nLove Me Hard by @blurfnes. Headphones on for the first two seconds.\n\nWhich part did you feel first?\n\nHyard artists: @blurfnes @rave.saint\n\n#darkelectronic #electronicmusic #basshead",
-      "status": "approved",
-      "user_tags": [
-        "blurfnes",
-        "rave.saint"
-      ],
-      "tiktok": false,
-      "format": "rethink v3"
-    },
-    {
-      "id": "w1r-inhale-slowed",
-      "when": "2026-12-13T16:00:00Z",
-      "zagreb": "2026-12-13 17:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week1/v3/reel-inhale-slowed.mp4"
-      ],
-      "caption": "Inhale, slowed down. Then real speed.\n\nInhale (Blurfnes Remix) by @blurfnes and @rave.saint.\n\nSlowed or real speed? Pick one in the comments.\n\n#darkelectronic #electronicmusic #ravesaint",
-      "status": "approved",
-      "user_tags": [
-        "blurfnes",
-        "rave.saint"
-      ],
-      "tiktok": false,
-      "format": "rethink v3"
     },
     {
       "id": "w2-maximus-4sounds",
@@ -799,6 +799,18 @@
       "format": "LMH-style motion (volume-curve lanes) + FL exports on/off + voice"
     },
     {
+      "id": "st-1224-today",
+      "when": "2026-12-24T10:00:00Z",
+      "zagreb": "Thu 24 Dec 11:00",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1224-a.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
       "id": "w5-mud-packed-club",
       "when": "2026-12-24T12:00:00Z",
       "zagreb": "Thu 24 Dec 13:00",
@@ -810,31 +822,6 @@
       "tiktok": false,
       "status": "approved",
       "format": "Analogy-world motion graphics (club), 60 fps, voice + Mixkit SFX"
-    },
-    {
-      "id": "w5-reverb-cave",
-      "when": "2026-12-24T18:00:00Z",
-      "zagreb": "Thu 24 Dec 19:00",
-      "type": "REELS",
-      "media": [
-        "https://hyardrecords.com/assets/social/week2/reel-reverb-cave.mp4"
-      ],
-      "caption": "Your reverb turns your track into soup? Don't turn it down.\n\nPicture a cave: you shout, and the echo swallows your next word. Three settings fix it:\n\n1. Pre-delay: give the dry hit 30 ms before the reverb answers.\n2. Low cut: cut the reverb under 300 Hz. Here that takes about 16 dB of rumble out.\n3. Decay: make the tail one beat long (0.46 s at 130 BPM), so it dies before the next stab.\n\nSave this for your next mixdown.\n\n#darkelectronic #mixingtips #producertips #musicproduction #hyardrecords",
-      "tiktok": false,
-      "status": "approved",
-      "format": "Analogy-world motion graphics (cave), 60 fps, voice + Mixkit SFX"
-    },
-    {
-      "id": "st-1224-today",
-      "when": "2026-12-24T10:00:00Z",
-      "zagreb": "Thu 24 Dec 11:00",
-      "type": "STORIES",
-      "media": [
-        "https://hyardrecords.com/assets/social/week2/stories/s-1224-a.jpg"
-      ],
-      "tiktok": false,
-      "status": "approved",
-      "by": "claude (owner allowed self-made stories on 23 Dec)"
     },
     {
       "id": "st-1224-mud",
@@ -849,12 +836,102 @@
       "by": "claude (owner allowed self-made stories on 23 Dec)"
     },
     {
+      "id": "w5-reverb-cave",
+      "when": "2026-12-24T18:00:00Z",
+      "zagreb": "Thu 24 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-reverb-cave-3d-red.mp4"
+      ],
+      "caption": "Your reverb turns your track into soup? Don't turn it down.\n\nPicture a cave: you shout, and the echo swallows your next word. Three settings fix it:\n\n1. Pre-delay: give the dry hit 30 ms before the reverb answers.\n2. Low cut: cut the reverb under 300 Hz. Here that takes about 16 dB of rumble out.\n3. Decay: make the tail one beat long (0.46 s at 130 BPM), so it dies before the next stab.\n\nSave this for your next mixdown.\n\n#darkelectronic #mixingtips #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "3D cave (explainer-video), red accent, 60 fps"
+    },
+    {
       "id": "st-1224-cave",
       "when": "2026-12-24T18:30:00Z",
       "zagreb": "Thu 24 Dec 19:30",
       "type": "STORIES",
       "media": [
-        "https://hyardrecords.com/assets/social/week2/stories/s-1224-c.jpg"
+        "https://hyardrecords.com/assets/social/week2/stories/s-1224-c2.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "st-1225-today",
+      "when": "2026-12-25T10:00:00Z",
+      "zagreb": "Fri 25 Dec 11:00",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1225-today.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "w6-loop-toy-train",
+      "when": "2026-12-25T12:00:00Z",
+      "zagreb": "Fri 25 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-loop-train-riot-red.mp4"
+      ],
+      "caption": "Your loop never becomes a track? Stop adding plugins.\n\nPicture a toy train on a round track: it keeps moving, but it never goes anywhere. Three moves get you off the circle:\n\n1. Every 8 bars, add one new sound.\n2. Then take something out. Drop the kick for 4 bars and they miss it.\n3. One beat of silence, right before the drop.\n\nThe track is Riot by @blurfnes.\n\nSave this for your next arrangement.\n\n#darkelectronic #flstudio #producertips #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "3D toy train (explainer-video), red accent, 60 fps, music Riot"
+    },
+    {
+      "id": "st-1225-train",
+      "when": "2026-12-25T12:30:00Z",
+      "zagreb": "Fri 25 Dec 13:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1225-train.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "w6-water-pipes",
+      "when": "2026-12-25T18:00:00Z",
+      "zagreb": "Fri 25 Dec 19:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-water-pipes-red.mp4"
+      ],
+      "caption": "Your track distorts, but nothing is red? Don't touch the master.\n\nPicture water pipes: the gauge at the end looks fine, but a pipe bursts in the middle. Three checks find it:\n\n1. Check the level between your plugins, not just at the end. Here it's 18 dB too hot.\n2. Turn it down before the plugin that clips, not after it.\n3. Add the level back at the very end.\n\nSave this for your next mixdown.\n\n#darkelectronic #mixingtips #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "3D water pipes (explainer-video), red accent, 60 fps"
+    },
+    {
+      "id": "st-1225-pipes",
+      "when": "2026-12-25T18:30:00Z",
+      "zagreb": "Fri 25 Dec 19:30",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1225-pipes.jpg"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "st-1226-tonight",
+      "when": "2026-12-26T10:00:00Z",
+      "zagreb": "Sat 26 Dec 11:00",
+      "type": "STORIES",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/stories/s-1225-a.jpg"
       ],
       "tiktok": false,
       "status": "approved",
@@ -862,8 +939,8 @@
     },
     {
       "id": "w6-kick-phase-door",
-      "when": "2026-12-25T18:00:00Z",
-      "zagreb": "Fri 25 Dec 19:00",
+      "when": "2026-12-26T18:00:00Z",
+      "zagreb": "Sat 26 Dec 19:00",
       "type": "REELS",
       "media": [
         "https://hyardrecords.com/assets/social/week2/reel-kick-phase-door.mp4"
@@ -874,21 +951,9 @@
       "format": "Analogy-world motion graphics (door), 60 fps"
     },
     {
-      "id": "st-1225-tonight",
-      "when": "2026-12-25T10:00:00Z",
-      "zagreb": "Fri 25 Dec 11:00",
-      "type": "STORIES",
-      "media": [
-        "https://hyardrecords.com/assets/social/week2/stories/s-1225-a.jpg"
-      ],
-      "tiktok": false,
-      "status": "approved",
-      "by": "claude (owner allowed self-made stories on 23 Dec)"
-    },
-    {
-      "id": "st-1225-phase",
-      "when": "2026-12-25T18:30:00Z",
-      "zagreb": "Fri 25 Dec 19:30",
+      "id": "st-1226-phase",
+      "when": "2026-12-26T18:30:00Z",
+      "zagreb": "Sat 26 Dec 19:30",
       "type": "STORIES",
       "media": [
         "https://hyardrecords.com/assets/social/week2/stories/s-1225-b.jpg"
