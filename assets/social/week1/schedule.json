@@ -861,6 +861,20 @@
       "by": "claude (owner allowed self-made stories on 23 Dec)"
     },
     {
+      "id": "w7-clap-crowd",
+      "when": "2026-12-25T09:00:00Z",
+      "zagreb": "Fri 25 Dec 10:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-clap-crowd.mp4"
+      ],
+      "caption": "Your clap sounds thin? Don't look for a louder sample.\n\nOne clap is one person clapping. Two moves turn it into a crowd:\n\n1. Stack three more claps and nudge each one a little later. Here they land at 9, 19 and 31 milliseconds.\n2. Send all four into one short room, about 0.3 seconds.\n\nSave this for your next beat.\n\n#darkelectronic #drumprogramming #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
       "id": "st-1225-today",
       "when": "2026-12-25T10:00:00Z",
       "zagreb": "Fri 25 Dec 11:00",
@@ -871,6 +885,20 @@
       "tiktok": false,
       "status": "approved",
       "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "w7-synth-lamp",
+      "when": "2026-12-25T10:30:00Z",
+      "zagreb": "Fri 25 Dec 11:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-synth-lamp.mp4"
+      ],
+      "caption": "Your synth sounds dead? It's a lamp that never moves.\n\nTwo moves wake it up:\n\n1. Put a slow LFO on the filter cutoff, so the sound opens and closes.\n2. Set that LFO to three beats instead of four. The bar repeats, the movement doesn't, so every bar sounds different.\n\nSave this for your next synth.\n\n#darkelectronic #synth #sounddesign #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
     },
     {
       "id": "w6-loop-toy-train",
@@ -901,6 +929,51 @@
       "by": "claude (owner allowed self-made stories on 23 Dec)"
     },
     {
+      "id": "w7-ball-delay",
+      "when": "2026-12-25T13:30:00Z",
+      "zagreb": "Fri 25 Dec 14:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-ball-delay.mp4"
+      ],
+      "caption": "Your melody sounds empty? Don't write more notes.\n\nDrop a ball and it keeps bouncing. Let a delay do the same:\n\n1. Set the delay to three sixteenths, with two clear repeats. Four notes now fill twelve steps.\n2. Low-pass every repeat a bit more than the last one, so the echoes step back and the melody stays in front.\n\nSave this for your next melody.\n\n#darkelectronic #melody #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
+      "id": "w7-pad-stage",
+      "when": "2026-12-25T15:00:00Z",
+      "zagreb": "Fri 25 Dec 16:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-pad-stage.mp4"
+      ],
+      "caption": "Nobody can hear your melody? Don't turn it up.\n\nYour pad is standing right in front of it. These are the stems from \"Give Me Techno\" by @blurfnes:\n\n1. Find where the melody lives. Here it's around 560 Hz.\n2. Cut the pad there, wide, by 9 dB. The melody didn't get louder. The pad got out of the way.\n\nSave this for your next mixdown.\n\n#darkelectronic #mixingtips #producertips #musicproduction #hyardrecords",
+      "user_tags": [
+        "blurfnes"
+      ],
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
+      "id": "w7-kick-door",
+      "when": "2026-12-25T16:30:00Z",
+      "zagreb": "Fri 25 Dec 17:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-kick-door.mp4"
+      ],
+      "caption": "Your kick lost its punch? Check your compressor.\n\nA fast attack is a door that slams before the punch gets out. Two settings bring it back:\n\n1. Slow the attack to about 30 ms, so the click gets through first.\n2. Set a release that recovers before the next kick, or every kick after the first one gets squashed.\n\nSave this for your next kick.\n\n#darkelectronic #compression #mixingtips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
       "id": "w6-water-pipes",
       "when": "2026-12-25T18:00:00Z",
       "zagreb": "Fri 25 Dec 19:00",
@@ -926,6 +999,34 @@
       "by": "claude (owner allowed self-made stories on 23 Dec)"
     },
     {
+      "id": "w7-dark-note",
+      "when": "2026-12-25T19:30:00Z",
+      "zagreb": "Fri 25 Dec 20:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-dark-note.mp4"
+      ],
+      "caption": "Why does dark music sound dark? Often it's one note.\n\nTake a normal minor scale and lower the second note by one semitone. In A minor, B becomes B flat. That's the Phrygian mode.\n\nOn its own it sounds like a mistake. Let it fall back to the root and it sounds like a threat.\n\nSave this for your next track.\n\n#darkelectronic #musictheory #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
+      "id": "w7-arp-pistons",
+      "when": "2026-12-26T09:00:00Z",
+      "zagreb": "Sat 26 Dec 10:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-arp-pistons.mp4"
+      ],
+      "caption": "Your arp sounds like a ringtone? Don't change the notes.\n\nEvery note stands at the same height. Two moves fix it:\n\n1. Accent every third note instead of every fourth. The pattern starts to roll over the beat.\n2. Cut the quiet notes short, so there's air between the loud ones.\n\nSave this for your next arp.\n\n#darkelectronic #arpeggio #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
       "id": "st-1226-tonight",
       "when": "2026-12-26T10:00:00Z",
       "zagreb": "Sat 26 Dec 11:00",
@@ -936,6 +1037,76 @@
       "tiktok": false,
       "status": "approved",
       "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "w7-loud-peak",
+      "when": "2026-12-26T10:30:00Z",
+      "zagreb": "Sat 26 Dec 11:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-loud-peak.mp4"
+      ],
+      "caption": "Your track is quieter than everyone's? Don't push the limiter.\n\nOne tall peak hits the ceiling and everything else has to stay low. Two moves make room:\n\n1. Clip that one peak before the limiter. Here a single clap stuck out by about 8 dB.\n2. Now turn everything up. Same ceiling, about 8 dB louder.\n\nSave this for your next master.\n\n#darkelectronic #mastering #mixingtips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
+      "id": "w7-bass-cliff",
+      "when": "2026-12-26T12:00:00Z",
+      "zagreb": "Sat 26 Dec 13:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-bass-cliff.mp4"
+      ],
+      "caption": "Your bass clicks on every note? The sound starts on a cliff.\n\nThe wave jumps from silence to full level, and you hear that jump as a click. Two tiny fades fix it:\n\n1. Fade in over about 5 ms.\n2. Fade out over about 20 ms.\n\nThe bass stays just as loud. Only the click is gone.\n\nSave this for your next bassline.\n\n#darkelectronic #bassline #mixingtips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
+      "id": "w7-chord-people",
+      "when": "2026-12-26T13:30:00Z",
+      "zagreb": "Sat 26 Dec 14:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-chord-people.mp4"
+      ],
+      "caption": "Your chords sound cheap? You don't need more notes.\n\nThree notes squeezed into one corner. Two moves open them up:\n\n1. Send the middle note up an octave.\n2. When the chord changes, hold the notes both chords share and move only the others by the smallest step.\n\nSame chords (Am, F, C, G), a lot more space.\n\nSave this for your next track.\n\n#darkelectronic #chords #musictheory #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
+      "id": "w7-synth-beam",
+      "when": "2026-12-26T15:00:00Z",
+      "zagreb": "Sat 26 Dec 16:00",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-synth-beam.mp4"
+      ],
+      "caption": "Your synth sounds small? Don't add another synth.\n\nRight now it's one thin beam. Two moves make it huge:\n\n1. Copy it twice and detune the copies, one up and one down. Here it's 14 cents each way.\n2. Cut the copies below 200 Hz. Detuned lows fight each other and wobble, so let only the original play down there.\n\nSave this for your next lead.\n\n#darkelectronic #sounddesign #synth #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
+    },
+    {
+      "id": "w7-sample-lock",
+      "when": "2026-12-26T16:30:00Z",
+      "zagreb": "Sat 26 Dec 17:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-sample-lock.mp4"
+      ],
+      "caption": "Your sample doesn't fit your track? It's not a bad sample.\n\nIt's the right key in the wrong lock. Two steps:\n\n1. Find the root note of your track.\n2. Pitch the sample until its root matches. This one was three semitones too high.\n\nSave this for your next sample.\n\n#darkelectronic #sampling #producertips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
     },
     {
       "id": "w6-kick-phase-door",
@@ -961,6 +1132,20 @@
       "tiktok": false,
       "status": "approved",
       "by": "claude (owner allowed self-made stories on 23 Dec)"
+    },
+    {
+      "id": "w7-mix-needle",
+      "when": "2026-12-26T19:30:00Z",
+      "zagreb": "Sat 26 Dec 20:30",
+      "type": "REELS",
+      "media": [
+        "https://hyardrecords.com/assets/social/week2/reel-mix-needle.mp4"
+      ],
+      "caption": "Your mix hurts your ears? Don't turn down all the highs.\n\nOne needle is sticking out. Two moves fix it:\n\n1. Boost a narrow EQ band and sweep it until it screams. Here it's around 3 kHz.\n2. Cut that exact spot. Everything else keeps its brightness.\n\nSave this for your next mixdown.\n\n#darkelectronic #eq #mixingtips #musicproduction #hyardrecords",
+      "tiktok": false,
+      "status": "approved",
+      "format": "Overnight test Reel, 3D analogy, 60 fps",
+      "by": "owner asked on 24 Dec for 8 test Reels a day, built and scheduled overnight"
     }
   ],
   "approved": "2026-12-06",
