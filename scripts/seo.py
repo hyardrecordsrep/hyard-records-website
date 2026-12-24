@@ -11,6 +11,13 @@ SITE = 'https://hyardrecords.com'
 ORG, FOUNDER, WEBSITE = f'{SITE}/#organization', f'{SITE}/#lovro-bedenk', f'{SITE}/#website'
 LEAD = 'Hyard Records is an independent dark electronic record label from Zagreb, Croatia, founded in 2024 by Lovro Bedenk, who makes music as Blurfnes.'
 SOUND = 'The Hyard Records sound is dark electronic music: hard synth basses, raw analog textures, orchestral layers and long build-ups made for the rave floor.'
+MB = 'https://musicbrainz.org'
+MB_LABEL = f'{MB}/label/beed7cc1-cf32-458d-ae55-e4eb89adfa63'
+MB_ARTISTS = {  # by artist slug
+    'blurfnes': f'{MB}/artist/93aa36cc-77ff-4faf-a932-327700d517df',
+    'rave-saint': f'{MB}/artist/2d37085c-5fd6-4087-bc00-9ab17824897b',
+    'nick': f'{MB}/artist/c1ecdf1b-cf43-4b8a-9a47-8289b63b28dc',
+}
 X_URL = 'https://x.com/hyardrecords'
 
 def esc(s):
@@ -70,7 +77,7 @@ def organization(socials, contacts, artists):
         'email': 'info@hyardrecords.com',
         'contactPoint': [{'@type': 'ContactPoint', 'contactType': label[c['id']], 'email': c['email']} for c in contacts if c['id'] in label and c.get('email')],
         'knowsAbout': ['Dark electronic music', 'Music production', 'Mixing', 'Mastering', 'Audio plugins'],
-        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] != 'Spotify'] + [X_URL],
+        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] != 'Spotify'] + [X_URL, MB_LABEL],
     }
 
 def website():
@@ -82,7 +89,8 @@ def artist_ref(a):
 def artist_node(a):
     n = artist_ref(a)
     n.update({'image': absolute(a['image']), 'genre': 'Electronic', 'description': (a.get('about') or [''])[0],
-              'sameAs': [a['spotifyUrl']] + [s['url'] for s in a.get('socials') or [] if s.get('url')]})
+              'sameAs': [a['spotifyUrl']] + [s['url'] for s in a.get('socials') or [] if s.get('url')]
+                       + ([MB_ARTISTS[a['slug']]] if a['slug'] in MB_ARTISTS else [])})
     if a['slug'] == 'blurfnes':
         n.update({'foundingDate': '2023', 'member': {'@type': 'Person', '@id': FOUNDER, 'name': 'Lovro Bedenk'}})
     return n
@@ -268,6 +276,7 @@ def facts_main(releases, artists, services, socials, contacts, soon):
     out += block('f-links', 'Official profiles and contact', dl(
         ''.join(row(esc(s['name']), ext(s['url'], 'Hyard Radio' if s['name'] == 'Spotify' else '@hyardrecords')) for s in socials if s.get('url'))
         + row('X', ext(X_URL, '@hyardrecords'))
+        + row('MusicBrainz', ext(MB_LABEL, 'Hyard Records'))
         + ''.join(row(esc(c['title']), f'<a href="mailto:{esc(c["email"])}">{esc(c["email"])}</a>') for c in contacts if c.get('email') and c['id'] != 'privacy')
         + row('Demos', '<a href="contact">Send your demo</a>') + row('Logos and photos', '<a href="press">Press kit</a>')))
     return out
@@ -284,6 +293,6 @@ def llms(releases, artists, services, socials, contacts, soon):
         ('Artists', ''.join(f"- [{a['name']}]({SITE}/artist-{a['slug']}): {ABOUT_ARTIST.get(a['slug'], 'Artist on Hyard Records.')}\n" for a in artists)),
         ('Services', ''.join(f"- {s['name']}: {s['summary']}{' ' + price(s) + '.' if price(s) else ''}\n" for s in services)),
         ('Releases', ''.join(f"- [{r['title']}]({SITE}/{rel_url(r)}): {' × '.join(r.get('artists') or [])}, {r['type']}, {r['catalog']}, {fmt_date(r.get('releaseDate'))}\n" for r in newest(releases))),
-        ('Official profiles', ''.join(f"- [{s['label']}]({s['url']})\n" for s in socials if s.get('url')) + f'- [X]({X_URL})\n'),
+        ('Official profiles', ''.join(f"- [{s['label']}]({s['url']})\n" for s in socials if s.get('url')) + f'- [X]({X_URL})\n- [MusicBrainz]({MB_LABEL})\n'),
         ('Contact', ''.join(f"- {c['title']}: {c['email']}\n" for c in contacts if c.get('email')))])
     return t
