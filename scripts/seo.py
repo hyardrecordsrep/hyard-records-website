@@ -22,6 +22,9 @@ DISCOGS_LABEL = 'https://www.discogs.com/label/4838720-Hyard-Records'
 DISCOGS_ARTISTS = {'blurfnes': 'https://www.discogs.com/artist/18747302-Blurfnes',
                    'rave-saint': 'https://www.discogs.com/artist/18747449-Rave-Saint',
                    'nick': 'https://www.discogs.com/artist/18747569-nick'}  # by artist slug
+GENIUS_ARTISTS = {'blurfnes': 'https://genius.com/artists/Blurfnes',
+                  'rave-saint': 'https://genius.com/artists/Rave-saint',
+                  'nick': 'https://genius.com/artists/Nick-hrv'}  # by artist slug
 X_URL = 'https://x.com/hyardrecords'
 
 def esc(s):
@@ -94,7 +97,7 @@ def artist_node(a):
     n = artist_ref(a)
     n.update({'image': absolute(a['image']), 'genre': 'Electronic', 'description': (a.get('about') or [''])[0],
               'sameAs': [a['spotifyUrl']] + [s['url'] for s in a.get('socials') or [] if s.get('url')]
-                       + [d[a['slug']] for d in (MB_ARTISTS, DISCOGS_ARTISTS) if a['slug'] in d]})
+                       + [d[a['slug']] for d in (MB_ARTISTS, DISCOGS_ARTISTS, GENIUS_ARTISTS) if a['slug'] in d]})
     if a['slug'] == 'blurfnes':
         n.update({'foundingDate': '2023', 'member': {'@type': 'Person', '@id': FOUNDER, 'name': 'Lovro Bedenk'}})
     return n
