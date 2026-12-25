@@ -20,7 +20,8 @@ MB_ARTISTS = {  # by artist slug
 }
 DISCOGS_LABEL = 'https://www.discogs.com/label/4838720-Hyard-Records'
 DISCOGS_ARTISTS = {'blurfnes': 'https://www.discogs.com/artist/18747302-Blurfnes',
-                   'rave-saint': 'https://www.discogs.com/artist/18747449-Rave-Saint'}  # by artist slug
+                   'rave-saint': 'https://www.discogs.com/artist/18747449-Rave-Saint',
+                   'nick': 'https://www.discogs.com/artist/18747569-nick'}  # by artist slug
 X_URL = 'https://x.com/hyardrecords'
 
 def esc(s):
