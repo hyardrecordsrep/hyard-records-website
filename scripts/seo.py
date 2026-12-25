@@ -18,6 +18,8 @@ MB_ARTISTS = {  # by artist slug
     'rave-saint': f'{MB}/artist/2d37085c-5fd6-4087-bc00-9ab17824897b',
     'nick': f'{MB}/artist/c1ecdf1b-cf43-4b8a-9a47-8289b63b28dc',
 }
+DISCOGS_LABEL = 'https://www.discogs.com/label/4838720-Hyard-Records'
+DISCOGS_ARTISTS = {'blurfnes': 'https://www.discogs.com/artist/18747302-Blurfnes'}  # by artist slug
 X_URL = 'https://x.com/hyardrecords'
 
 def esc(s):
@@ -77,7 +79,7 @@ def organization(socials, contacts, artists):
         'email': 'info@hyardrecords.com',
         'contactPoint': [{'@type': 'ContactPoint', 'contactType': label[c['id']], 'email': c['email']} for c in contacts if c['id'] in label and c.get('email')],
         'knowsAbout': ['Dark electronic music', 'Music production', 'Mixing', 'Mastering', 'Audio plugins'],
-        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] != 'Spotify'] + [X_URL, MB_LABEL],
+        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] != 'Spotify'] + [X_URL, MB_LABEL, DISCOGS_LABEL],
     }
 
 def website():
@@ -90,7 +92,7 @@ def artist_node(a):
     n = artist_ref(a)
     n.update({'image': absolute(a['image']), 'genre': 'Electronic', 'description': (a.get('about') or [''])[0],
               'sameAs': [a['spotifyUrl']] + [s['url'] for s in a.get('socials') or [] if s.get('url')]
-                       + ([MB_ARTISTS[a['slug']]] if a['slug'] in MB_ARTISTS else [])})
+                       + [d[a['slug']] for d in (MB_ARTISTS, DISCOGS_ARTISTS) if a['slug'] in d]})
     if a['slug'] == 'blurfnes':
         n.update({'foundingDate': '2023', 'member': {'@type': 'Person', '@id': FOUNDER, 'name': 'Lovro Bedenk'}})
     return n
@@ -277,6 +279,7 @@ def facts_main(releases, artists, services, socials, contacts, soon):
         ''.join(row(esc(s['name']), ext(s['url'], 'Hyard Radio' if s['name'] == 'Spotify' else '@hyardrecords')) for s in socials if s.get('url'))
         + row('X', ext(X_URL, '@hyardrecords'))
         + row('MusicBrainz', ext(MB_LABEL, 'Hyard Records'))
+        + row('Discogs', ext(DISCOGS_LABEL, 'Hyard Records'))
         + ''.join(row(esc(c['title']), f'<a href="mailto:{esc(c["email"])}">{esc(c["email"])}</a>') for c in contacts if c.get('email') and c['id'] != 'privacy')
         + row('Demos', '<a href="contact">Send your demo</a>') + row('Logos and photos', '<a href="press">Press kit</a>')))
     return out
@@ -293,6 +296,6 @@ def llms(releases, artists, services, socials, contacts, soon):
         ('Artists', ''.join(f"- [{a['name']}]({SITE}/artist-{a['slug']}): {ABOUT_ARTIST.get(a['slug'], 'Artist on Hyard Records.')}\n" for a in artists)),
         ('Services', ''.join(f"- {s['name']}: {s['summary']}{' ' + price(s) + '.' if price(s) else ''}\n" for s in services)),
         ('Releases', ''.join(f"- [{r['title']}]({SITE}/{rel_url(r)}): {' × '.join(r.get('artists') or [])}, {r['type']}, {r['catalog']}, {fmt_date(r.get('releaseDate'))}\n" for r in newest(releases))),
-        ('Official profiles', ''.join(f"- [{s['label']}]({s['url']})\n" for s in socials if s.get('url')) + f'- [X]({X_URL})\n- [MusicBrainz]({MB_LABEL})\n'),
+        ('Official profiles', ''.join(f"- [{s['label']}]({s['url']})\n" for s in socials if s.get('url')) + f'- [X]({X_URL})\n- [MusicBrainz]({MB_LABEL})\n- [Discogs]({DISCOGS_LABEL})\n'),
         ('Contact', ''.join(f"- {c['title']}: {c['email']}\n" for c in contacts if c.get('email')))])
     return t
