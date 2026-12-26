@@ -1174,6 +1174,20 @@
          "status": "approved",
          "format": "Drum breakdown, waveform style, 48 s",
          "by": "owner approved on 26 Dec"
+      },
+      {
+         "id": "w8-electro-kicks",
+         "when": "2026-12-27T10:00:00Z",
+         "zagreb": "Sun 27 Dec 11:00",
+         "type": "REELS",
+         "media": [
+            "https://hyardrecords.com/assets/social/week2/reel-electro-three-kicks.mp4"
+         ],
+         "caption": "Move 3 kicks and your house beat turns into electro.\n\nHouse puts the kick on 1, 5, 9 and 13, right on top of the snare. Here it's 1, 7, 11 and 15, so the snare on 5 and 13 is alone.\n\nThe bass copies the kick. The cowbell hits 4, 9 and 12, plus two extra every second bar.\n\n126 BPM, 808 samples, no swing. There are plenty of other electro patterns. This is the one I'd start with, then I'd mess with the last kick.\n\nWhich genre should I take apart next?\n\n#electro #drumprogramming #flstudio #musicproduction #hyardrecords",
+         "tiktok": false,
+         "status": "approved",
+         "format": "Drum breakdown, waveform style, 42 s",
+         "by": "owner approved on 26 Dec"
       }
    ],
    "approved": "2026-12-06",
