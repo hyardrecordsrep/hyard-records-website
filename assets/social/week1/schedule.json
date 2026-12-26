@@ -1153,13 +1153,13 @@
          "zagreb": "Sun 27 Dec 13:00",
          "type": "REELS",
          "media": [
-            "https://hyardrecords.com/assets/social/week2/reel-bloodstream-samples.mp4"
+            "https://hyardrecords.com/assets/social/week2/reel-bloodstream-samples-v3.mp4"
          ],
          "caption": "This beat is 2 Spider-Man samples. Bloodstream by Blurfnes, unreleased.\n\nBoth are from Daniel Pemberton's scores:\n\n1. Spot Holes 2 (Across the Spider-Verse). The hook loops 4 bars from 0:43. The verse plays 2 bars from 0:25 three times, then a different cut from 0:34.\n2. The Prowler (Into the Spider-Verse). From 1:09, down 2 semitones and about 4% faster.\n\nThen 808 and kick, snare, hats and a bell on top.\n\nWhat should I flip next?\n\n#sampling #samplebreakdown #flstudio #musicproduction #hyardrecords",
          "tiktok": false,
          "status": "approved",
          "format": "Sample breakdown, waveform style, 69 s",
-         "by": "owner approved on 26 Dec"
+         "by": "owner approved version 3 on 26 Dec"
       },
       {
          "id": "w8-jungle-break",
@@ -1187,6 +1187,34 @@
          "tiktok": false,
          "status": "approved",
          "format": "Drum breakdown, waveform style, 42 s",
+         "by": "owner approved on 26 Dec"
+      },
+      {
+         "id": "w8-stardust-one-bar",
+         "when": "2026-12-27T15:00:00Z",
+         "zagreb": "Sun 27 Dec 16:00",
+         "type": "REELS",
+         "media": [
+            "https://hyardrecords.com/assets/social/week2/reel-stardust-one-bar.mp4"
+         ],
+         "caption": "Music Sounds Better with You loops one bar of Chaka Khan's Fate. It's two seconds from the intro, sped up 9%. Then Stardust hold back the low end until 0:31.\n\nWhich song should I take apart next?\n\n#musicproduction #sampling #housemusic #frenchhouse #producertips",
+         "tiktok": false,
+         "status": "approved",
+         "format": "Sample breakdown, waveform style, 44 s",
+         "by": "owner approved on 26 Dec"
+      },
+      {
+         "id": "w8-daft-punk-three-pieces",
+         "when": "2026-12-27T18:00:00Z",
+         "zagreb": "Sun 27 Dec 19:00",
+         "type": "REELS",
+         "media": [
+            "https://hyardrecords.com/assets/social/week2/reel-daft-punk-three-pieces.mp4"
+         ],
+         "caption": "The Harder, Better, Faster, Stronger riff is three pieces of Cola Bottle Baby by Edwin Birdsong, played out of order: 0:00, then 0:12, then 0:06. Sped up 6%.\n\nWhich sample should I take apart next?\n\n#musicproduction #sampling #daftpunk #frenchhouse #producertips",
+         "tiktok": false,
+         "status": "approved",
+         "format": "Sample breakdown, waveform style, 51 s",
          "by": "owner approved on 26 Dec"
       }
    ],
