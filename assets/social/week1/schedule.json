@@ -1160,6 +1160,20 @@
          "status": "approved",
          "format": "Sample breakdown, waveform style, 69 s",
          "by": "owner approved on 26 Dec"
+      },
+      {
+         "id": "w8-jungle-break",
+         "when": "2026-12-27T19:30:00Z",
+         "zagreb": "Sun 27 Dec 20:30",
+         "type": "REELS",
+         "media": [
+            "https://hyardrecords.com/assets/social/week2/reel-jungle-break.mp4"
+         ],
+         "caption": "A 92 BPM hip hop break, turned into jungle.\n\n1. Speed it up to 165 and let the pitch go up with it.\n2. Cut it into 8 pieces.\n3. Play them 1 2 3 8 3 6 7 4, then 1 7 6 3 5 2 7 3.\n4. Take piece 3, the snare, and retrigger it into a roll for the second half of the bar.\n5. Long sub notes under it.\n\nThe break is a Splice loop from Drums That Knock 11 by DECAP. Try it on any break you've got.\n\nWhich genre should I take apart next?\n\n#jungle #breakbeat #flstudio #musicproduction #hyardrecords",
+         "tiktok": false,
+         "status": "approved",
+         "format": "Drum breakdown, waveform style, 48 s",
+         "by": "owner approved on 26 Dec"
       }
    ],
    "approved": "2026-12-06",
