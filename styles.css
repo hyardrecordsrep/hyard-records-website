@@ -1407,6 +1407,8 @@ button.menu-link { width: 100%; background: none; border: 0; border-bottom: 1px 
 .demo-redirect:hover .mono { color: var(--hyard-black); }
 .demo-redirect:hover::before { transform: none; }
 .demo-redirect:hover svg { transform: translate(4px, -4px) rotate(45deg); }
+.discord-band { padding-top: 0; border-top: 0; }
+.discord-band .demo-redirect { margin-bottom: 0; }
 .contact-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .contact-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 26px; border: 1px solid var(--line); scroll-margin-top: 100px; transition: border-color 0.4s, background 0.4s; }
 .contact-card:hover, .contact-card:target { border-color: var(--hyard-white); background: var(--hyard-graphite); }

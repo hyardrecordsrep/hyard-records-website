@@ -29,6 +29,12 @@
       "label": "SoundCloud",
       "icon": "soundcloud",
       "url": "https://soundcloud.com/hyardrecords"
+    },
+    {
+      "name": "Discord",
+      "label": "Discord",
+      "icon": "discord",
+      "url": "https://discord.gg/V4RYBzUf69"
     }
   ]
 }

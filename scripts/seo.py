@@ -84,7 +84,7 @@ def organization(socials, contacts, artists):
         'email': 'info@hyardrecords.com',
         'contactPoint': [{'@type': 'ContactPoint', 'contactType': label[c['id']], 'email': c['email']} for c in contacts if c['id'] in label and c.get('email')],
         'knowsAbout': ['Dark electronic music', 'Music production', 'Mixing', 'Mastering', 'Audio plugins'],
-        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] != 'Spotify'] + [X_URL, MB_LABEL, DISCOGS_LABEL],
+        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] not in ('Spotify', 'Discord')] + [X_URL, MB_LABEL, DISCOGS_LABEL],
     }
 
 def website():
@@ -281,7 +281,7 @@ def facts_main(releases, artists, services, socials, contacts, soon):
         f'<span class="mono muted">{esc(" × ".join(r.get("artists") or []))} · {esc(r["type"])} · {fmt_date(r.get("releaseDate"))}</span></span></a></li>\n'
         for r in newest(releases)) + '      </ol>\n')
     out += block('f-links', 'Official profiles and contact', dl(
-        ''.join(row(esc(s['name']), ext(s['url'], 'Hyard Radio' if s['name'] == 'Spotify' else '@hyardrecords')) for s in socials if s.get('url'))
+        ''.join(row(esc(s['name']), ext(s['url'], {'Spotify': 'Hyard Radio', 'Discord': 'Hyard server'}.get(s['name'], '@hyardrecords'))) for s in socials if s.get('url'))
         + row('X', ext(X_URL, '@hyardrecords'))
         + row('MusicBrainz', ext(MB_LABEL, 'Hyard Records'))
         + row('Discogs', ext(DISCOGS_LABEL, 'Hyard Records'))
