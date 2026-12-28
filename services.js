@@ -19,7 +19,7 @@
     return { list: sortList(await fallback()), live: false };
   };
 
-  // Products (drum kits, sample packs…) from Firestore "products", only the ones that are switched on
+  // Products (plugins) from Firestore "products", only the ones that are switched on
   const loadProducts = async (fb) => {
     try {
       const snap = await fb.F.getDocs(fb.F.collection(fb.db, 'products'));

@@ -1,5 +1,5 @@
 // Receipt email for paid orders, in English or Croatian (the language the buyer used on the site).
-// Orders with products (drum kits, sample packs…) get a "Thank you for your purchase" version with a
+// Orders with products (plugins) get a "Thank you for your purchase" version with a
 // download button for each product.
 // The label gets its own version ("You received an order") with the buyer's details, what to do
 // next on the admin page, and a link straight to the orders list.

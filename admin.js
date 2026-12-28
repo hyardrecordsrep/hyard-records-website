@@ -522,13 +522,13 @@
     window.addEventListener('resize', () => { clearTimeout(ovResize); ovResize = setTimeout(() => { if (ov.data && !$('a-overview').hidden) drawChart(); }, 150); });
     window.addEventListener('hashchange', () => { if (ov.data && location.hash === '#a-overview') requestAnimationFrame(drawChart); });
 
-    // ---------- Products (drum kits, sample packs…) ----------
+    // ---------- Products (plugins) ----------
     // Shown to artists on their dashboard. The picture and preview are public; the product file is
     // private and only reaches buyers through the download link in their email.
     const pGrid = $('prod-grid');
     const pEditor = $('prod-editor');
     const pStatus = $('prod-editor-status');
-    const DEFAULT_CATS = ['Drum kits', 'Sample packs', 'Plugins', 'Presets', 'MIDI packs', 'Loops'];
+    const DEFAULT_CATS = ['Plugins'];
     // Plugins (category "Plugins") get a Windows and a Mac file instead of one product file
     const isPluginCat = (c) => /^plugins?$/i.test(String(c || '').trim());
     const FILE_KEYS = ['file', 'fileWin', 'fileMac'];
@@ -584,14 +584,14 @@
         <button type="button" class="link-btn mono svc-back" data-back>← All products</button>
         <fieldset>
           <legend class="display svc-edit-title">${isNew ? 'New product' : esc(p.title)}</legend>
-          <label class="field"><span class="field-label mono">Title</span><input type="text" name="title" value="${esc(p.title || '')}" required maxlength="100" placeholder="Hyard Drum Kit Vol. 1"></label>
+          <label class="field"><span class="field-label mono">Title</span><input type="text" name="title" value="${esc(p.title || '')}" required maxlength="100" placeholder="AutoVox"></label>
           <div class="field-row field-row-3">
-            <label class="field"><span class="field-label mono">Category</span><input type="text" name="category" value="${esc(p.category || '')}" list="prod-cats" maxlength="40" placeholder="Drum kits"></label>
+            <label class="field"><span class="field-label mono">Category</span><input type="text" name="category" value="${esc(p.category || '')}" list="prod-cats" maxlength="40" placeholder="Plugins"></label>
             <label class="field"><span class="field-label mono">Price €</span><input type="text" inputmode="decimal" name="price" value="${esc(p.price ?? '')}" placeholder="empty = coming soon"></label>
             <label class="field"><span class="field-label mono">Order on page</span><input type="text" inputmode="numeric" name="order" value="${esc(p.order ?? '')}"></label>
           </div>
           <datalist id="prod-cats">${[...new Set([...products.map((x) => x.category).filter(Boolean), ...DEFAULT_CATS])].map((c) => `<option value="${esc(c)}">`).join('')}</datalist>
-          <label class="field"><span class="field-label mono">Description</span><textarea name="description" rows="4" maxlength="2000" placeholder="What's inside: 120 one-shots, 40 loops, 140–150 BPM…">${esc(p.description || '')}</textarea></label>
+          <label class="field"><span class="field-label mono">Description</span><textarea name="description" rows="4" maxlength="2000" placeholder="What it does, what's inside, which systems it runs on…">${esc(p.description || '')}</textarea></label>
           <div class="field">
             <span class="field-label mono">Image <em class="muted">JPG, PNG or WebP, up to 8 MB. Square works best.</em></span>
             <div class="ev-pic-edit">

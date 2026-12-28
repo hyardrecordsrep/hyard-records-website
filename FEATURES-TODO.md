@@ -16,7 +16,7 @@ Legend: **(you)** needs something only you can provide or set up · **(me)** I c
 
 Setup steps: `SETUP-ACCOUNTS.md`.
 
-- [ ] **Products: add your first drum kits and sample packs** on the admin page (Admin → Products), then buy one yourself to check the email and download **(you)**
+- [ ] **Products: when AutoVox is ready to sell**, buy it yourself to check the email and download **(you)**
 - [ ] **Upgrade Google Cloud to a full account** before the 90-day free trial ends, or Google pauses logins and uploads **(you)**
 - [ ] **Before/after audio examples** on each service **(you + me)**
 - [ ] **Testimonials and credits list** from artists you've worked with **(you + me)**

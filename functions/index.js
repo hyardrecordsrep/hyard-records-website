@@ -50,7 +50,7 @@ const RECEIPT_NOTE = defineString('RECEIPT_NOTE', { default: '' });
 // Demo emails: from DEMO_FROM (also a "Send mail as" address of SMTP_USER), label copy to DEMO_NOTIFY_TO
 const DEMO_FROM = defineString('DEMO_FROM', { default: 'product@hyardrecords.com' });
 const DEMO_NOTIFY_TO = defineString('DEMO_NOTIFY_TO', { default: '' });
-// Products (drum kits, sample packs…): the buyer's email with the download links comes from
+// Products (plugins): the buyer's email with the download links comes from
 // PRODUCT_FROM, and PRODUCT_NOTIFY_TO gets told about every sale
 const PRODUCT_FROM = defineString('PRODUCT_FROM', { default: 'product@hyardrecords.com' });
 const PRODUCT_NOTIFY_TO = defineString('PRODUCT_NOTIFY_TO', { default: '' });
