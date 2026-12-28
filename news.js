@@ -1,5 +1,5 @@
-// News posts, shared by the home page, /news, /post and the admin News tab.
-// Posts written in admin live in Firestore ("posts"); data/news.json holds the starter posts.
+// News posts, shared by the home page, /news, and /post.
+// Posts written in the Hyard Mac app live in Firestore ("posts"); data/news.json holds the starter posts.
 // A Firestore post with the same id replaces the starter one, and status "deleted" hides it.
 // Public pages read Firestore over its REST API, so they don't need the full Firebase SDK.
 (() => {
@@ -56,7 +56,7 @@
   let cache = null;
   const load = () => {
     if (!cache) {
-      cache = Promise.all([starter(), fromFirestore().catch((err) => { console.warn('News from admin did not load', err); return []; })])
+      cache = Promise.all([starter(), fromFirestore().catch((err) => { console.warn('News from the database did not load', err); return []; })])
         .then(([base, live]) => {
           const byId = new Map(base.map((p) => [p.id, { ...p, starter: true }]));
           live.forEach((p) => byId.set(p.id, p));
@@ -71,7 +71,7 @@
   };
 
   // ---------- Content cleaner ----------
-  // Post content is HTML from the admin editor. Only these tags and attributes are shown.
+  // Post content is HTML from the app's editor. Only these tags and attributes are shown.
   const KEEP = new Set(['P', 'H2', 'H3', 'STRONG', 'EM', 'A', 'UL', 'OL', 'LI', 'BLOCKQUOTE', 'FIGURE', 'IMG', 'FIGCAPTION', 'HR', 'BR']);
   const RENAME = { B: 'STRONG', I: 'EM', H1: 'H2', H4: 'H3', H5: 'H3', H6: 'H3', DIV: 'P' };
   const DROP = new Set(['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'EMBED', 'NOSCRIPT', 'TEMPLATE', 'SVG', 'MATH', 'FORM', 'INPUT', 'BUTTON', 'SELECT', 'TEXTAREA', 'LINK', 'META', 'HEAD', 'TITLE', 'VIDEO', 'AUDIO', 'CANVAS']);

@@ -108,16 +108,16 @@
     if (cal) ics(all[Number(cal.dataset.cal)]);
   });
 
-  // Events added on the admin page (Firestore "events"), plus any written into data/events.json
-  const fromAdmin = () => (window.HyardFirebase ? window.HyardFirebase.ready : Promise.resolve({}))
+  // Events added in the Hyard Mac app (Firestore "events"), plus any written into data/events.json
+  const fromApp = () => (window.HyardFirebase ? window.HyardFirebase.ready : Promise.resolve({}))
     .then(async (fb) => {
       if (!fb.configured) return [];
       const snap = await fb.F.getDocs(fb.F.collection(fb.db, 'events'));
       return snap.docs.map((d) => ({ ...d.data(), id: d.id }));
     })
-    .catch((err) => { console.warn('Events from admin did not load', err); return []; });
+    .catch((err) => { console.warn('Events from the database did not load', err); return []; });
 
-  Promise.all([getJson('data/events.json'), getJson('data/artists.json'), fromAdmin()])
+  Promise.all([getJson('data/events.json'), getJson('data/artists.json'), fromApp()])
     .then(([ev, ar, live]) => {
       all = [...(ev.events || []), ...live].filter((e) => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date || ''));
       roster = ar.artists || [];

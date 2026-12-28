@@ -2,7 +2,7 @@
 // Orders with products (plugins) get a "Thank you for your purchase" version with a
 // download button for each product.
 // The label gets its own version ("You received an order") with the buyer's details, what to do
-// next on the admin page, and a link straight to the orders list.
+// next. It has no button: orders are handled in the Hyard Mac app.
 // Styles are inline and the layout is tables, so it looks right in Gmail, Apple Mail and Outlook.
 
 const T = {
@@ -101,12 +101,11 @@ const LABEL = {
   subject: (no, total) => `You received an order: ${no} · ${total}`,
   kicker: 'New order',
   title: 'You received<br>an order',
-  intro: (who, total) => `${who} just paid ${total}. The order is in the admin page, waiting for their files and brief.`,
+  intro: (who, total) => `${who} just paid ${total}. The order is in the Hyard app, waiting for their files and brief.`,
   customer: 'Customer',
   email: 'Email',
   language: 'Language',
   languages: { en: 'English', hr: 'Croatian' },
-  button: 'Open in admin',
   next: 'Your next steps',
   steps: [
     'Wait for their files and brief on the order (or reply to this email to ask for them).',
@@ -118,7 +117,7 @@ const LABEL = {
   pSubject: (no, total) => `You made a sale: ${no} · ${total}`,
   pTitle: 'You made<br>a sale',
   pIntro: (who, total, titles) => `${who} just bought ${titles} for ${total}. Their download link was emailed to them automatically.`,
-  pSteps: ['Nothing to do: the buyer already has their download link.', 'You can see the sale in the admin overview and in Stripe.'],
+  pSteps: ['Nothing to do: the buyer already has their download link.', 'You can see the sale in the Hyard app and in Stripe.'],
 };
 
 const MONTHS = {
@@ -189,7 +188,7 @@ function buildReceipt(o) {
   const site = o.site.replace(/\/$/, '');
   const total = euro(o.total, lang);
   const date = fmtDate(o.paidAt, lang);
-  const orderUrl = o.forLabel ? `${site}/admin#a-orders` : `${site}/dashboard#orders`;
+  const orderUrl = `${site}/dashboard#orders`;
   const first = String(o.name || '').trim().split(/\s+/)[0];
   const who = String(o.name || '').trim() || o.email || 'A customer';
   let intro = o.forLabel ? LABEL.intro(who, total) : t.intro(first);
@@ -299,9 +298,9 @@ function buildReceipt(o) {
 
 ${dlBlock}
 ${accBlock}
-        <tr><td align="center" style="padding:32px 32px 0;">
+${o.forLabel ? '' : `        <tr><td align="center" style="padding:32px 32px 0;">
           <a href="${esc(orderUrl)}" style="display:inline-block;background:#ffffff;color:#000000;font:900 15px/1 'Arial Black',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.06em;text-decoration:none;padding:18px 34px;">${esc(buttonText)}</a>
-        </td></tr>
+        </td></tr>`}
 
         <tr><td style="padding:36px 32px 0;">
           <p style="margin:0 0 12px;color:#8a8a8a;${MONO}">${esc(t.next)}</p>
@@ -351,8 +350,7 @@ ${accBlock}
     '',
     ...(accText ? [`${t.accTitle}:`, accText, `${o.setPasswordUrl ? t.accButton : t.accLogin}: ${accUrl}`, ''] : []),
     ...(downloads.length && !o.forLabel ? [`${t.downloads}:`, ...downloads.map((d) => `${d.title}${d.platform ? ` (${t.platforms[d.platform]})` : ''}: ${d.url}`), ''] : []),
-    `${buttonText}: ${orderUrl}`,
-    '',
+    ...(o.forLabel ? [] : [`${buttonText}: ${orderUrl}`, '']),
     `${t.next}:`,
     ...steps.map((s, i) => `${i + 1}. ${s}`),
     '',

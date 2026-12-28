@@ -58,7 +58,7 @@ Finally I paste the web config into `data/site.json → firebase` and push. Acco
 ## 5. Prices (you)
 
 1. Create your account on the site with the admin email from `functions/.env` and confirm it.
-2. Open **hyardrecords.com/admin → Services and prices → Load default services**.
+2. Open the Hyard Mac app → **Studios → Services** and add the services.
 3. Enter prices (empty = "Price coming soon"). They show straight away.
 
 ## 6. Test, then go live (you + me)

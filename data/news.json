@@ -1,5 +1,5 @@
 {
-  "_howTo": "Starter news posts. Posts are written in Admin → News. Editing one of these there saves your version to the database, which then replaces the one here.",
+  "_howTo": "Starter news posts. Posts are written in the Hyard Mac app (Records → News). Editing one of these there saves your version to the database, which then replaces the one here.",
   "posts": [
     {
       "id": "beginning-and-the-end",

@@ -6,10 +6,10 @@
 //   cancelCheckout         closes an unpaid order when the artist leaves the Stripe page
 //   stripeWebhook          Stripe tells us a payment succeeded, failed, expired or was refunded
 //   download               sends a buyer to the file of a product they paid for (link in their email)
-//   adminStats             revenue, latest sales and most popular items for the admin overview
+//   adminStats             revenue, latest sales and most popular items for the Hyard app
 //   demoSubmitted          emails the label and the artist when a demo comes in
 //   demoUpdated            emails the artist when the label changes a demo's status
-//   claimAdmin             gives the label's own account(s) access to the admin page
+//   claimAdmin             gives the label's own account(s) access to the Hyard app
 //   cleanUpDeletedUser     removes a deleted account's profile, demos and files
 //
 // Secrets (set once with the Firebase CLI, never committed):
@@ -587,7 +587,7 @@ exports.demoUpdated = onDocumentUpdated({ document: 'demos/{id}', secrets: [SMTP
 });
 
 // The label's own accounts (ADMIN_EMAILS, comma separated) get the admin flag the first time
-// they open the admin page. The email has to be confirmed, so nobody can claim it by typing it.
+// they sign in to the Hyard app. The email has to be confirmed, so nobody can claim it by typing it.
 exports.claimAdmin = onCall(async (req) => {
   if (!req.auth) throw new HttpsError('unauthenticated', 'Log in first.');
   const allowed = ADMIN_EMAILS.value().split(',').map((e) => e.trim().toLowerCase()).filter(Boolean);

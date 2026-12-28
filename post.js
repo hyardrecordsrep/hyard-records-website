@@ -6,7 +6,7 @@
 
   const setMeta = (sel, attr, v) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, v); };
 
-  // Drafts aren't public: the label can still preview them while logged in to admin
+  // Drafts aren't public: the label can still preview them while logged in
   const draftForAdmin = async () => {
     let admin = false;
     try { admin = localStorage.getItem('hyard-admin') === '1'; } catch { /* private mode */ }

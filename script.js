@@ -73,20 +73,14 @@
   const readHint = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
   window.hyardMenuAccount = () => {
     const signedIn = readHint('hyard-signed-in') === '1';
-    const admin = signedIn && readHint('hyard-admin') === '1';
-    const count = admin ? 0 : Number(readHint('hyard-cart-count')) || 0;
-    const page = admin ? 'admin' : signedIn ? 'dashboard' : 'account';
-    const label = admin ? 'Admin' : signedIn ? 'Dashboard' : 'Log in / Sign up';
-    const ACC = /(account|dashboard|admin)$/;
-    const ARTIST_ONLY = /(dashboard#submit|cart)$/;
-    // Footer "For artists" links: the account link follows the sign-in, artist-only links hide for the label
+    const count = Number(readHint('hyard-cart-count')) || 0;
+    const page = signedIn ? 'dashboard' : 'account';
+    const label = signedIn ? 'Dashboard' : 'Log in / Sign up';
+    const ACC = /(account|dashboard)$/;
+    // Footer "For artists" links: the account link follows the sign-in
     $$('.footer-col a').forEach((a) => {
       const h = a.getAttribute('href') || '';
       if (ACC.test(h)) { a.setAttribute('href', h.replace(ACC, page)); a.textContent = label; }
-      if (ARTIST_ONLY.test(h)) a.hidden = admin;
-    });
-    $$('.menu-link').forEach((a) => {
-      if (/(dashboard#submit)$/.test(a.getAttribute('href') || '')) a.hidden = admin;
     });
     $$('[data-account-link]').forEach((a) => {
       const num = a.querySelector('.mono');
@@ -96,7 +90,7 @@
     });
     // Cart button next to the search bar: on the dashboard and cart page, for signed-in artists
     const onDash = /\/(dashboard|cart)(\.html)?$/.test(location.pathname);
-    const showCart = onDash && signedIn && !admin;
+    const showCart = onDash && signedIn;
     $$('[data-cart-icon]').forEach((a) => {
       a.hidden = !showCart;
       if (/\/cart(\.html)?$/.test(location.pathname)) a.setAttribute('aria-current', 'page');
@@ -105,7 +99,7 @@
     });
     $$('[data-account-icon]').forEach((a) => {
       a.setAttribute('href', a.getAttribute('href').replace(ACC, page));
-      a.setAttribute('aria-label', admin ? 'Admin page' : signedIn ? 'Your dashboard' : 'Log in or sign up');
+      a.setAttribute('aria-label', signedIn ? 'Your dashboard' : 'Log in or sign up');
       a.classList.toggle('is-signed-in', signedIn);
       const badge = a.querySelector('.nav-account-count');
       if (badge) { badge.hidden = !count || showCart; badge.textContent = count || ''; }
@@ -117,7 +111,7 @@
     });
   };
   window.hyardMenuAccount();
-  window.addEventListener('storage', (e) => { if (/^hyard-(signed-in|cart-count|admin)$/.test(e.key || '')) window.hyardMenuAccount(); });
+  window.addEventListener('storage', (e) => { if (/^hyard-(signed-in|cart-count)$/.test(e.key || '')) window.hyardMenuAccount(); });
 
   // ---------- Header search with live suggestions ----------
   const navSearch = $('.nav-search');
@@ -474,9 +468,9 @@
 
 // ---------- Sign-up banner ----------
 // Slides up from the bottom 5 seconds after someone arrives, for visitors who aren't signed in.
-// Closing it keeps it away for 7 days. Not shown on the account, dashboard, cart and admin pages.
+// Closing it keeps it away for 7 days. Not shown on the account, dashboard and cart pages.
 (() => {
-  const SKIP = /\/(account|dashboard|admin|cart|order-confirmed|payment-failed)(\.html)?$/;
+  const SKIP = /\/(account|dashboard|cart|order-confirmed|payment-failed)(\.html)?$/;
   const KEY = 'hyard-signup-banner';
   const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
   const set = (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } };

@@ -31,8 +31,8 @@ Setup steps: `SETUP-ACCOUNTS.md`.
 
 ## 3. Fans and community
 
-- [ ] **Add your first events** on the admin page (Admin → Events) **(you)**
-- [ ] **Write your first news posts** in Admin → News; the Beginning and The End post is already pinned as Featured **(you)**
+- [ ] **Add your first events** in the Hyard Mac app (Live → Events) **(you)**
+- [ ] **Write your first news posts** in the Hyard Mac app (Records → News); the Beginning and The End post is already pinned as Featured **(you)**
 
 ## 4. Later
 
@@ -101,7 +101,7 @@ Setup steps: `SETUP-ACCOUNTS.md`.
 - [x] Firebase project, security rules and server functions deployed; Stripe connected in test mode and a test purchase worked
 - [x] Terms of service: credit to Lovro Bedenk, any track length, files deleted when an order closes
 - [x] Company email addresses (info@, press@, bookings@, business@, privacy@hyardrecords.com) as Google Groups, shown on the Contact page
-- [x] The label account only uses the admin page: the dashboard sends it there and the menu shows Admin
+- [x] The admin page moved into the Hyard Mac app and was removed from the website (28 Dec 2026). "Admin" in the older points here means that page
 - [x] Stripe live: activated, live webhook, live restricted key on the server, functions redeployed; hyardrecords.com is an authorized domain in Firebase
 - [x] MailerLite sends from newsletter@hyardrecords.com (domain verified: DKIM and SPF)
 - [x] Receipt email after each paid order from payments@ to the customer (English or Croatian), plus a "You received an order" email to you

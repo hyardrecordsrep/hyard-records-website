@@ -1,4 +1,4 @@
-// Services and cart, shared by the dashboard, cart and admin pages.
+// Services and cart, shared by the dashboard and cart pages.
 // Prices shown here are for display only: the server function works out the real total from
 // Firestore when checkout starts, so changing anything in the browser can't change what's charged.
 (() => {
@@ -30,7 +30,7 @@
   };
 
   const hasPrice = (v) => v !== null && v !== undefined && v !== '' && !Number.isNaN(Number(v)) && Number(v) > 0;
-  // Products marked "Coming soon" in admin are shown but can't be bought yet
+  // Products marked "Coming soon" in the Hyard app are shown but can't be bought yet
   const isSoon = (p) => !!(p && p.comingSoon);
 
   // Price of one cart line, or null if the label hasn't set it yet

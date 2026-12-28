@@ -56,8 +56,6 @@
     const { A, F, S, db, auth, storage } = fb;
     const uid = user.uid;
 
-    // The label account doesn't use the artist dashboard: it only has the admin page
-    if (await H.isAdmin(user)) { H.setAdminHint(true); location.replace('admin'); return; }
     $('dash').hidden = false;
     showTab(false);
     // Opened on a section (dashboard#orders): line up the dashboard below the header

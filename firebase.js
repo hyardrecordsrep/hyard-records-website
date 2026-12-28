@@ -68,7 +68,7 @@
       // Guests (anonymous, see ensureUser) count as signed out in the menu, but keep their cart count
       hint.set(HINT, u && !u.isAnonymous ? '1' : null);
       if (!u) { hint.set(CART_HINT, null); hint.set(ADMIN_HINT, null); }
-      // The label account only uses the admin page, so the menu points there instead of the dashboard
+      // Remember the label account, so /post can show it drafts (the label works in the Hyard Mac app)
       if (u && !u.isAnonymous) {
         u.getIdTokenResult().then((t) => {
           hint.set(ADMIN_HINT, t.claims.admin === true ? '1' : null);
@@ -202,7 +202,6 @@
   window.HyardFirebase = {
     ready, userReady, requireUser, ensureUser, refreshUser, isGuest, isAdmin, message, euro, fmtDate, bytes, esc, nextPage,
     DEMO_STATUS, ORDER_STATUS,
-    setAdminHint: (on) => { hint.set(ADMIN_HINT, on ? '1' : null); if (window.hyardMenuAccount) window.hyardMenuAccount(); },
     setCartHint: (n) => { hint.set(CART_HINT, n > 0 ? String(n) : null); if (window.hyardMenuAccount) window.hyardMenuAccount(); },
   };
 })();

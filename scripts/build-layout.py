@@ -14,7 +14,7 @@ PAGES = {  # page -> menu item marked as current
     'releases.html': 'releases.html', 'release.html': 'releases.html', 'contact.html': 'contact.html', 'get-in-touch.html': None,
     'privacy.html': 'privacy.html', 'legal.html': 'legal.html', '404.html': None, 'confirmed.html': None,
     'account.html': 'account.html', 'dashboard.html': 'account.html', 'cart.html': 'cart.html', 'order-confirmed.html': 'cart.html',
-    'payment-failed.html': 'cart.html', 'admin.html': None, 'terms.html': None,
+    'payment-failed.html': 'cart.html', 'terms.html': None,
     'news.html': 'news.html', 'post.html': 'news.html', 'product.html': 'plugins.html', 'plugins.html': 'plugins.html', 'autovox.html': 'plugins.html', 'services.html': 'services.html',
 }
 MENU = [('about.html', 'About the label'), ('artists.html', 'Artists'), ('events.html', 'Events'), ('news.html', 'News'), ('plugins.html', 'Plugins'), ('services.html', 'Services'), ('contact.html', 'Send your demo'),

@@ -134,7 +134,6 @@ function demoForLabel({ id, demo, site, sentAt }) {
   const files = demo.files || [];
   const who = demo.artist || demo.email;
   const subject = `New demo to review: ${demo.title}${demo.artist ? ` by ${demo.artist}` : ''}`;
-  const url = `${site}/admin#a-demos`;
   const date = fmtDate(sentAt, 'en');
   const link = demo.link ? `<a href="${esc(demo.link)}" style="color:#ffffff;">${esc(demo.link.replace(/^https?:\/\//, '').slice(0, 48))}${demo.link.replace(/^https?:\/\//, '').length > 48 ? '…' : ''}</a>` : '';
 
@@ -150,7 +149,7 @@ function demoForLabel({ id, demo, site, sentAt }) {
     preheader: `${demo.title} · ${who} · ready for review`,
     kicker: 'New demo',
     heading: 'Ready for<br>review',
-    intro: `${who} just sent "${demo.title}". It's in the admin page with the status Received, waiting for your listen.`,
+    intro: `${who} just sent "${demo.title}". It's in the Hyard app under Demos with the status Received, waiting for your listen.`,
     rows: [
       ['Title', demo.title],
       ['Artist', demo.artist],
@@ -164,7 +163,6 @@ function demoForLabel({ id, demo, site, sentAt }) {
     ],
     blocks: block(files.length ? `Files (${files.length})` : 'Files', fileList)
       + (demo.message ? block('Their message', quote(demo.message)) : ''),
-    button: { label: 'Review in admin', url },
     closing: 'The artist got an email saying their demo arrived. They get another one whenever you change its status. Reply to this email to write to them directly.',
   });
 
@@ -174,7 +172,7 @@ function demoForLabel({ id, demo, site, sentAt }) {
     textLines([['Title', demo.title], ['Artist', demo.artist], ['Email', demo.email], ['Genre', demo.genre], ['BPM', demo.bpm], ['Key', demo.key], ['Link', demo.link], ['Sent', date], ['Demo', demoNo(id)]]), '',
     files.length ? `Files:\n${files.map((f, i) => `${i + 1}. ${f.name} (${bytes(f.size)})`).join('\n')}` : 'No files uploaded, only a link.', '',
     demo.message ? `Their message:\n${demo.message}` : '', '',
-    `Review in admin: ${url}`,
+    'Review it in the Hyard app, under Demos.',
   ].join('\n'));
   return { subject, html, text };
 }

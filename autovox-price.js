@@ -1,5 +1,5 @@
 // AutoVox's live listing (Firestore products/{ID}): price, "Coming soon" and the product itself.
-// Used by the store's plugin card and the /autovox landing page. Admin → Products stays the one place
+// Used by the store's plugin card and the /autovox landing page. Plugins → Products in the Hyard Mac app stays the one place
 // to change the price or switch "Coming soon" off; these pages follow it.
 (() => {
   const ID = 'xJxOiiHVRdzyhl0UTbRK';
