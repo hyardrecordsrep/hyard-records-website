@@ -25,7 +25,6 @@ DISCOGS_ARTISTS = {'blurfnes': 'https://www.discogs.com/artist/18747302-Blurfnes
 GENIUS_ARTISTS = {'blurfnes': 'https://genius.com/artists/Blurfnes',
                   'rave-saint': 'https://genius.com/artists/Rave-saint',
                   'nick': 'https://genius.com/artists/Nick-hrv'}  # by artist slug
-X_URL = 'https://x.com/hyardrecords'
 
 def esc(s):
     return html.escape(str(s if s is not None else ''), quote=True)
@@ -84,7 +83,7 @@ def organization(socials, contacts, artists):
         'email': 'info@hyardrecords.com',
         'contactPoint': [{'@type': 'ContactPoint', 'contactType': label[c['id']], 'email': c['email']} for c in contacts if c['id'] in label and c.get('email')],
         'knowsAbout': ['Dark electronic music', 'Music production', 'Mixing', 'Mastering', 'Audio plugins'],
-        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] not in ('Spotify', 'Discord')] + [X_URL, MB_LABEL, DISCOGS_LABEL],
+        'sameAs': [s['url'] for s in socials if s.get('url') and s['name'] not in ('Spotify', 'Discord')] + [MB_LABEL, DISCOGS_LABEL],
     }
 
 def website():
@@ -282,7 +281,6 @@ def facts_main(releases, artists, services, socials, contacts, soon):
         for r in newest(releases)) + '      </ol>\n')
     out += block('f-links', 'Official profiles and contact', dl(
         ''.join(row(esc(s['name']), ext(s['url'], {'Spotify': 'Hyard Radio', 'Discord': 'Hyard server'}.get(s['name'], '@hyardrecords'))) for s in socials if s.get('url'))
-        + row('X', ext(X_URL, '@hyardrecords'))
         + row('MusicBrainz', ext(MB_LABEL, 'Hyard Records'))
         + row('Discogs', ext(DISCOGS_LABEL, 'Hyard Records'))
         + ''.join(row(esc(c['title']), f'<a href="mailto:{esc(c["email"])}">{esc(c["email"])}</a>') for c in contacts if c.get('email') and c['id'] != 'privacy')
@@ -301,6 +299,6 @@ def llms(releases, artists, services, socials, contacts, soon):
         ('Artists', ''.join(f"- [{a['name']}]({SITE}/artist-{a['slug']}): {ABOUT_ARTIST.get(a['slug'], 'Artist on Hyard Records.')}\n" for a in artists)),
         ('Services', ''.join(f"- {s['name']}: {s['summary']}{' ' + price(s) + '.' if price(s) else ''}\n" for s in services)),
         ('Releases', ''.join(f"- [{r['title']}]({SITE}/{rel_url(r)}): {' × '.join(r.get('artists') or [])}, {r['type']}, {r['catalog']}, {fmt_date(r.get('releaseDate'))}\n" for r in newest(releases))),
-        ('Official profiles', ''.join(f"- [{s['label']}]({s['url']})\n" for s in socials if s.get('url')) + f'- [X]({X_URL})\n- [MusicBrainz]({MB_LABEL})\n- [Discogs]({DISCOGS_LABEL})\n'),
+        ('Official profiles', ''.join(f"- [{s['label']}]({s['url']})\n" for s in socials if s.get('url')) + f'- [MusicBrainz]({MB_LABEL})\n- [Discogs]({DISCOGS_LABEL})\n'),
         ('Contact', ''.join(f"- {c['title']}: {c['email']}\n" for c in contacts if c.get('email')))])
     return t

@@ -22,7 +22,13 @@
       "name": "YouTube",
       "label": "YouTube",
       "icon": "youtube",
-      "url": null
+      "url": "https://www.youtube.com/@hyardrecords"
+    },
+    {
+      "name": "X",
+      "label": "X",
+      "icon": "xlogo",
+      "url": "https://x.com/hyardrecords"
     },
     {
       "name": "SoundCloud",
