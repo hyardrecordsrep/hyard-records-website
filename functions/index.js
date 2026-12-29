@@ -29,6 +29,7 @@ const Stripe = require('stripe');
 const nodemailer = require('nodemailer');
 const { buildReceipt } = require('./receipt');
 const { demoForLabel, demoReceived, demoStatus } = require('./demo-emails');
+const { meetingReport, CONTACT: MEETING_FROM } = require('./meeting-email');
 
 admin.initializeApp();
 const db = admin.firestore();
@@ -50,6 +51,9 @@ const RECEIPT_NOTE = defineString('RECEIPT_NOTE', { default: '' });
 // Demo emails: from DEMO_FROM (also a "Send mail as" address of SMTP_USER), label copy to DEMO_NOTIFY_TO
 const DEMO_FROM = defineString('DEMO_FROM', { default: 'product@hyardrecords.com' });
 const DEMO_NOTIFY_TO = defineString('DEMO_NOTIFY_TO', { default: '' });
+// Meeting reports (meetingReport below): to MEETING_TO, only with the key the owner's Mac holds
+const MEETING_KEY = defineSecret('MEETING_KEY');
+const MEETING_TO = defineString('MEETING_TO', { default: '' });
 // Products (plugins): the buyer's email with the download links comes from
 // PRODUCT_FROM, and PRODUCT_NOTIFY_TO gets told about every sale
 const PRODUCT_FROM = defineString('PRODUCT_FROM', { default: 'product@hyardrecords.com' });
@@ -584,6 +588,23 @@ exports.demoUpdated = onDocumentUpdated({ document: 'demos/{id}', secrets: [SMTP
   await transport.sendMail({ from, to: demo.email, replyTo: from.address, subject: m.subject, html: m.html, text: m.text })
     .then((info) => logger.info('Demo status email sent', { id, status: demo.status, to: demo.email, accepted: info.accepted, rejected: info.rejected }))
     .catch((err) => logger.error('Demo status email failed', { id, to: demo.email, message: err.message }));
+});
+
+// The report after a Hyard meeting. The owner's Mac sends it here with a private key; it only ever
+// goes from business@ to MEETING_TO, so the key cannot be used to write to anybody else.
+exports.meetingReport = onRequest({ secrets: [SMTP_PASSWORD, MEETING_KEY], maxInstances: 1 }, async (req, res) => {
+  const given = Buffer.from(String(req.get('x-meeting-key') || '')), key = Buffer.from(MEETING_KEY.value().trim());
+  if (req.method !== 'POST' || !key.length || given.length !== key.length || !crypto.timingSafeEqual(given, key)) { res.status(403).send('No'); return; }
+  const to = MEETING_TO.value(), d = req.body;
+  if (!d || !Array.isArray(d.said) || !d.said.length) { res.status(400).send('No answers in the report'); return; }
+  const transport = to && mailer();
+  if (!transport) { res.status(500).send('MEETING_TO or the mail login is missing'); return; }
+  const m = meetingReport(d, SITE_URL.value());
+  try {
+    const info = await transport.sendMail({ from: { name: 'Hyard Records', address: MEETING_FROM }, replyTo: MEETING_FROM, to, subject: m.subject, html: m.html, text: m.text });
+    logger.info('Meeting report sent', { accepted: info.accepted.length, rejected: info.rejected.length });
+    res.json({ sent: info.accepted.length });
+  } catch (err) { logger.error('Meeting report failed', { message: err.message }); res.status(502).send('Mail not sent'); }
 });
 
 // The label's own accounts (ADMIN_EMAILS, comma separated) get the admin flag the first time

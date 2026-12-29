@@ -48,7 +48,7 @@ const bytes = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1)} MB` : `${Math.max(1, M
 const demoNo = (id) => `HYD-DEMO-${String(id).slice(0, 6).toUpperCase()}`;
 
 // ---------- Shared layout ----------
-function shell({ lang, title, preheader, kicker, heading, intro, rows = [], blocks = '', button, closing, site }) {
+function shell({ lang, title, preheader, kicker, heading, intro, rows = [], blocks = '', button, closing, site, contact = 'product@hyardrecords.com' }) {
   const detailRows = rows.filter(([, v]) => v !== undefined && v !== null && String(v).trim() !== '').map(([k, v, opts = {}]) => `
             <tr>
               <td style="padding:5px 0;vertical-align:top;color:#8a8a8a;${MONO}white-space:nowrap;">${esc(k)}</td>
@@ -108,7 +108,7 @@ function shell({ lang, title, preheader, kicker, heading, intro, rows = [], bloc
             <span style="color:#444;">&nbsp;·&nbsp;</span>
             <a href="${site}/contact" style="color:#ffffff;text-decoration:none;">${lang === 'hr' ? 'Pošalji demo' : 'Send a demo'}</a>
           </p>
-          <p style="margin:0;color:#5f5f5f;font:11px/1.6 Helvetica,Arial,sans-serif;">Hyard Records · product@hyardrecords.com · hyardrecords.com</p>
+          <p style="margin:0;color:#5f5f5f;font:11px/1.6 Helvetica,Arial,sans-serif;">Hyard Records · ${esc(contact)} · hyardrecords.com</p>
         </td></tr>
       </table>
     </td></tr>
@@ -334,4 +334,5 @@ function demoStatus({ id, demo, before, site, name, at }) {
   return { subject: t.subject(demo.title, now), html, text };
 }
 
-module.exports = { demoForLabel, demoReceived, demoStatus };
+// The layout pieces are shared with meeting-email.js
+module.exports = { demoForLabel, demoReceived, demoStatus, shell, block, quote, steps, esc, fmtDate, MONO, BODY };
