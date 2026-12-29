@@ -48,13 +48,17 @@
   if (pill && offer && 'IntersectionObserver' in window) {
     let pastOffer = false;
     let atEnd = false;
+    let inDemo = false;
     const sync = () => {
-      const show = pastOffer && !atEnd;
+      const show = pastOffer && !atEnd && !inDemo;
       pill.classList.toggle('is-on', show);
       pill.setAttribute('aria-hidden', show ? 'false' : 'true');
     };
     new IntersectionObserver(([e]) => { pastOffer = !e.isIntersecting && e.boundingClientRect.top < 0; sync(); }).observe(offer);
     if (end) new IntersectionObserver(([e]) => { atEnd = e.isIntersecting; sync(); }, { threshold: 0.2 }).observe(end);
+    // the pill steps aside while the demo fills the middle of the screen, so it never covers a control
+    const demoBox = $('av-demo');
+    if (demoBox) new IntersectionObserver(([e]) => { inDemo = e.isIntersecting; sync(); }, { rootMargin: '-30% 0px -10% 0px' }).observe(demoBox);
   }
 
   // ---------- Buy ----------
@@ -113,4 +117,22 @@
       }
     });
   });
+})();
+
+// The clickable demo of the window: fetched only when its section comes near the screen
+(() => {
+  const demo = document.getElementById('av-demo');
+  if (!demo) return;
+  const load = () => {
+    const s = document.createElement('script');
+    s.src = 'autovox-demo.js?v=1';
+    document.body.appendChild(s);
+  };
+  if (!('IntersectionObserver' in window)) { load(); return; }
+  const near = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    near.disconnect();
+    load();
+  }, { rootMargin: '600px' });
+  near.observe(demo);
 })();

@@ -1,6 +1,9 @@
 {
   "_howTo": "Croatian text for the site. Keys are the exact English text as it appears on the page; values are the Croatian replacement. Text not listed here stays in English (release titles and artist names on purpose). Artist bios are listed here by their full English paragraph; if a bio in data/artists.json changes, its Croatian entry has to change too.",
   "strings": {
+    "Try the window.": "Isprobajte prozor.",
+    "Open the modules, turn the knobs, pick a preset or press Analyze. This is a demo of the window, so it makes no sound. The real plugin does.": "Otvarajte module, okrećite regulatore, odaberite preset ili pritisnite Analyze. Ovo je demo prozora pa ne proizvodi zvuk. Pravi plugin proizvodi.",
+    "The values in the demo are examples and it holds only a few of the presets. The window is in English, like the plugin.": "Vrijednosti u demu su primjeri, a preseta je samo nekoliko. Prozor je na engleskom, kao i plugin.",
     "We've redesigned AutoVox, our vocal chain plugin. The ten effects are the same, and older projects open with their settings. What's new is how you work with them.": "Redizajnirali smo AutoVox, naš plugin za vokalni lanac. Deset efekata je isto, a stariji projekti otvaraju se sa svojim postavkama. Novo je to kako se njima radi.",
     "The new AutoVox window: the globe with ten effects on a ring and the compressor on the right": "Novi prozor AutoVoxa: globus s deset efekata na prstenu i kompresor desno",
     "The new window, with the compressor open.": "Novi prozor s otvorenim kompresorom.",
