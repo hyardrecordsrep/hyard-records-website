@@ -1228,7 +1228,7 @@
     "Turn them down, or press Cut": "Utišaj ih ili pritisni Cut",
     "Keep any breath you like with one click": "Zadrži bilo koji udah jednim klikom",
     "Try a preset, flip between A and B.": "Probaj preset, prebacuj između A i B.",
-    "56 module presets": "56 presetova za module",
+    "101 module presets": "101 preset za module",
     "Full-chain presets like Pop Lead and Sidechain Throw": "Preseti za cijeli lanac poput Pop Lead i Sidechain Throw",
     "Two A/B slots to compare before you commit": "Dva A/B mjesta za usporedbu prije odluke",
     "Input and output gain, meters and a bypass": "Ulazno i izlazno pojačanje, mjerači i bypass",
@@ -1342,7 +1342,7 @@
     "Store sections": "Dijelovi trgovine",
     "Move picture up": "Pomakni sliku gore",
     "Move picture down": "Pomakni sliku dolje",
-    "The AutoVox window: the signal chain on the left, the Compressor on the right, Analyze at the top": "Prozor AutoVoxa: signalni lanac lijevo, kompresor desno, Analyze na vrhu",
+    "The AutoVox window: ten effects on a ring round the globe, the Compressor open on the right": "Prozor AutoVoxa: deset efekata u krugu oko globusa, kompresor otvoren desno",
     "Signal chain": "Signalni lanac",
     "Breath Control: a vocal timeline with each detected breath marked": "Kontrola udaha: vremenska crta vokala s označenim svakim pronađenim udahom",
     "The Pitch module": "Modul Pitch",
@@ -1357,9 +1357,9 @@
     "The AutoVox plugin window with all ten vocal modules switched on": "Prozor plugina AutoVox sa svih deset vokalnih modula uključenih",
     "Screenshots": "Snimke zaslona",
     "Previous module": "Prethodni modul",
-    "The Analyze button at the top of the AutoVox window": "Gumb Analyze na vrhu prozora AutoVoxa",
+    "AutoVox after Analyze: the settings it chose for the voice": "AutoVox nakon analize: postavke koje je odabrao za glas",
     "Breath Control after a scan, with every breath marked": "Kontrola udaha nakon skeniranja, sa svakim udahom označenim",
-    "The Delay module with a preset loaded": "Modul Delay s učitanim presetom",
+    "The vocal presets in AutoVox, listed by genre": "Vokalni preseti u AutoVoxu, poredani po žanru",
     "Specs and questions": "Specifikacije i pitanja"
   }
 }
