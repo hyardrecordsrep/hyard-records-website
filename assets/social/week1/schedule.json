@@ -1221,7 +1221,11 @@
          "format": "Sample breakdown, waveform style, 51 s",
          "by": "owner approved on 26 Dec",
          "note": "Scheduled in Instagram's own scheduler (27 Dec 2026). Never post from here."
-      }
+      },
+    {"id": "st-1230-today", "when": "2026-12-30T09:30:00Z", "zagreb": "Wed 30 Dec 10:30", "type": "STORIES", "media": ["https://hyardrecords.com/assets/social/week2/stories/s-1230-today.jpg"], "tiktok": false, "status": "approved", "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)"},
+    {"id": "st-1230-dubstep", "when": "2026-12-30T10:30:00Z", "zagreb": "Wed 30 Dec 11:30", "type": "STORIES", "media": ["https://hyardrecords.com/assets/social/week2/stories/s-1230-dubstep.jpg"], "tiktok": false, "status": "approved", "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)", "needs_reel": "Garage puts a snare on 2 and 4."},
+    {"id": "st-1230-jackin", "when": "2026-12-30T12:30:00Z", "zagreb": "Wed 30 Dec 13:30", "type": "STORIES", "media": ["https://hyardrecords.com/assets/social/week2/stories/s-1230-jackin.jpg"], "tiktok": false, "status": "approved", "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)", "needs_reel": "Take away the swing and the quiet hits"},
+    {"id": "st-1230-breakbeat", "when": "2026-12-30T18:30:00Z", "zagreb": "Wed 30 Dec 19:30", "type": "STORIES", "media": ["https://hyardrecords.com/assets/social/week2/stories/s-1230-breakbeat.jpg"], "tiktok": false, "status": "approved", "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)", "needs_reel": "130 BPM. Kick on steps 1, 3 and 11."}
    ],
    "approved": "2026-12-06",
    "tiktok": {
