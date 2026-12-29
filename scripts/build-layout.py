@@ -17,8 +17,16 @@ PAGES = {  # page -> menu item marked as current
     'payment-failed.html': 'cart.html', 'terms.html': None,
     'news.html': 'news.html', 'post.html': 'news.html', 'product.html': 'plugins.html', 'plugins.html': 'plugins.html', 'autovox.html': 'plugins.html', 'services.html': 'services.html',
 }
-MENU = [('about.html', 'About the label'), ('artists.html', 'Artists'), ('events.html', 'Events'), ('news.html', 'News'), ('plugins.html', 'Plugins'), ('services.html', 'Services'), ('contact.html', 'Send your demo'),
-        ('account.html', 'Log in / Sign up'), ('cart.html', 'Cart')]
+# The menu is grouped by Hyard branch; a branch with no links shows as "Soon"
+BRANCHES = [
+    ('records', 'Records', [('about.html', 'About the label'), ('artists.html', 'Artists'), ('news.html', 'News'), ('contact.html', 'Send your demo')]),
+    ('agency', 'Agency', []),
+    ('academy', 'Academy', []),
+    ('plugins', 'Plugins', [('plugins.html', 'All plugins'), ('autovox.html', 'AutoVox')]),
+    ('studios', 'Studios', [('services.html', 'Services')]),
+    ('live', 'Live', [('events.html', 'Events')]),
+]
+MENU = [('account.html', 'Log in / Sign up'), ('cart.html', 'Cart')]
 EXPLORE = [('index.html', 'Home'), ('index.html#releases', 'Latest releases'), ('index.html#radio', 'Radio'),
            ('releases.html', 'Search releases'), ('artists.html', 'Artists'), ('events.html', 'Events'), ('news.html', 'News'), ('plugins.html', 'Plugins'), ('services.html', 'Services')]
 LABEL = [('about.html', 'About the label'), ('contact.html', 'Send your demo'), ('get-in-touch.html', 'Contact'), ('privacy.html', 'Privacy policy'),
@@ -50,21 +58,36 @@ def build(page, current):
         if path == '':
             return (pre or './') + tail
         return pre + path + tail
-    def menu_item(i, h, t):
-        if h == '#merch':  # no shop yet: the button reveals "coming soon" in the menu
-            return ('      <button class="menu-link display menu-soon" type="button" style="--i:%d" aria-expanded="false" aria-controls="merch-soon">'
-                    '<span class="mono muted">%02d</span>%s<span class="mono menu-tag">Soon</span></button>\n'
-                    '      <div class="merch-soon" id="merch-soon" hidden><span class="display">Coming soon</span>'
-                    '<span class="mono muted">The Hyard Records merch store is on its way. Follow us on Instagram for the drop.</span></div>') % (i, i + 1, t)
+    def mark(h):
+        here = h == current or (h == page and h == 'autovox.html')
+        if h == 'plugins.html' and page == 'autovox.html':
+            here = False
+        return ' aria-current="page"' if here else ''
+
+    def globe(key):
+        if key in ('records', 'main'):  # the white globe is already in the page
+            return '<span class="mono menu-ico menu-ico-%s"><svg aria-hidden="true"><use href="#globe"/></svg></span>' % key
+        return '<span class="mono menu-ico"><img src="%sassets/branches/%s.svg" alt="" width="40" height="40" loading="lazy"></span>' % (pre, key)
+
+    def branch(i, key, name, items):
+        title = '<span translate="no">%s</span>' % name
+        if not items:
+            return '      <div class="menu-link menu-off display" style="--i:%d">%s%s<span class="mono menu-tag">Soon</span></div>' % (i, globe(key), title)
+        is_open = any(mark(h) for h, t in items)
+        sub = ''.join('<a class="menu-sublink" href="%s"%s>%s</a>' % (L(h), mark(h), t) for h, t in items)
+        return ('      <button class="menu-link menu-branch display" type="button" style="--i:%d" aria-expanded="%s" aria-controls="menu-%s">%s%s<span class="menu-chev" aria-hidden="true"></span></button>\n'
+                '      <div class="menu-sub" id="menu-%s"%s>%s</div>') % (i, 'true' if is_open else 'false', key, globe(key), title, key, '' if is_open else ' hidden', sub)
+
+    def extra_item(i, h, t):
         extra = ''
         if h == 'account.html':
             extra = ' data-account-link'
         if h == 'cart.html':
             extra = ' data-cart-link hidden'
             t = 'Cart<span class="mono menu-tag" data-cart-count></span>'
-        return '      <a class="menu-link display" href="%s" style="--i:%d"%s%s><span class="mono muted">%02d</span>%s</a>' % (
-            L(h), i, ' aria-current="page"' if h == current else '', extra, i + 1, t)
-    menu = '\n'.join(menu_item(i, h, t) for i, (h, t) in enumerate(MENU))
+        return '      <a class="menu-link menu-extra display" href="%s" style="--i:%d"%s%s>%s%s</a>' % (L(h), i, mark(h), extra, globe('main'), t)
+
+    menu = '\n'.join([branch(i, *b) for i, b in enumerate(BRANCHES)] + [extra_item(len(BRANCHES) + i, h, t) for i, (h, t) in enumerate(MENU)])
     header = header_t.replace('{LINKS}', menu).replace('{LOCKUP}', '#top' if page == 'index.html' else L('index.html')).replace('{SEARCH}', L('releases.html')).replace('{MAINID}', 'main').replace('{I18N}', L('i18n.js')).replace('{ACCOUNT}', L('account.html')).replace('{CART}', L('cart.html'))
 
     def links(items):

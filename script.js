@@ -52,19 +52,14 @@
         else if (!e.shiftKey && i === items.length - 1) { e.preventDefault(); items[0].focus(); }
       }
     });
-    $$('a.menu-link', menu).forEach((a) => a.addEventListener('click', () => closeMenu(false)));
+    $$('a.menu-link, .menu-sub a', menu).forEach((a) => a.addEventListener('click', () => closeMenu(false)));
 
-    // Merch: no shop yet, so the menu item reveals "coming soon" in place
-    const soonBtn = $('.menu-soon', menu);
-    const soon = document.getElementById('merch-soon');
-    if (soonBtn && soon) {
-      soonBtn.addEventListener('click', () => {
-        const open = soon.hidden;
-        soon.hidden = !open;
-        soonBtn.setAttribute('aria-expanded', String(open));
-        soonBtn.classList.toggle('is-open', open);
-      });
-    }
+    // Branch groups open and close in place
+    $$('.menu-branch', menu).forEach((btn) => btn.addEventListener('click', () => {
+      const sub = document.getElementById(btn.getAttribute('aria-controls'));
+      sub.hidden = !sub.hidden;
+      btn.setAttribute('aria-expanded', String(!sub.hidden));
+    }));
   }
 
   // ---------- Account and cart in the menu ----------

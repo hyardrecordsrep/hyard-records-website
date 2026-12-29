@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=825ccd5e">
+  <link rel="stylesheet" href="styles.css?v=60fb1b59">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "MusicAlbum", "@id": "https://hyardrecords.com/release-hyd-015#release", "name": "Disturbance", "url": "https://hyardrecords.com/release-hyd-015", "image": "https://hyardrecords.com/assets/covers/spotify/12u0IyEO8Ji511kLThrxYK-640.jpg", "byArtist": [{"@type": "MusicGroup", "@id": "https://hyardrecords.com/artist-blurfnes#artist", "name": "Blurfnes", "url": "https://hyardrecords.com/artist-blurfnes"}], "numTracks": 1, "track": [{"@type": "MusicRecording", "name": "Disturbance", "duration": "PT7M45S", "url": "https://open.spotify.com/track/67IoJHCEtNQVQ4VkWjKaOi", "byArtist": [{"@type": "MusicGroup", "name": "Blurfnes"}]}], "albumRelease": {"@type": "MusicRelease", "name": "Disturbance", "catalogNumber": "HYD-015", "recordLabel": {"@id": "https://hyardrecords.com/#organization", "@type": "Organization", "name": "Hyard Records"}}, "albumReleaseType": "https://schema.org/SingleRelease", "datePublished": "2026-04-10", "sameAs": "https://open.spotify.com/album/12u0IyEO8Ji511kLThrxYK", "identifier": {"@type": "PropertyValue", "propertyID": "UPC", "value": "859735465291"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hyardrecords.com/"}, {"@type": "ListItem", "position": 2, "name": "Releases", "item": "https://hyardrecords.com/releases"}, {"@type": "ListItem", "position": 3, "name": "Disturbance", "item": "https://hyardrecords.com/release-hyd-015"}]}]}</script>
 </head>
@@ -94,15 +94,18 @@
     <div class="menu-scrim" data-close></div>
     <nav class="menu-panel" aria-label="Menu">
       <span class="mono muted menu-label">Menu</span>
-      <a class="menu-link display" href="about" style="--i:0"><span class="mono muted">01</span>About the label</a>
-      <a class="menu-link display" href="artists" style="--i:1"><span class="mono muted">02</span>Artists</a>
-      <a class="menu-link display" href="events" style="--i:2"><span class="mono muted">03</span>Events</a>
-      <a class="menu-link display" href="news" style="--i:3"><span class="mono muted">04</span>News</a>
-      <a class="menu-link display" href="plugins" style="--i:4"><span class="mono muted">05</span>Plugins</a>
-      <a class="menu-link display" href="services" style="--i:5"><span class="mono muted">06</span>Services</a>
-      <a class="menu-link display" href="contact" style="--i:6"><span class="mono muted">07</span>Send your demo</a>
-      <a class="menu-link display" href="account" style="--i:7" data-account-link><span class="mono muted">08</span>Log in / Sign up</a>
-      <a class="menu-link display" href="cart" style="--i:8" data-cart-link hidden><span class="mono muted">09</span>Cart<span class="mono menu-tag" data-cart-count></span></a>
+      <button class="menu-link menu-branch display" type="button" style="--i:0" aria-expanded="false" aria-controls="menu-records"><span class="mono menu-ico menu-ico-records"><svg aria-hidden="true"><use href="#globe"/></svg></span><span translate="no">Records</span><span class="menu-chev" aria-hidden="true"></span></button>
+      <div class="menu-sub" id="menu-records" hidden><a class="menu-sublink" href="about">About the label</a><a class="menu-sublink" href="artists">Artists</a><a class="menu-sublink" href="news">News</a><a class="menu-sublink" href="contact">Send your demo</a></div>
+      <div class="menu-link menu-off display" style="--i:1"><span class="mono menu-ico"><img src="assets/branches/agency.svg" alt="" width="40" height="40" loading="lazy"></span><span translate="no">Agency</span><span class="mono menu-tag">Soon</span></div>
+      <div class="menu-link menu-off display" style="--i:2"><span class="mono menu-ico"><img src="assets/branches/academy.svg" alt="" width="40" height="40" loading="lazy"></span><span translate="no">Academy</span><span class="mono menu-tag">Soon</span></div>
+      <button class="menu-link menu-branch display" type="button" style="--i:3" aria-expanded="false" aria-controls="menu-plugins"><span class="mono menu-ico"><img src="assets/branches/plugins.svg" alt="" width="40" height="40" loading="lazy"></span><span translate="no">Plugins</span><span class="menu-chev" aria-hidden="true"></span></button>
+      <div class="menu-sub" id="menu-plugins" hidden><a class="menu-sublink" href="plugins">All plugins</a><a class="menu-sublink" href="autovox">AutoVox</a></div>
+      <button class="menu-link menu-branch display" type="button" style="--i:4" aria-expanded="false" aria-controls="menu-studios"><span class="mono menu-ico"><img src="assets/branches/studios.svg" alt="" width="40" height="40" loading="lazy"></span><span translate="no">Studios</span><span class="menu-chev" aria-hidden="true"></span></button>
+      <div class="menu-sub" id="menu-studios" hidden><a class="menu-sublink" href="services">Services</a></div>
+      <button class="menu-link menu-branch display" type="button" style="--i:5" aria-expanded="false" aria-controls="menu-live"><span class="mono menu-ico"><img src="assets/branches/live.svg" alt="" width="40" height="40" loading="lazy"></span><span translate="no">Live</span><span class="menu-chev" aria-hidden="true"></span></button>
+      <div class="menu-sub" id="menu-live" hidden><a class="menu-sublink" href="events">Events</a></div>
+      <a class="menu-link menu-extra display" href="account" style="--i:6" data-account-link><span class="mono menu-ico menu-ico-main"><svg aria-hidden="true"><use href="#globe"/></svg></span>Log in / Sign up</a>
+      <a class="menu-link menu-extra display" href="cart" style="--i:7" data-cart-link hidden><span class="mono menu-ico menu-ico-main"><svg aria-hidden="true"><use href="#globe"/></svg></span>Cart<span class="mono menu-tag" data-cart-count></span></a>
       <div class="menu-foot">
         <svg class="menu-globe" aria-hidden="true"><use href="#globe"/></svg>
         <span class="mono muted">Hyard Records — Est 2024</span>
@@ -237,7 +240,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=4d06b930"></script>
+  <script src="script.js?v=46cd161c"></script>
   <script src="catalog.js?v=f65dbf64"></script>
   <script src="release.js?v=92da1d24"></script>
 </body>
