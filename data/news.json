@@ -17,6 +17,20 @@
       "coverStyle": "banner",
       "coverSize": "l",
       "coverFocus": "center"
+    },
+    {
+      "id": "autovox-new-design",
+      "title": "AutoVox has a new look",
+      "date": "2026-12-29",
+      "pinned": false,
+      "status": "published",
+      "excerpt": "One window, ten effects on a ring and the globe in the middle. Here's what changed in our vocal plugin, which is still coming soon.",
+      "cover": {
+        "url": "assets/news/autovox-new-look-comp.jpg",
+        "alt": "The new AutoVox window: the globe with ten effects on a ring and the compressor on the right"
+      },
+      "body": "<p>We've redesigned AutoVox, our vocal chain plugin. The ten effects are the same, and older projects open with their settings. What's new is how you work with them.</p><figure><img src=\"assets/news/autovox-new-look-comp.jpg\" alt=\"The new AutoVox window: the globe with ten effects on a ring and the compressor on the right\"><figcaption>The new window, with the compressor open.</figcaption></figure><h2>One window</h2><p>The new window is called Orbit. The Hyard Plugins globe sits in the middle, the ten effects sit on a ring round it, and the one you pick opens in a glass panel on the right.</p><p>Drag an effect round the ring to change the order, or switch it off with its green dot. Pages slide into place, and the globe ripples with your voice.</p><h2>Click the globe to Analyze</h2><p>Click the globe and sing. AutoVox listens for six seconds while the green ticks run round it, then sets the chain for your voice. You can still change anything, or undo it.</p><figure><img src=\"assets/news/autovox-new-look-analyzing.jpg\" alt=\"The AutoVox globe rippling while Analyze listens\"><figcaption>Analyze while it listens.</figcaption></figure><h2>One dial for the whole plugin</h2><p>The ticks are also a mix dial. Turn the pointer from 0 %, your untouched voice, to 100 %, the full effect. Bypass turns it down to zero and back.</p><figure><img src=\"assets/news/autovox-new-look-dial.jpg\" alt=\"The mix dial at 37 % next to the list of vocal presets\"><figcaption>The mix dial turned down, with the vocal presets open.</figcaption></figure><h2>Presets and delay</h2><p>Vocal presets are now a list sorted by genre, and you can save your own. There are 25 vocal presets and 101 module presets, up from 56.</p><p>The delay has a sidechain. Leave it off, let your vocal duck the echoes while you sing, or feed it another track, such as the kick.</p><figure><img src=\"assets/news/autovox-new-look-delay.jpg\" alt=\"The AutoVox delay with the sidechain set to the vocal\"><figcaption>The delay, with the sidechain set to the vocal.</figcaption></figure><h2>Coming soon</h2><p>AutoVox isn't available to download yet. You can read more about it on its own page.</p><p><a href=\"autovox\">Read about AutoVox</a></p>",
+      "coverStyle": "none"
     }
   ]
 }
