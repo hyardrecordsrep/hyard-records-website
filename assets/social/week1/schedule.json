@@ -1292,11 +1292,24 @@
          "zagreb": "Thu 31 Dec 10:30",
          "type": "STORIES",
          "media": [
-            "https://hyardrecords.com/assets/social/week2/stories/s-1231-today2.jpg"
+            "https://hyardrecords.com/assets/social/week2/stories/s-1231-today4.jpg"
          ],
          "tiktok": false,
          "status": "approved",
          "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)"
+      },
+      {
+         "id": "st-1231-heart",
+         "when": "2026-12-31T10:30:00Z",
+         "zagreb": "Thu 31 Dec 11:30",
+         "type": "STORIES",
+         "media": [
+            "https://hyardrecords.com/assets/social/week2/stories/s-1231-heart.jpg"
+         ],
+         "tiktok": false,
+         "status": "approved",
+         "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)",
+         "needs_reel": "How many beats did you count?"
       },
       {
          "id": "st-1231-rings",
@@ -1323,6 +1336,19 @@
          "status": "approved",
          "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)",
          "needs_reel": "Left hand is the snare"
+      },
+      {
+         "id": "st-1231-quiz",
+         "when": "2026-12-31T18:30:00Z",
+         "zagreb": "Thu 31 Dec 19:30",
+         "type": "STORIES",
+         "media": [
+            "https://hyardrecords.com/assets/social/week2/stories/s-1231-quiz.jpg"
+         ],
+         "tiktok": false,
+         "status": "approved",
+         "by": "claude (owner allowed self-made stories on 23 Dec, turned back on 29 Dec)",
+         "needs_reel": "Guess first, then read."
       }
    ],
    "approved": "2026-12-06",
