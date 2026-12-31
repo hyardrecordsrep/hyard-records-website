@@ -36,7 +36,7 @@ function meetingReport(d, site) {
   const weekly = d.kind === 'weekly';
   const topic = str(d.topic, 140) || 'Hyard meeting';
   const at = new Date(Number(d.at) || Date.now());
-  const said = list(d.said).map((a) => ({
+  const said = list(d.said, 30).map((a) => ({
     name: str(a.name, 40), branch: str(a.branch, 60), stance: str(a.stance, 160).replace(/^./, (c) => c.toUpperCase()),
     opinion: str(a.opinion), good: str(a.good, 600), wrong: str(a.wrong, 600), risk: str(a.risk, 600), next: str(a.next, 600),
   }));
