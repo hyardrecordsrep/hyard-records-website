@@ -15,3 +15,5 @@ functions/.env.*
 !functions/.env.example
 .firebase/
 *-debug.log
+discord-bot/.env
+discord-bot/.env.*

@@ -1,0 +1,12 @@
+{
+  "name": "hyard-discord-bot",
+  "private": true,
+  "description": "Hyard's Discord bot: role buttons in #welcome and announcements",
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.1.0"
+  }
+}
