@@ -4,7 +4,7 @@
   const grid = document.getElementById('home-releases');
   const filtersEl = document.getElementById('home-filters');
   const moreWrap = document.querySelector('.more-wrap');
-  const moreBtn = document.querySelector('.more');
+  const moreBtn = document.querySelector('.more-wrap .more');
   if (!grid) return;
 
   const INITIAL = 12;
