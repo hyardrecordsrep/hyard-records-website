@@ -96,14 +96,9 @@ def build(page, current):
     social_html = '\n'.join(
         '        <a class="social" href="%s" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-%s"/></svg><span>%s</span></a>'
         % (esc(s['url']), s['icon'], esc(s['label'])) for s in socials if s.get('url'))
-    footer = (footer_t.replace('{HOME}', '#top' if page == 'index.html' else L('index.html'))
-              .replace('{CONTACT}', L('contact.html')).replace('{PRIVACY}', L('privacy.html'))
+    footer = (footer_t.replace('{PRIVACY}', L('privacy.html'))
               .replace('{EXPLORE}', links(EXPLORE)).replace('{ARTISTS}', links(artist_items))
               .replace('{LABEL}', links(LABEL)).replace('{ACCOUNTLINKS}', links(ACCOUNT)).replace('{SOCIALS}', social_html))
-    # The newsletter sign-up and the "Send us your demo" button only show on the home page
-    if page != 'index.html':
-        footer = re.sub(r'\n        <a class="more footer-cta"[^\n]*</a>', '', footer)
-        footer = re.sub(r'\n    <section class="footer-news"[\s\S]*?</section>\n', '', footer)
     return header, footer
 
 for page, current in PAGES.items():
@@ -116,7 +111,7 @@ for page, current in PAGES.items():
         m = s.index('<div class="menu" id="menu" hidden>', a)
         b = s.index('</nav>\n  </div>\n', m) + len('</nav>\n  </div>\n')
         s = s[:a] + header + s[b:]
-    s = re.sub(r'  <footer class="(?:site-footer|footer)"[\s\S]*?</footer>\n', footer, s, count=1)
+    s = re.sub(r'(?:  <aside class="newsletter-popup"[\s\S]*?</aside>\n\n)?  <footer class="(?:site-footer|footer)"[\s\S]*?</footer>\n', footer, s, count=1)
     # Skip link target: the page's <main>, which gets an id and can take focus
     m = re.search(r'<main([^>]*)>', s)
     if m:

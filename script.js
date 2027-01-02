@@ -121,13 +121,18 @@
     let active = -1;
 
     const load = () => {
-      data = data || fetch(`${base}data/releases.json`, { cache: 'no-cache' })
-        .then((r) => r.json())
-        .then((d) => (d.releases || []).map((r) => ({
-          ...r,
+      const read = (key) => fetch(`${base}data/${key}.json`, { cache: 'no-cache' })
+        .then((r) => r.json()).then((d) => d[key] || []).catch(() => []);
+      data = data || Promise.all([read('artists'), read('releases')]).then(([artists, releases]) => [
+        ...artists.map((a) => ({
+          title: a.name, cover: a.image, detail: 'Artist', href: `artist-${a.slug}`, hay: nrm(a.name),
+        })),
+        ...releases.map((r) => ({
+          title: r.title, cover: r.cover, detail: `${r.catalog} · ${(r.artists || []).join(' × ')}`,
+          href: `release-${String(r.catalog).toLowerCase()}`,
           hay: nrm([r.catalog, String(r.catalog).replace('-', ''), r.title, (r.artists || []).join(' '), (r.tracks || []).map((t) => t.title).join(' ')].join(' ')),
-        })))
-        .catch(() => []);
+        })),
+      ]);
       return data;
     };
 
@@ -144,16 +149,21 @@
     };
 
     const suggest = async () => {
-      const words = nrm(q.value).split(' ').filter(Boolean);
+      const query = nrm(q.value);
+      const words = query.split(' ').filter(Boolean);
       if (!words.length) { close(); return; }
       const all = await load();
-      const hits = all.filter((r) => words.every((w) => r.hay.includes(w))).slice(0, 5);
+      if (query !== nrm(q.value)) return;
+      // Exact names first, then profiles and title matches before credits or tracks.
+      const rank = (r) => nrm(r.title) === query ? 0 : words.every((w) => nrm(r.title).includes(w)) ? 1 : 2;
+      const hits = all.filter((r) => words.every((w) => r.hay.includes(w)))
+        .sort((a, b) => rank(a) - rank(b)).slice(0, 5);
       box.innerHTML = hits.length
         ? hits.map((r, i) => `
             <li role="option" aria-selected="false" id="nav-opt-${i}">
-              <a class="nav-suggest-item" href="${base}release-${String(r.catalog).toLowerCase()}">
+              <a class="nav-suggest-item" href="${base}${esc(r.href)}">
                 <img src="${esc(/^https?:/.test(r.cover) ? r.cover : base + r.cover)}" alt="" width="40" height="40" loading="lazy">
-                <span><span class="nav-suggest-title">${esc(r.title)}</span><span class="mono muted">${esc(r.catalog)} · ${esc((r.artists || []).join(' × '))}</span></span>
+                <span><span class="nav-suggest-title">${esc(r.title)}</span><span class="mono muted">${esc(r.detail)}</span></span>
               </a>
             </li>`).join('') + `<li class="nav-suggest-all"><a class="mono" href="${base}releases?q=${encodeURIComponent(q.value.trim())}">See all results →</a></li>`
         : `<li class="nav-suggest-none mono muted">No releases match. Press Enter to search anyway.</li>`;
@@ -239,7 +249,23 @@
     document.querySelectorAll('[data-newsletter]').forEach((el) => { el.hidden = el.dataset.newsletter !== (live ? 'on' : 'off'); });
   });
 
-  document.querySelectorAll('.news-form').forEach((form) => {
+  const footer = $('.site-footer');
+  if (footer) new IntersectionObserver(([entry]) => {
+    document.body.classList.toggle('footer-visible', entry.isIntersecting);
+  }).observe(footer);
+
+  document.querySelectorAll('.newsletter-popup').forEach((popup) => {
+    const key = 'hyard-newsletter';
+    const remember = (value) => { try { localStorage.setItem(key, value); } catch { /* private mode */ } };
+    try { if (localStorage.getItem(key)) return; } catch { /* private mode */ }
+    const form = popup.querySelector('.news-form');
+    const close = () => {
+      popup.hidden = true;
+      if (!form.classList.contains('is-done')) remember('dismissed');
+    };
+    popup.querySelector('.signup-banner-close').addEventListener('click', close);
+    popup.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
+    popup.hidden = false;
     const input = form.querySelector('input[type=email]');
     const status = form.querySelector('.news-status');
     const btn = form.querySelector('button[type=submit]');
@@ -263,7 +289,10 @@
         status.textContent = 'Something went wrong. Try again in a moment.';
         return;
       }
-      form.classList.add('is-done');
+      if (result === 'sent') {
+        remember('signed-up');
+        form.classList.add('is-done');
+      }
       status.textContent = result === 'sent'
         ? 'Almost done! Check your inbox and confirm your email to join the newsletter.'
         : "Thanks! The newsletter isn't live yet, so nothing was saved. Sign-ups open soon.";
@@ -470,7 +499,7 @@
   const get = (k) => { try { return localStorage.getItem(k); } catch { return null; } };
   const set = (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } };
   if (SKIP.test(location.pathname) || get('hyard-signed-in') === '1') return;
-  if (Number(get(KEY)) > Date.now()) return;
+  if (Number(get(KEY)) > Date.now() || document.querySelector('.newsletter-popup:not([hidden])')) return;
 
   setTimeout(() => {
     if (get('hyard-signed-in') === '1') return;

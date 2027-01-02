@@ -68,12 +68,16 @@
       .filter((r) => !state.year || r._year === state.year)
       .sort(sorters[state.sort] || sorters.newest);
 
+    const profiles = words.length ? artists.filter((a) =>
+      words.every((w) => C.norm(a.name).includes(w)) &&
+      (!state.artist || state.artist === a.slug) &&
+      (!(state.type || state.year) || hits.some((r) => r._slugs.includes(a.slug)))) : [];
     const narrowed = words.length || state.artist || state.type || state.year;
     count.textContent = narrowed ? `${hits.length} of ${releases.length} releases` : `${releases.length} releases`;
-    empty.hidden = hits.length > 0;
+    empty.hidden = hits.length + profiles.length > 0;
     clearBtn.hidden = !(narrowed || state.sort !== 'newest');
 
-    list.innerHTML = hits.map((r, i) => {
+    const releaseRow = (r, i) => {
       const matchingTracks = words.length ? (r.tracks || []).filter((t) => words.some((w) => C.norm(t.title).includes(w))) : [];
       const showTracks = (r.tracks || []).length > 1 || matchingTracks.length;
       const tracksHtml = showTracks ? `
@@ -100,7 +104,24 @@
           </a>
           ${tracksHtml}
         </li>`;
-    }).join('');
+    };
+    const artistRow = (a) => `
+      <li class="result">
+        <a class="result-row artist-result" href="artist-${C.esc(a.slug)}">
+          <span class="result-art">${a.image ? `<img src="${C.esc(a.image)}" alt="" loading="lazy" width="64" height="64">` : ''}</span>
+          <span class="result-title display">${mark(a.name, words)}</span>
+          <svg class="result-go" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </li>`;
+    const group = (title, rows, row) => rows.length ? `
+      <li><h2 class="display result-heading">${title}</h2>
+        <ol class="results">${rows.map(row).join('')}</ol>
+      </li>` : '';
+    list.innerHTML = words.length
+      ? group('Artists', profiles, artistRow)
+        + group('Albums and EPs', hits.filter((r) => r.type !== 'Single'), releaseRow)
+        + group('Singles', hits.filter((r) => r.type === 'Single'), releaseRow)
+      : hits.map(releaseRow).join('');
 
     void list.offsetWidth; // commit the hidden state so rows slide in
     list.querySelectorAll('.result').forEach((el) => el.classList.add('in'));

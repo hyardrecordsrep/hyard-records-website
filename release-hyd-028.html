@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=60fb1b59">
+  <link rel="stylesheet" href="styles.css?v=8092fccc">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "MusicAlbum", "@id": "https://hyardrecords.com/release-hyd-028#release", "name": "Close Encounters", "url": "https://hyardrecords.com/release-hyd-028", "image": "https://hyardrecords.com/assets/covers/spotify/0KlAFve8RbTr3IZ7gSZvd0-640.jpg", "byArtist": [{"@type": "MusicGroup", "@id": "https://hyardrecords.com/artist-rave-saint#artist", "name": "Rave Saint", "url": "https://hyardrecords.com/artist-rave-saint"}], "numTracks": 1, "track": [{"@type": "MusicRecording", "name": "Close Encounters", "duration": "PT4M5S", "url": "https://open.spotify.com/track/0kADhJi8jItLEzLXEjuxTA", "byArtist": [{"@type": "MusicGroup", "name": "Rave Saint"}]}], "albumRelease": {"@type": "MusicRelease", "name": "Close Encounters", "catalogNumber": "HYD-028", "recordLabel": {"@id": "https://hyardrecords.com/#organization", "@type": "Organization", "name": "Hyard Records"}}, "albumReleaseType": "https://schema.org/SingleRelease", "datePublished": "2026-03-18", "sameAs": "https://open.spotify.com/album/0KlAFve8RbTr3IZ7gSZvd0", "identifier": {"@type": "PropertyValue", "propertyID": "UPC", "value": "859734806347"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hyardrecords.com/"}, {"@type": "ListItem", "position": 2, "name": "Releases", "item": "https://hyardrecords.com/releases"}, {"@type": "ListItem", "position": 3, "name": "Close Encounters", "item": "https://hyardrecords.com/release-hyd-028"}]}]}</script>
 </head>
@@ -173,17 +173,21 @@
     <div class="empty" id="r-missing" hidden></div>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-top">
-      <a class="footer-lockup" href="./" aria-label="Hyard Records home" data-slide="up">
-        <svg class="footer-globe-lg" aria-hidden="true"><use href="#globe"/></svg>
-        <span class="display footer-wordmark">Hyard<br>Records</span>
-      </a>
-      <div class="footer-pitch" data-slide="up" style="--d:100ms">
-        <p class="mono muted">Independent dark electronic label. Est 2024.</p>
-      </div>
-    </div>
+  <aside class="newsletter-popup" aria-labelledby="news-title" hidden>
+    <button class="signup-banner-close" type="button" aria-label="Close newsletter"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 class="display news-title" id="news-title">Newsletter</h2>
+    <form class="news-form" novalidate>
+      <label class="news-field">
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@gmail.com" autocomplete="email" required>
+      </label>
+      <button class="news-btn display" type="submit">Sign up <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <p class="news-status mono" aria-live="polite"></p>
+      <p class="news-consent mono muted">By signing up you agree to get our newsletter. Unsubscribe anytime. <a href="privacy">Privacy policy</a></p>
+    </form>
+  </aside>
 
+  <footer class="site-footer">
     <div class="footer-grid">
       <nav class="footer-col" aria-label="Explore" data-slide="up" style="--d:0ms">
         <h2 class="mono muted">Explore</h2>
@@ -240,8 +244,8 @@
     </div>
   </footer>
 
-  <script src="script.js?v=46cd161c"></script>
+  <script src="script.js?v=41dd98a8"></script>
   <script src="catalog.js?v=f65dbf64"></script>
-  <script src="release.js?v=92da1d24"></script>
+  <script src="release.js?v=4fcdf7f3"></script>
 </body>
 </html>

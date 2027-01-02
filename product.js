@@ -73,6 +73,8 @@
   };
 
   H.ready.then(async (fb0) => {
+    if (!id) return missing();
+    if (fb0.failed) return SV.pricingError($('pp-loading'));
     if (!fb0.configured) { missing('The store opens soon.'); return; }
     const fb = fb0;
     const user = await H.userReady;
@@ -83,8 +85,8 @@
     try {
       const snap = await F.getDoc(F.doc(db, 'products', id));
       if (snap.exists()) p = { ...snap.data(), id: snap.id };
-    } catch (err) { console.warn('Product did not load', err); }
-    if (!id || !p || p.active === false) { missing(); return; }
+    } catch (err) { console.warn('Product did not load', err); return SV.pricingError($('pp-loading')); }
+    if (!p || p.active === false) { missing(); return; }
 
     document.title = `${p.title} — Hyard Records`;
     $('pp-loading').hidden = true;

@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=60fb1b59">
+  <link rel="stylesheet" href="styles.css?v=8092fccc">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="subpage">
@@ -131,12 +131,12 @@
       </div>
       <ul class="press-grid">
         <li class="press-card" data-slide="up">
-          <div class="press-preview"><img src="assets/press/hyard-records-logo.jpg" alt="Full logo: wireframe globe with HYARD RECORDS arched above and EST 2024 below" loading="lazy" width="3750" height="3750"></div>
+          <div class="press-preview"><img src="assets/press/previews/hyard-records-logo.jpg" alt="Full logo: wireframe globe with HYARD RECORDS arched above and EST 2024 below" loading="lazy" width="720" height="720"></div>
           <div class="press-meta"><h3 class="display">Full logo</h3><span class="mono muted">JPG · 3750 × 3750</span></div>
           <a class="more" href="assets/press/hyard-records-logo.jpg" download>Download</a>
         </li>
         <li class="press-card" data-slide="up" style="--d:80ms">
-          <div class="press-preview"><img src="assets/press/hyard-records-globe.jpg" alt="Globe mark on black" loading="lazy" width="3750" height="3750"></div>
+          <div class="press-preview"><img src="assets/press/previews/hyard-records-globe.jpg" alt="Globe mark on black" loading="lazy" width="720" height="720"></div>
           <div class="press-meta"><h3 class="display">Globe mark</h3><span class="mono muted">JPG · 3750 × 3750</span></div>
           <a class="more" href="assets/press/hyard-records-globe.jpg" download>Download</a>
         </li>
@@ -151,12 +151,12 @@
           <a class="more" href="assets/press/hyard-records-globe-black.svg" download>Download</a>
         </li>
         <li class="press-card press-card-wide" data-slide="up">
-          <div class="press-preview"><img src="assets/press/hyard-records-banner.jpg" alt="Wide banner with the full logo" loading="lazy" width="3840" height="2160"></div>
+          <div class="press-preview"><img src="assets/press/previews/hyard-records-banner.jpg" alt="Wide banner with the full logo" loading="lazy" width="720" height="405"></div>
           <div class="press-meta"><h3 class="display">Banner</h3><span class="mono muted">JPG · 3840 × 2160</span></div>
           <a class="more" href="assets/press/hyard-records-banner.jpg" download>Download</a>
         </li>
         <li class="press-card press-card-wide" data-slide="up" style="--d:80ms">
-          <div class="press-preview"><img src="assets/press/hyard-records-banner-globe.jpg" alt="Wide banner with the globe mark only" loading="lazy" width="3840" height="2160"></div>
+          <div class="press-preview"><img src="assets/press/previews/hyard-records-banner-globe.jpg" alt="Wide banner with the globe mark only" loading="lazy" width="720" height="405"></div>
           <div class="press-meta"><h3 class="display">Banner, globe only</h3><span class="mono muted">JPG · 3840 × 2160</span></div>
           <a class="more" href="assets/press/hyard-records-banner-globe.jpg" download>Download</a>
         </li>
@@ -212,21 +212,25 @@
     <section class="press-contact" data-slide="up">
       <h2 class="display">Press, interviews and bookings</h2>
       <p class="mono muted">Need a quote, an interview, higher-resolution photos or a promo copy of a release? Get in touch.</p>
-      <a class="contact-button display" href="get-in-touch#press"><span>Contact the label</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="contact-button display" href="get-in-touch#contact-grid"><span>Contact the label</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-top">
-      <a class="footer-lockup" href="./" aria-label="Hyard Records home" data-slide="up">
-        <svg class="footer-globe-lg" aria-hidden="true"><use href="#globe"/></svg>
-        <span class="display footer-wordmark">Hyard<br>Records</span>
-      </a>
-      <div class="footer-pitch" data-slide="up" style="--d:100ms">
-        <p class="mono muted">Independent dark electronic label. Est 2024.</p>
-      </div>
-    </div>
+  <aside class="newsletter-popup" aria-labelledby="news-title" hidden>
+    <button class="signup-banner-close" type="button" aria-label="Close newsletter"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 class="display news-title" id="news-title">Newsletter</h2>
+    <form class="news-form" novalidate>
+      <label class="news-field">
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@gmail.com" autocomplete="email" required>
+      </label>
+      <button class="news-btn display" type="submit">Sign up <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <p class="news-status mono" aria-live="polite"></p>
+      <p class="news-consent mono muted">By signing up you agree to get our newsletter. Unsubscribe anytime. <a href="privacy">Privacy policy</a></p>
+    </form>
+  </aside>
 
+  <footer class="site-footer">
     <div class="footer-grid">
       <nav class="footer-col" aria-label="Explore" data-slide="up" style="--d:0ms">
         <h2 class="mono muted">Explore</h2>
@@ -283,7 +287,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=46cd161c"></script>
+  <script src="script.js?v=41dd98a8"></script>
   <script src="catalog.js?v=f65dbf64"></script>
   <script>
     (() => {
@@ -300,9 +304,10 @@
         // Artist photos: local copies for download, Spotify photo as fallback
         document.getElementById('press-artists').innerHTML = artists.map((a, i) => {
           const file = slugFile[a.slug] ? `assets/press/${slugFile[a.slug]}-photo.jpg` : a.image;
+          const preview = slugFile[a.slug] ? `assets/press/previews/${slugFile[a.slug]}-photo.jpg` : a.image;
           return `
             <li class="press-card" data-slide="up" style="--d:${i * 80}ms">
-              <div class="press-preview press-photo"><img src="${C.esc(file)}" alt="${C.esc(a.name)} press photo" loading="lazy" width="640" height="640"></div>
+              <div class="press-preview press-photo"><img src="${C.esc(preview)}" alt="${C.esc(a.name)} press photo" loading="lazy" width="640" height="640"></div>
               <div class="press-meta"><h3 class="display">${C.esc(a.name)}</h3><a class="mono muted" href="artist-${a.slug}">Profile</a></div>
               <a class="more" href="${C.esc(file)}" download="${C.esc(a.slug)}-hyard-records.jpg">Download</a>
             </li>`;
@@ -325,16 +330,20 @@
       document.addEventListener('click', async (e) => {
         const btn = e.target.closest('.bio-copy');
         if (!btn) return;
-        const text = [...btn.closest('.bio').querySelectorAll('.bio-text')].map((p) => p.textContent).join('\n\n');
+        const paragraphs = [...btn.closest('.bio').querySelectorAll('.bio-text')];
+        const text = paragraphs.map((p) => p.textContent).join('\n\n');
         try {
           await navigator.clipboard.writeText(text);
           btn.textContent = 'Copied';
         } catch {
           const r = document.createRange();
-          r.selectNodeContents(btn.closest('.bio'));
+          r.setStartBefore(paragraphs[0]);
+          r.setEndAfter(paragraphs[paragraphs.length - 1]);
           getSelection().removeAllRanges();
           getSelection().addRange(r);
-          btn.textContent = 'Selected, press Cmd/Ctrl+C';
+          btn.textContent = navigator.maxTouchPoints > 0
+            ? "Use your phone's Copy menu"
+            : 'Selected, press Cmd/Ctrl+C';
         }
         setTimeout(() => { btn.textContent = 'Copy'; }, 2200);
       });

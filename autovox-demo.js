@@ -191,7 +191,7 @@
   const inOut = [['in', 'In', 270], ['out', 'Out', 350]].map(([id, label, x]) => {
     const node = el(knobHtml(id, label, true));
     node.classList.add('avd-io');
-    node.style.left = `${x}px`;
+    node.style.setProperty('--io-x', `${x}px`);
     ring.appendChild(node);
     return node;
   });
@@ -482,7 +482,7 @@
       extra += `<div class="avd-row"><button type="button" class="avd-btn" data-act="scan">${S.scanned ? 'Rescan' : 'Scan vocal'}</button><button type="button" class="avd-btn" data-act="cut" aria-pressed="${p.level <= -59.9}">Cut breaths</button><span data-scan></span></div>`;
     }
     const dots = sel === 'eq' ? BAND_NAMES.map((n, i) => `<button type="button" class="avd-point" data-band-dot="${i}" aria-label="${n} point. Arrow keys move it.">${i + 1}</button>`).join('') : '';
-    const breaths = sel === 'breath' ? BREATHS.map((b, i) => `<button type="button" class="avd-breath" data-breath="${i}" style="left:${b}%" aria-label="Breath ${i + 1}: turned down"></button>`).join('') : '';
+    const breaths = sel === 'breath' ? BREATHS.map((b, i) => `<button type="button" class="avd-breath" data-breath="${i}" style="left:${b}%" data-number="${i + 1}" aria-label="Breath ${i + 1}: turned down"></button>`).join('') : '';
     return `<div class="avd-head"><h3>${NAMES[sel]}</h3><button type="button" class="avd-switch" role="switch" data-act="switch" aria-checked="${S.on[sel]}" aria-label="${NAMES[sel]} on"></button></div>
       <p class="avd-text">${SUBS[sel]}</p>
       <div class="avd-pill avd-mod-preset"><button type="button" data-act="mod-prev" aria-label="Previous ${NAMES[sel]} preset">‹</button><span></span><button type="button" data-act="mod-next" aria-label="Next ${NAMES[sel]} preset">›</button></div>
@@ -927,6 +927,8 @@
     const orbit = root.querySelector('.avd-orbit');
     if (narrow) {
       const k = Math.min(1, (orbit.clientWidth || w) / 620);
+      // Keep ring controls at least 44 CSS pixels after the visual scale.
+      ring.style.setProperty('--tap', `${Math.ceil(45 / k)}px`);
       ring.style.transform = `scale(${k})`;
       orbit.style.height = `${630 * k}px`;
       win.style.transform = '';
@@ -955,7 +957,7 @@
   // wait for the stylesheet, so the window never shows unstyled
   const css = document.createElement('link');
   css.rel = 'stylesheet';
-  css.href = 'autovox-demo.css?v=1';
+  css.href = 'autovox-demo.css?v=2';
   css.onload = start;
   document.head.appendChild(css);
 })();

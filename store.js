@@ -16,6 +16,7 @@
   const loginHref = () => 'account?mode=signup&next=services';
 
   H.ready.then(async (fb) => {
+    if (fb.failed) return SV.pricingError($('svc-status'));
     if (!fb.configured) {
       $('svc-status').textContent = 'The store opens soon.';
       return;
@@ -81,7 +82,8 @@
         add.title = price == null ? 'Bookings open once prices are set' : '';
       }
     };
-    SV.load(fb).then(({ list }) => {
+    SV.load(fb).then(({ list, failed }) => {
+      if (failed) return SV.pricingError($('svc-status'));
       // The store sells the three single services; the old all-in-one bundle stays out
       services = list.filter((s) => ['production', 'mixing', 'mastering'].includes(s.id));
       list = services;

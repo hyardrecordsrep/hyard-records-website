@@ -58,16 +58,16 @@
     if (end) new IntersectionObserver(([e]) => { atEnd = e.isIntersecting; sync(); }, { threshold: 0.2 }).observe(end);
     // the pill steps aside while the demo fills the middle of the screen, so it never covers a control
     const demoBox = $('av-demo');
-    if (demoBox) new IntersectionObserver(([e]) => { inDemo = e.isIntersecting; sync(); }, { rootMargin: '-30% 0px -10% 0px' }).observe(demoBox);
+    if (demoBox) new IntersectionObserver(([e]) => { inDemo = e.isIntersecting; demoBox.classList.toggle('av-demo-in-view', inDemo); sync(); }, { rootMargin: '-30% 0px -10% 0px' }).observe(demoBox);
   }
 
   // ---------- Buy ----------
   const boxes = [...document.querySelectorAll('[data-av-buy]')];
   const status = (html) => document.querySelectorAll('[data-av-status]').forEach((el) => { el.innerHTML = html; });
-  AV.load.then(async ({ fb, p }) => {
-    const soon = !p || p.active === false || SV.isSoon(p);
-    const priced = !soon && SV.hasPrice(p.price);
-    const price = priced ? H.euro(p.price) : '';
+  AV.load.then(async ({ fb, p, failed }) => {
+    if (failed) return;
+    const soon = AV.isSoon(p);
+    const price = soon ? '' : H.euro(p.price);
     let uid = null;
     let inCart = false;
     let owned = false;
@@ -92,12 +92,12 @@
         : soon ? btn('a', pill ? 'Notify me' : 'Coming soon · Follow for the release →', `href="${ig}" target="_blank" rel="noopener"`)
           + (pill ? '' : '<p class="av-small av-cta-note">AutoVox is not out yet. We announce the release on Instagram at @hyardrecords.</p>')
         : inCart ? btn('a', pill ? 'Checkout' : 'In your cart · Checkout →', 'href="cart"')
-        : btn('button', pill ? 'Buy' : `Buy AutoVox${price ? ` · ${price}` : ''} →`, `data-av-add${priced ? '' : ' disabled'}`)
+        : btn('button', pill ? 'Buy' : `Buy AutoVox · ${price} →`, 'data-av-add')
           + (pill ? '' : '<p class="av-small av-cta-note">No account needed. Pay with your email and both downloads, Windows and Mac, come straight after.</p>');
     });
     render();
     // The closing card's big price line only matters once there is a price
-    document.querySelectorAll('.av-end-price').forEach((el) => { el.hidden = !priced; });
+    document.querySelectorAll('.av-end-price').forEach((el) => { el.hidden = soon; });
     document.addEventListener('click', async (e) => {
       const add = e.target.closest('[data-av-add]');
       if (!add || soon) return;
@@ -125,7 +125,7 @@
   if (!demo) return;
   const load = () => {
     const s = document.createElement('script');
-    s.src = 'autovox-demo.js?v=1';
+    s.src = 'autovox-demo.js?v=2';
     document.body.appendChild(s);
   };
   if (!('IntersectionObserver' in window)) { load(); return; }

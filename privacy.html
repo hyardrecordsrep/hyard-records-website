@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=60fb1b59">
+  <link rel="stylesheet" href="styles.css?v=8092fccc">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="subpage">
@@ -172,8 +172,8 @@
       <h3>Searching releases</h3>
       <p>The release search runs entirely in your browser. What you type is not sent to us or stored.</p>
 
-      <h3>Radio player</h3>
-      <p>The radio section shows our Spotify playlist. The Spotify player only loads after you click "Load the player". Once loaded, Spotify receives your IP address and may set its own cookies, as described in <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">Spotify's privacy policy</a>. Until you click, nothing is sent to Spotify.</p>
+      <h3>Spotify players</h3>
+      <p>We load Spotify players only when you ask us to. Choosing "Listen now" on our homepage loads the player on the release page. Elsewhere, use "Load the player" or "Play here". Once a player loads, Spotify receives your IP address and may set its own cookies, as described in <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">Spotify's privacy policy</a>. Until you click, nothing is sent to Spotify.</p>
 
       <h2>3. Third-party services</h2>
       <p>Some parts of the site load content from other companies. When that happens, your browser connects to them directly and they receive your IP address.</p>
@@ -190,10 +190,10 @@
       <p>Our release catalog is updated automatically from Spotify's public catalog. This uses public release information only, not data about visitors.</p>
 
       <h2>4. Cookies and local storage</h2>
-      <p data-analytics="off">This website does not set cookies and does not use analytics, advertising or tracking technology. That's why there is no cookie banner. The only exception is the Spotify player in the radio section, which you load yourself and which may set Spotify's own cookies.</p>
-      <p data-analytics="plausible" hidden>This website does not set cookies and does not use advertising or tracking technology, so there is no cookie banner. To understand which pages and releases people visit, we use <strong>Plausible Analytics</strong> (Plausible Insights OÜ, Estonia, EU), which counts visits without cookies and without storing personal data or IP addresses. It records the page, the referring website, your country and your device type, plus clicks on outbound links and file downloads, only as anonymous totals. Legal basis: our legitimate interest in improving the website (Art. 6(1)(f) GDPR). See <a href="https://plausible.io/data-policy" target="_blank" rel="noopener">Plausible's data policy</a>. The Spotify player in the radio section, which you load yourself, may set Spotify's own cookies.</p>
-      <p data-analytics="cloudflare" hidden>This website does not set cookies and does not use advertising or tracking technology, so there is no cookie banner. To understand which pages people visit, we use <strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc.), which counts visits without cookies and without fingerprinting. It processes the page address, referring website, browser and country to produce anonymous totals. Legal basis: our legitimate interest in improving the website (Art. 6(1)(f) GDPR). See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>. The Spotify player in the radio section, which you load yourself, may set Spotify's own cookies.</p>
-      <p>This site remembers your language choice (English or Croatian) in your browser's local storage. It never leaves your device.</p>
+      <p data-analytics="off">We do not set cookies or use analytics, advertising or tracking technology. That’s why there is no cookie banner. Spotify may set its own cookies when you choose to load a player.</p>
+      <p data-analytics="plausible" hidden>This website does not set cookies and does not use advertising or tracking technology, so there is no cookie banner. To understand which pages and releases people visit, we use <strong>Plausible Analytics</strong> (Plausible Insights OÜ, Estonia, EU), which counts visits without cookies and without storing personal data or IP addresses. It records the page, the referring website, your country and your device type, plus clicks on outbound links and file downloads, only as anonymous totals. Legal basis: our legitimate interest in improving the website (Art. 6(1)(f) GDPR). See <a href="https://plausible.io/data-policy" target="_blank" rel="noopener">Plausible's data policy</a>. Spotify may set its own cookies when you choose to load a player.</p>
+      <p data-analytics="cloudflare" hidden>This website does not set cookies and does not use advertising or tracking technology, so there is no cookie banner. To understand which pages people visit, we use <strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc.), which counts visits without cookies and without fingerprinting. It processes the page address, referring website, browser and country to produce anonymous totals. Legal basis: our legitimate interest in improving the website (Art. 6(1)(f) GDPR). See <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>. Spotify may set its own cookies when you choose to load a player.</p>
+      <p>We use local storage in your browser to remember your language and whether you closed the newsletter popup or signed up. These preferences stay on your device.</p>
       <p>If you log in, Firebase keeps you signed in by storing a sign-in token in your browser's local storage, and the site notes there whether you're logged in and how many items are in your cart, so the menu can show it. These are strictly necessary for the account you asked for, so they don't need a cookie banner. Logging out removes them. Stripe's payment page sets its own cookies to process the payment and prevent fraud.</p>
 
       <h2>5. Your rights</h2>
@@ -217,17 +217,21 @@
     </article>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-top">
-      <a class="footer-lockup" href="./" aria-label="Hyard Records home" data-slide="up">
-        <svg class="footer-globe-lg" aria-hidden="true"><use href="#globe"/></svg>
-        <span class="display footer-wordmark">Hyard<br>Records</span>
-      </a>
-      <div class="footer-pitch" data-slide="up" style="--d:100ms">
-        <p class="mono muted">Independent dark electronic label. Est 2024.</p>
-      </div>
-    </div>
+  <aside class="newsletter-popup" aria-labelledby="news-title" hidden>
+    <button class="signup-banner-close" type="button" aria-label="Close newsletter"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 class="display news-title" id="news-title">Newsletter</h2>
+    <form class="news-form" novalidate>
+      <label class="news-field">
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@gmail.com" autocomplete="email" required>
+      </label>
+      <button class="news-btn display" type="submit">Sign up <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <p class="news-status mono" aria-live="polite"></p>
+      <p class="news-consent mono muted">By signing up you agree to get our newsletter. Unsubscribe anytime. <a href="privacy">Privacy policy</a></p>
+    </form>
+  </aside>
 
+  <footer class="site-footer">
     <div class="footer-grid">
       <nav class="footer-col" aria-label="Explore" data-slide="up" style="--d:0ms">
         <h2 class="mono muted">Explore</h2>
@@ -284,6 +288,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=46cd161c"></script>
+  <script src="script.js?v=41dd98a8"></script>
 </body>
 </html>

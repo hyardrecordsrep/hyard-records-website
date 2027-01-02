@@ -3,6 +3,11 @@
   const $ = (id) => document.getElementById(id);
   const code = (new URLSearchParams(location.search).get('c') || document.querySelector('meta[name="hyard-release"]')?.content || '').toUpperCase();
 
+  // Only the home hero requests Spotify. Strip the marker before a reload or share.
+  const from = document.referrer && new URL(document.referrer);
+  const listen = location.hash === '#listen' && from.origin === location.origin && ['/', '/index', '/index.html'].includes(from.pathname);
+  if (location.hash === '#listen') history.replaceState(history.state, '', location.pathname + location.search);
+
   const setMeta = (sel, attr, value) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, value); };
 
   C.load().then(({ releases, artists }) => {
@@ -49,7 +54,7 @@
     const embed = C.embedUrl(r.url);
     if (embed) {
       $('r-player-wrap').hidden = false;
-      $('r-load').addEventListener('click', () => {
+      const loadPlayer = (focus) => {
         const frame = document.createElement('iframe');
         frame.src = embed.src;
         frame.title = `${r.title} on Spotify`;
@@ -59,8 +64,10 @@
         frame.style.height = embed.kind === 'track' || tracks <= 1 ? '152px' : `${Math.min(152 + tracks * 52, 452)}px`;
         $('r-embed').classList.add('is-loaded');
         $('r-embed').replaceChildren(frame);
-        frame.focus();
-      });
+        if (focus) frame.focus();
+      };
+      if (listen) loadPlayer(false);
+      else $('r-load').addEventListener('click', () => loadPlayer(true));
     }
 
     // ---------- Tracklist ----------

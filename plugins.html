@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=60fb1b59">
+  <link rel="stylesheet" href="styles.css?v=8092fccc">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body class="subpage">
@@ -126,9 +126,9 @@
       </div>
       <p class="mono muted dash-lead">Plugins we build and use on our own releases. Windows and Mac, and every update is free.</p>
       <a class="plug-card" href="autovox">
-        <div class="plug-pic"><img src="assets/autovox/comp.jpg?v=2" alt="The AutoVox plugin window with all ten vocal modules switched on" width="1180" height="760" loading="lazy"></div>
+        <div class="plug-pic"><img src="assets/autovox/previews/comp.jpg" alt="The AutoVox plugin window with all ten vocal modules switched on" width="826" height="532" loading="lazy"></div>
         <div class="plug-body">
-          <span class="mono muted">Vocal chain · VST3 · AU · Standalone</span>
+          <span class="mono muted">Vocal chain · VST3 · AU (Mac only) · Standalone</span>
           <h3 class="display plug-name" translate="no">AutoVox</h3>
           <p class="plug-text">Ten vocal modules in one plugin, from breath removal to reverb. Press Analyze and it sets the chain for your voice.</p>
           <div class="plug-foot">
@@ -137,20 +137,25 @@
           </div>
         </div>
       </a>
+      <div class="form-status" data-av-buy="card" aria-live="polite"></div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-top">
-      <a class="footer-lockup" href="./" aria-label="Hyard Records home" data-slide="up">
-        <svg class="footer-globe-lg" aria-hidden="true"><use href="#globe"/></svg>
-        <span class="display footer-wordmark">Hyard<br>Records</span>
-      </a>
-      <div class="footer-pitch" data-slide="up" style="--d:100ms">
-        <p class="mono muted">Independent dark electronic label. Est 2024.</p>
-      </div>
-    </div>
+  <aside class="newsletter-popup" aria-labelledby="news-title" hidden>
+    <button class="signup-banner-close" type="button" aria-label="Close newsletter"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 class="display news-title" id="news-title">Newsletter</h2>
+    <form class="news-form" novalidate>
+      <label class="news-field">
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@gmail.com" autocomplete="email" required>
+      </label>
+      <button class="news-btn display" type="submit">Sign up <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <p class="news-status mono" aria-live="polite"></p>
+      <p class="news-consent mono muted">By signing up you agree to get our newsletter. Unsubscribe anytime. <a href="privacy">Privacy policy</a></p>
+    </form>
+  </aside>
 
+  <footer class="site-footer">
     <div class="footer-grid">
       <nav class="footer-col" aria-label="Explore" data-slide="up" style="--d:0ms">
         <h2 class="mono muted">Explore</h2>
@@ -207,9 +212,9 @@
     </div>
   </footer>
 
-  <script src="script.js?v=46cd161c"></script>
+  <script src="script.js?v=41dd98a8"></script>
   <script src="firebase.js?v=50519015"></script>
-  <script src="services.js?v=0c5d975a"></script>
-  <script src="autovox-price.js?v=e0fbc1ee"></script>
+  <script src="services.js?v=acafeb5c"></script>
+  <script src="autovox-price.js?v=966203be"></script>
 </body>
 </html>

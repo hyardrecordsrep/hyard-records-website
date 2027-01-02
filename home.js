@@ -125,7 +125,7 @@
     $('hl-bg').style.backgroundImage = `url("${String(r.coverLarge || r.cover).replace(/"/g, '%22')}")`;
     $('hl-cover-link').href = C.href(r);
     $('hl-cover-link').setAttribute('aria-label', `${r.title}: open the release page`);
-    $('hl-listen').href = C.href(r);
+    $('hl-listen').href = C.href(r) + '#listen';
     if (r.url) $('hl-spotify').href = r.url; else $('hl-spotify').hidden = true;
     // Reserve the banner's space now (it stays invisible) so nothing jumps when it fades in
     latest.hidden = false;

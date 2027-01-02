@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=60fb1b59">
+  <link rel="stylesheet" href="styles.css?v=8092fccc">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json" id="ld-site">{"@context": "https://schema.org", "@graph": [{"@type": "MusicGroup", "@id": "https://hyardrecords.com/artist-rave-saint#artist", "name": "Rave Saint", "url": "https://hyardrecords.com/artist-rave-saint", "image": "https://hyardrecords.com/assets/artists/rave-saint.jpg", "genre": "Electronic", "description": "Rave Saint is the techno project of Dominik, whose music started early: music school as a kid, trumpet in school bands, then writing and rapping as Q-Dom, both solo and as one half of the duo Colorz. Through his architecture studies he moved into design and software development, branding well-known names in the Slovenian music scene while his own music waited.", "sameAs": ["https://open.spotify.com/artist/52FisLP1SHHdWWk5LBF9Ll", "https://www.instagram.com/rave.saint/", "https://soundcloud.com/ravesaint", "https://www.facebook.com/profile.php?id=100088965729015", "https://www.ravesaint.com", "https://musicbrainz.org/artist/2d37085c-5fd6-4087-bc00-9ab17824897b", "https://www.discogs.com/artist/18747449-Rave-Saint", "https://genius.com/artists/Rave-saint"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hyardrecords.com/"}, {"@type": "ListItem", "position": 2, "name": "Artists", "item": "https://hyardrecords.com/artists"}, {"@type": "ListItem", "position": 3, "name": "Rave Saint", "item": "https://hyardrecords.com/artist-rave-saint"}]}]}</script>
 </head>
@@ -173,17 +173,21 @@
     <p class="empty mono muted" id="p-missing" hidden></p>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-top">
-      <a class="footer-lockup" href="./" aria-label="Hyard Records home" data-slide="up">
-        <svg class="footer-globe-lg" aria-hidden="true"><use href="#globe"/></svg>
-        <span class="display footer-wordmark">Hyard<br>Records</span>
-      </a>
-      <div class="footer-pitch" data-slide="up" style="--d:100ms">
-        <p class="mono muted">Independent dark electronic label. Est 2024.</p>
-      </div>
-    </div>
+  <aside class="newsletter-popup" aria-labelledby="news-title" hidden>
+    <button class="signup-banner-close" type="button" aria-label="Close newsletter"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    <h2 class="display news-title" id="news-title">Newsletter</h2>
+    <form class="news-form" novalidate>
+      <label class="news-field">
+        <span class="visually-hidden">Email address</span>
+        <input type="email" name="email" placeholder="you@gmail.com" autocomplete="email" required>
+      </label>
+      <button class="news-btn display" type="submit">Sign up <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      <p class="news-status mono" aria-live="polite"></p>
+      <p class="news-consent mono muted">By signing up you agree to get our newsletter. Unsubscribe anytime. <a href="privacy">Privacy policy</a></p>
+    </form>
+  </aside>
 
+  <footer class="site-footer">
     <div class="footer-grid">
       <nav class="footer-col" aria-label="Explore" data-slide="up" style="--d:0ms">
         <h2 class="mono muted">Explore</h2>
@@ -240,7 +244,7 @@
     </div>
   </footer>
 
-  <script src="script.js?v=46cd161c"></script>
+  <script src="script.js?v=41dd98a8"></script>
   <script src="artists.js?v=02f3fb4e"></script>
 </body>
 </html>

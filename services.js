@@ -5,18 +5,23 @@
   const H = window.HyardFirebase;
 
   const fallback = () => fetch('data/services.json', { cache: 'no-cache' })
-    .then((r) => r.json()).then((d) => d.services || []).catch(() => []);
+    .then((r) => r.ok ? r.json() : null).then((d) => d?.services).catch(() => null);
 
   const sortList = (list) => list.filter((s) => s.active !== false).sort((a, b) => (a.order || 0) - (b.order || 0));
 
   // Services from Firestore, or the defaults in data/services.json until the label loads them
   const load = async (fb) => {
+    let failed = false;
     try {
       const snap = await fb.F.getDocs(fb.F.collection(fb.db, 'services'));
       const list = snap.docs.map((d) => ({ ...d.data(), id: d.id }));
       if (list.length) return { list: sortList(list), live: true };
-    } catch (err) { console.warn('Services: using the defaults', err); }
-    return { list: sortList(await fallback()), live: false };
+    } catch (err) {
+      console.warn('Services did not load', err);
+      failed = true;
+    }
+    const defaults = await fallback();
+    return { list: sortList(defaults || []), live: false, failed: failed || !defaults };
   };
 
   // Products (plugins) from Firestore "products", only the ones that are switched on
@@ -27,6 +32,12 @@
         .filter((p) => p.active !== false)
         .sort((a, b) => (a.order || 0) - (b.order || 0) || String(a.title).localeCompare(String(b.title)));
     } catch (err) { console.warn('Products did not load', err); return []; }
+  };
+
+  // Reload also retries a failed Firebase initialization.
+  const pricingError = (el) => {
+    el.innerHTML = "Couldn't load pricing. <button class='price-retry' type='button'>Try again</button>";
+    el.querySelector('button').addEventListener('click', () => location.reload());
   };
 
   const hasPrice = (v) => v !== null && v !== undefined && v !== '' && !Number.isNaN(Number(v)) && Number(v) > 0;
@@ -82,5 +93,5 @@
     return saveCart(fb, uid, items);
   };
 
-  window.HyardServices = { load, loadProducts, hasPrice, isSoon, linePrice, lineLabel, getCart, saveCart, addToCart };
+  window.HyardServices = { load, loadProducts, pricingError, hasPrice, isSoon, linePrice, lineLabel, getCart, saveCart, addToCart };
 })();
